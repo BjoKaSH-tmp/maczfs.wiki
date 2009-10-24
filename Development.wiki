@@ -1,3 +1,5 @@
+#summary Development Repository Information
+
 = Development =
 
 If you are working on development, please publish your work and cc the mailing list as much as possible.
