@@ -1,0 +1,4 @@
+#summary About the Downloads
+
+
+The downloads are hosted in the [https://groups.google.com/group/zfs-macos/files mailing list files area].
