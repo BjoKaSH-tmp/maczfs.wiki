@@ -20,7 +20,7 @@ You need a mechanism for transferring files between the two computers. One way o
   # `ssh target sudo chown -R root:wheel /target`
   # `ssh target sudo kextload -s /target zfs.kext`
   # `rsync -cav target:/target/*.sym .`
-  # `gdb`
+  # `gdb -arch i386 /Volumes/KernelDebugKit/mach_kernel`
 
 The debugger can be set up as follows:
 
