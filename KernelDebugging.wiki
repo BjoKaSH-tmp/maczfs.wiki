@@ -18,9 +18,9 @@ You need to have enabled your target box to go into a debug state upon a kernel 
 
   # `cd /path/to/maczfs`
   # `rm -rf build`
-  # `ssh target sudo rm -rf /target/*`
   # `xcodebuild -configuration Debug`
   # `cd build/Debug`
+  # `ssh target sudo rm -rf /target/*`
   # `rsync -cav . target:/target`
   # `ssh target sudo chown -R root:wheel /target`
   # `ssh target sudo kextload -s /target /target/zfs.kext`
