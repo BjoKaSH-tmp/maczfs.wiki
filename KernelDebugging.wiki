@@ -10,6 +10,10 @@ You'll need to download the OSX [http://developer.apple.com/sdk/ Kernel Debug SD
 
 You need a mechanism for transferring files between the two computers. One way of doing this is to export a common directory over NFS; another is to use `rsync`. For the purposes of this document, I'll assume that you have a directory `/target` and that the machine is called `target` as well, so that `rsync -cav . target:/target` will copy your files across.
 
+You need to have enabled your target box to go into a debug state upon a kernel panic, or upon the power button being depressed (usually used to put the machine to sleep). This only needs to be done once per machine, since it's stored in hardware status.
+
+  # `sudo nvram boot-args="debug=0x14e"`
+
 = Steps =
 
   # `cd /path/to/maczfs`
@@ -27,6 +31,16 @@ The debugger can be set up as follows:
   # `source /Volumes/KernelDebugKit/kgmacros`
   # `target remote-kdp`
   # `add-kext zfs.kext`
-  # `attach target`
 
-This should wait until the debugger kicks in.
+You're now good to go with debugging. You can attach to the remote target, print out the frame, and then debug to your heart's content.
+
+  # `attach target`
+  # ...
+  # `kdp-reboot`
+
+= References =
+
+  * [http://developer.apple.com/mac/library/DOCUMENTATION/Darwin/Conceptual/KEXTConcept/KEXTConceptDebugger/hello_debugger.html Kext debugging] from developer.apple.com
+  * [http://developer.apple.com/mac/library/technotes/tn2002/tn2063.html TN2063] understanding kernel panic logs
+  * [http://developer.apple.com/sdk/ Kernel Debug SDKs] for your operating system
+  * [http://blob.inf.ed.ac.uk/sxw/2010/01/17/debugging-a-mac-os-x-kernel-panic/ Debugging a kernel panic] by Simon, which suggests that a EDX containing 0x0 is symptomatic of a null dereference.
