@@ -38,6 +38,10 @@ You're now good to go with debugging. You can attach to the remote target, print
   # ...
   # `kdp-reboot`
 
+If you want to cycle through running test cases, you'll need to add `/target` to your `PATH` and `DYLD_LIBRARY_PATH` variables. This is easy to do with `env` when running cases:
+
+  # `ssh target env PATH=/target DYLD_LIBRARY_PATH=/target zpool scrub`
+
 = References =
 
   * [http://developer.apple.com/mac/library/DOCUMENTATION/Darwin/Conceptual/KEXTConcept/KEXTConceptDebugger/hello_debugger.html Kext debugging] from developer.apple.com
