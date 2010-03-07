@@ -12,21 +12,21 @@ You need a mechanism for transferring files between the two computers. One way o
 
 = Steps =
 
-  # cd /path/to/maczfs
-  # rm -rf build
-  # xcodebuild -configuration=Debug
-  # cd build/Debug
-  # rsync -cav . target:/target
-  # ssh target sudo chown -R root:wheel /target 
-  # ssh target kextload -s /target zfs.kext
-  # rsync -cav target:/target/*.sym .
-  # gdb
+  # `cd /path/to/maczfs`
+  # `rm -rf build`
+  # `xcodebuild -configuration=Debug`
+  # `cd build/Debug`
+  # `rsync -cav . target:/target`
+  # `ssh target sudo chown -R root:wheel /target`
+  # `ssh target sudo kextload -s /target zfs.kext`
+  # `rsync -cav target:/target/*.sym .`
+  # `gdb`
 
 The debugger can be set up as follows:
 
-  # source /Volumes/KernelDebugKit/kgmacros
-  # target remote-kdp
-  # add-kext zfs.kext
-  # attach target
+  # `source /Volumes/KernelDebugKit/kgmacros`
+  # `target remote-kdp`
+  # `add-kext zfs.kext`
+  # `attach target`
 
 This should wait until the debugger kicks in.
