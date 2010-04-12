@@ -7,7 +7,10 @@
 = IO Kit =
 
 * http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/Introduction/Intro.html
-* Debugging drivers: http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/DebuggingDrivers/DebuggingDrivers.html#//apple_ref/doc/uid/TP30000701-BBCFBJJI
+
+= Debugging drivers =
+
+* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/DebuggingDrivers/DebuggingDrivers.html#//apple_ref/doc/uid/TP30000701-BBCFBJJI
 
 = Other =
 
