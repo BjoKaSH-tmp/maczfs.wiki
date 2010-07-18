@@ -1,4 +1,5 @@
 #summary Use the source, luke
+#labels Deprecated
 
 = Introduction =
 
