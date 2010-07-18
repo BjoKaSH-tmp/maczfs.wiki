@@ -1,0 +1,30 @@
+#summary Information about how to port new changes
+#labels Porting
+
+= Introduction =
+
+There are a number of differences between OSX and OpenSolaris that make porting more of a challenge than in other environments (including FreeBSD).
+
+== vnode_t ==
+
+Mac OSX defines a `vnode_t` to be a pointer to a `struct vnode *`; but in OpenSolaris, a `vnode_t` is a pointer to a `struct vnode`. This was previously handled by [http://code.google.com/p/maczfs/issues/detail?id=27 Issue 27] and a set of `#ifdef` around the types - but this grows to be a porting problem generally.
+
+To solve this problem, `zfs_context.h` defines a `#def` to replace `vnode_t` on the fly with `struct vnode`. That way, we're source compatible at the point of use. However, this then breaks Mac OSX libraries like `ubc.h` and `mount.h` which (understandably) need to use the right type. 
+
+This means we need to (conditionally) replace any system headers, including:
+
+|| *Original code* || *Replacement* ||
+|| `#include <sys/mount.h>` || `#include <maczfs/maczfs_mount.h>` ||
+|| `#include <sys/file.h>` || `#include <maczfs/maczfs_mount.h>` ||
+|| `#include <sys/ubc.h>` || `#include <maczfs/maczfs_mount.h>` ||
+|| `#include <libc.h` || `#include <maczfs/maczfs_mount.h>` ||
+
+For ease of subsequent modification, the code should be conditioned as follows:
+
+{{{
+#ifdef __APPLE__
+#include <maczfs/maczfs_mount.h>
+#else
+#include <sys/mount.h>
+#endif /* __APPLE__ */
+}}}
