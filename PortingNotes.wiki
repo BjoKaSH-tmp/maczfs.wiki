@@ -15,9 +15,9 @@ This means we need to (conditionally) replace any system headers, including:
 
 || *Original code* || *Replacement* ||
 || `#include <sys/mount.h>` || `#include <maczfs/maczfs_mount.h>` ||
-|| `#include <sys/file.h>` || `#include <maczfs/maczfs_mount.h>` ||
-|| `#include <sys/ubc.h>` || `#include <maczfs/maczfs_mount.h>` ||
-|| `#include <libc.h` || `#include <maczfs/maczfs_mount.h>` ||
+|| `#include <sys/file.h>` || `#include <maczfs/maczfs_file.h>` ||
+|| `#include <sys/ubc.h>` || `#include <maczfs/maczfs_ubc.h>` ||
+|| `#include <libc.h>` || `#include <maczfs/maczfs_libc.h>` ||
 
 For ease of subsequent modification, the code should be conditioned as follows:
 
