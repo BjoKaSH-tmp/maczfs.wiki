@@ -14,6 +14,33 @@ You need to have enabled your target box to go into a debug state upon a kernel 
 
   # `sudo nvram boot-args="debug=0x14e"`
 
+Alternatively, you can put it in the `/Library/Preferences/SystemConfiguration/com.apple.Boot.plist` under the `Kernel Flags` entry, which makes it suitable for virtual machines
+
+  # `/usr/libexec/PlistBuddy -c 'set ":Kernel Flags" debug=0x14e' /Library/Preferences/SystemConfiguration/com.apple.Boot.plist`
+ 
+
+== Debug Flags ==
+
+What do the debug flags mean? Well, they can take one of several values; they're listed at [http://developer.apple.com/library/mac/documentation/Darwin/Conceptual/KernelProgramming/build/build.html#//apple_ref/doc/uid/TP30000905-CH221-BABDGEGF Apple's Kernel Programming] documentation. Here is a succinct summary:
+
+  * `0x01` - Halt at boot time and wait for debugger attach
+  * `0x02` - Send kernel debugging printf output to console
+  * `0x04` - Drop into debugger on non-maskable interrupt
+  * `0x08` - Send kernel debugging kprintf to serial port
+  * `0x10` - Make ddb(kdb) the default debugger
+  * `0x20` - Output diagnostics to system log
+  * `0x40` - Allow debugger to ARP and route
+  * `0x80` - Support old versions of gdb on newer systems
+  * `0x100` - Disable graphical panic dialog
+
+These can be combined, so `0x14e` is Disable graphic + Allow ARP + Send data to serial + Drop on NMI + Send data to console. `0x144` is another common variant; that just has less logging printed.
+
+== Non Maskable Interrupt ==
+
+The non-maskable interrupt, also known as the programmer's button, is invoked by pressing the power switch on most macs. Note that by enabling the NMI the power switch loses its touch-to-sleep or touch-to-shutdown property. If you are using a Mac where there is no power switch, you can also send Command+PowerKey (e.g. if your keyboard has a power button) or Command+Option+Control+Shift+Escape. 
+
+By pressing the NMI you gain access to the debugger immediately, and is useful when booting a system normally and then wanting to attach a remote debugger.
+
 = Steps =
 
   # `cd /path/to/maczfs`
