@@ -12,11 +12,11 @@ You need a mechanism for transferring files between the two computers. One way o
 
 You need to have enabled your target box to go into a debug state upon a kernel panic, or upon the power button being depressed (usually used to put the machine to sleep). This only needs to be done once per machine, since it's stored in hardware status.
 
-  # `sudo nvram boot-args="debug=0x14e"`
+  * `sudo nvram boot-args="debug=0x14e"`
 
 Alternatively, you can put it in the `/Library/Preferences/SystemConfiguration/com.apple.Boot.plist` under the `Kernel Flags` entry, which makes it suitable for virtual machines
 
-  # `/usr/libexec/PlistBuddy -c 'set ":Kernel Flags" debug=0x14e' /Library/Preferences/SystemConfiguration/com.apple.Boot.plist`
+  * `/usr/libexec/PlistBuddy -c 'set ":Kernel Flags" debug=0x14e' /Library/Preferences/SystemConfiguration/com.apple.Boot.plist`
  
 
 == Debug Flags ==
