@@ -29,9 +29,9 @@ For ease of subsequent modification, the code should be conditioned as follows:
 #endif /* __APPLE__ */
 }}}
 
-== ZFS_IOC_* not defined ==
+== ZFS_IOC_ not defined ==
 
-For various weird and whacky reasons, MacZFS needs to have 'zfs_cmd_t' defined before the IOCs are defined (see IOCTL). The net effect of this is any import that uses `libzfs_impl.h` needs to have `libzfs_ioctl.h` before it (assuming it uses the ZFS_IOC_* constants).
+For various weird and whacky reasons, MacZFS needs to have 'zfs_cmd_t' defined before the IOCs are defined (see IOCTL). The net effect of this is any import that uses `libzfs_impl.h` needs to have `libzfs_ioctl.h` before it (assuming it uses the ZFS_IOC_ constants). See [http://code.google.com/p/maczfs/issues/detail?id=57 Issue 57].
 
 In other words, this:
 
