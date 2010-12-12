@@ -53,3 +53,7 @@ needs to become this:
 #include "libzfs_impl.h"
 ...
 }}}
+
+== `IO_APPEND` vs `FAPPEND` ==
+
+Mac OS X uses IO_APPEND in the kernel to denote appending, instead of FAPPEND. So various `#ifdef` are set up to call with the same parameters but a switch of flag name.
