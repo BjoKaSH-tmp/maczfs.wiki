@@ -1,5 +1,21 @@
 #summary Understanding what they are
 
+= Panic decoding =
+
+To support easy debugging of panics (on Intel systems, currently) there is a tool in `support/decode-panic` which can generate a list of files, based on the below.
+
+You can acquire a copy of this by doing:
+
+{{{
+curl https://github.com/alblue/mac-zfs/raw/untested/support/panic-decode > panic-decode
+chmod a+x panic-decode
+panic-decode
+}}}
+
+It will attempt to find the latest ZFS panic and generate the symbols from it. This should be attatched to an issue report for ease of debugging in the future.
+
+Currently, it only works on Intel systems, and it does not check that the version of the kernel is the same as reported in the code. Caveat emptor.
+
 = Introduction =
 
   * You need to download a [http://developer.apple.com/hardwaredrivers/download/kerneldebugkits.html Kernel Debug Kit] which corresponds to your kernel (need to have a valid ADC account). It will be called something like `kernel_debug_kit_10.6.5_10h574.dmg`
