@@ -17,6 +17,9 @@ In any case, MacOS's architectural development path has been so stable that the 
   * _*Is there any negative ramification from the fact that Apple doesn't support ZFS?*_
 No.  The free software community loves its corporate benefactors, but they neither grant nor deny us the right to exist, and they don't define who we are as people.  Apple started things off in a big, big way and marshaled tremendous groundswell support, for which we're forever grateful.  They withdrew amicably from the project, in their corporate fashion; we picked up the pieces and moved on.  We regret to see them leave the project, and the whole world hopes that they return at any time.
 
+  * _*Does Apple support or interact with MacZFS?*_
+No, we have had no contact from any current Apple employees.  But we would love to hear from them, on any level!  Good job, guys.
+
   * _*Who is MacZFS intended for?  Is it easy to use?*_
 MacZFS is for people who have MacOS, who have data, and who really *care* about keeping *all* of their data.  It'll store your petabytes with raging speed, or it'll keep the bit-rotted bleeps and bloops out of your iTunes library.
 
@@ -127,9 +130,6 @@ We have lots of users, including primary MacZFS developers, who have a single-dr
 
   * _*Does ZFS run on iOS?*_
 LOL, [http://www.macworld.com/article/156796/2011/01/2011_predictions.html not to our knowledge]!
-
-  * _*Does Apple support or interact with MacZFS?*_
-No, we have had no contact from any current Apple employees.  The company was absolutely done with it.
 
   * _*How does it compare to Apple's 10a286 beta release?*_
 Apple obviously had done some amazing work, and we thank them for the partial source code release (all of which we have incorporated into MacZFS), but that release is considered to be totally obsolete.
