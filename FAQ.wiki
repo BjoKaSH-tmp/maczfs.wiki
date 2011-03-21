@@ -6,7 +6,7 @@
 MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  Then you're ready to [http://code.google.com/p/maczfs/wiki/GettingStarted partition your drives, make a zpool, and use ZFS].
 
   * What is the future of MacZFS?
-Development is moving along slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being motivated by pain and suffering to hack or fix it.
+Development is moving along slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being motivated by pain and suffering to hack or fix it.  Because it absolutely just works.
 
 However, we are *very* enthusiastically accepting any new developers or sponsors.  We will *joyfully* find any appropriate way to collaborate with [http://code.google.com/p/maczfs/wiki/TensComplement Ten's Complement] upon their imminent source code release.
 
