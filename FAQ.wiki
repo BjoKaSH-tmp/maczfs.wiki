@@ -11,7 +11,9 @@ Development is moving along, although slowly.  At the risk of sounding self-aggr
 However, we are *very* enthusiastically accepting any new developers or sponsors.  We will *joyfully* find any appropriate way to collaborate with [http://code.google.com/p/maczfs/wiki/TensComplement Ten's Complement] upon their imminent source code release.
 
   * Who is MacZFS intended for?  Is it easy to use?
-MacZFS is for people who have MacOS, who have data, and who really *like* keeping *all* of their data.  It'll store your petabytes with raging speed, or it'll keep the bit-rotted bleeps and bloops out of your iTunes library.  Assuming that you're not terrified of Terminal.app, it's about as easy as you make it.  The simplest MacZFS setup can begin with one partition on one hard drive, double-clicking the installer, and typing one or two commands.  Boom, guaranteed data integrity on all platforms, forever.  That may include dozens of terabytes and the ability to withstand the loss of several hard drives.  Then, all of your hard drives automatically pop up as one giant hard drive in the Finder from then on, just like any other hard drive.  No joke.
+MacZFS is for people who have MacOS, who have data, and who really *care* about keeping *all* of their data.  It'll store your petabytes with raging speed, or it'll keep the bit-rotted bleeps and bloops out of your iTunes library.
+
+Assuming that you're not terrified of Terminal.app, it's about as easy as you make it.  The simplest MacZFS setup can begin with one partition on one hard drive, double-clicking the installer, and typing one or two commands.  Boom, guaranteed data integrity on all platforms, forever.  That may include dozens of terabytes and the ability to withstand the loss of several hard drives.  Then, all of your hard drives automatically pop up as one giant hard drive in the Finder from then on, just like any other hard drive.  No joke.
 
 We have one user who quickly set up a four-drive array by himself, with no prior Unix experience, just by following instructions online, and with minimal post-installation configuration help from our volunteers on IRC.
 
