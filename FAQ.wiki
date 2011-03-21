@@ -71,7 +71,12 @@ Where 'N' is the version number.
 The unstable MacZFS 77, based on Oracle's {{{onnv_77}}} is at zpool version 9.
 
   * How does it compare to the current, free Solaris-based release?
-It's missing some very high-end features, including deduplication, raidz3, relocatable ZIL support.  It's missing some non-critical bug fixes.  It's missing some higher end performance enhancements.
+It's missing some very high-end features, including deduplication, raidz3, relocatable ZIL support.  It's missing some non-critical bug fixes (*please inform us if there are any critical bugs in onnv_74!*).  It's missing some higher end performance enhancements.
+
+If you have to ask whether you need any of that, then the answer is *no*.  For the rest of you, you almost certainly don't absolutely require it, at least not on your MacOS system.  You can still make a totally reliable and fast system with dozens of hard drives using the same strategies which almost all of the world's ZFS users still use anyway.  You can scale by striping your raidz1/2 vdevs, and you can speed it up by adding an SSD and/or a hard drive stripe for L2ARC and/or ZIL.
+
+  * What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?
+If that's the case, then you probably aren't reading this because you already know what to do.  ;-)  You can get another machine to use as a ZFS server running a different OS and share that via NFS, iSCSI, AFP, or whatever.  Or you can run, say, [http://openindiana.org OpenIndiana], inside a virtual machine such as VMware or VirtualBox hosted on MacOS, giving the VM access to a host file or to your raw hard drives containing its own zpool, and exporting that zpool back to the MacOS host using iSCSI/NFS/AFP.  *Whew*.  There are several people doing this, in order to achieve deduplication of things like source code repositories.
 
   * Can I boot from it?  Can I convert totally from HFS+ to ZFS?
 No, you can't boot from ZFS on MacOS.  MacOS can currently only boot from HFS+ volumes.  That would require another level of work.  It was said long ago, that some people migrated everything to ZFS except for /System and /Library.
@@ -103,6 +108,3 @@ Yes.  Lots of them.  They range from a huge number of personal installations, to
 
   * Is there any point of using it on a laptop?  What if I only have one hard drive?
 We have lots of users, including primary MacZFS developers, who have a single-drive laptop partitioned as HFS+ for booting and ZFS for data.  No problem.
-
-  * What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?
-You can get another machine to use as a ZFS server running a different OS and share that via NFS, iSCSI, AFP, or whatever.  Or you can run, say, [http://openindiana.org OpenIndiana], inside a virtual machine such as VMware or VirtualBox hosted on MacOS, giving the VM access to a host file or to your raw hard drives containing its own zpool, and exporting that zpool back to the MacOS host using iSCSI/NFS/AFP.  *Whew*.  There are several people doing this, in order to achieve deduplication of things like source code repositories.
