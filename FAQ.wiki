@@ -21,7 +21,7 @@ MacZFS suits the raw technological needs of Mac users who have the drive (ha!) t
 
 If you're reading this, then it's almost certainly for you.
 
-  * Can it fill and empty the Trash?
+  * Can it fill and empty the Trash in the normal Mac way?
 Yes!
 
   * Should I install one of the development versions, one that's not the stable version?  The number is higher!
