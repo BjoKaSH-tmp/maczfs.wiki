@@ -27,3 +27,6 @@ This is an upstream ZFS bug which will disappear upon the eventual porting of ne
 
   # *Spotlight doesn't really work with ZFS.*
 [http://groups.google.com/group/zfs-macos/browse_thread/thread/dfcda6a9b71b0dac Not really.]
+
+  # *Integrating ZFS more into the Finder.*
+[http://groups.google.com/group/zfs-macos/browse_thread/thread/d6add98139df1df5 Read this.]
