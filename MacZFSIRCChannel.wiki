@@ -6,7 +6,7 @@ On irc.freenode.net, there is channel #mac-zfs.  There are always several
 people idling there 24/7/365, and we'll read and respond eventually, if we're not active when you arrive.  So go ahead and talk.  Some of the most active people are dtm, JasonRM (of MacZFS and iPhone development fame), and VictorI (of Mac emulation fame).
 
 Also on irc.freenode.net, there is #zfs for access to people with an even broader and more general 
-and more professional ZFS experience.  Beware of platform bigots who scorn anything other than Solaris and FreeBSD.
+and more professional ZFS experience.  Beware of platform bigots who scorn anything other than Solaris and FreeBSD, or who believe that Apple can eliminate MacOS's ability to host ZFS.  We're all in the same boat!
 
 Standard IRC concepts definitely apply... don't ask to ask, don't poke 
 people to see if we're there because it's not a phone call or a customer service desk, just a bunch of peers hanging out and making this stuff work.  Just go right ahead and say whatever you know and 
