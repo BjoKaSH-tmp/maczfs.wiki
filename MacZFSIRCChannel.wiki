@@ -9,7 +9,7 @@ Also on irc.freenode.net, there is #zfs for access to people with an even broade
 and more professional ZFS experience.  Beware of platform bigots who scorn anything other than Solaris and FreeBSD, or who belligerently believe that ZFS on MacOS magically does not and can not exist.  We're all in the same boat!
 
 Standard IRC concepts definitely apply... don't ask to ask, don't poke 
-people to see if we're there because it's not a phone call or a customer service desk, just a bunch of peers hanging out and making this stuff work.  Just go right ahead and say whatever you know and 
+people to see if we're there because it's not a phone call or a customer service desk.  It's just a bunch of peers hanging out and making this stuff work.  Just go right ahead and say whatever you know and 
 we'll all eventually chat!
 
 You can get X-Chat Aqua at http://sourceforge.net/projects/xchataqua/ or for instant browser-based chat, go to http://webchat.freenode.net/ and enter your desired nickname and the channel "#mac-zfs".  Put us in your client's auto-connect list.
