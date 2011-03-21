@@ -6,7 +6,7 @@
 MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to [http://code.google.com/p/maczfs/wiki/GettingStarted partition your drives, make a zpool, and use ZFS].
 
   * _*On what systems does MacZFS run?*_
-Supported systems include any system running MacOS 10.5/10.6/10.7 or PureDarwin, with either PowerPC or Intel CPUs, 32-bit or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode and at least 1 or 2 GB of RAM are recommended on any ZFS platform.
+Supported systems include any system running MacOS 10.5/10.6/10.7 or [http://puredarwin.org PureDarwin], with either PowerPC or Intel CPUs, 32-bit or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode and at least 1 or 2 GB of RAM are recommended on any ZFS platform.
 
   * _*How stable is MacZFS?  Can I totally trust it?*_
 First and foremost, MacZFS is ZFS.  MacZFS 74.1 is a stable release based on Oracle's stable onnv_74.  It is from a timeframe where ZFS was already almost ten years mature, in massively widespread and large-scale enterprise usage, and was already several years beyond virtually any other storage platform in the world.  Its zpool version 8 is about a year or two behind the mainstream free release found in [http://openindiana.org/ OpenIndiana], but is nevertheless a highly venerable, stable, widely tested, and mature product.
@@ -45,7 +45,7 @@ Assuming that you're not terrified of Terminal.app, it's about as easy as you ma
 
 Then, all of your hard drives automatically pop up as one giant hard drive in the Finder from then on, just like any other hard drive.  Your files look and act exactly like any other files, appearing in all your applications, except that they're case-sensitive.  MacOS makes it all magically work just how you expected.
 
-We have one user who quickly set up a four-drive array by himself, with no prior Unix experience, just by following instructions online, and with minimal post-installation configuration help (how to use 'chmod') from our volunteers on IRC.  No joke.
+We have one intrepid user who quickly set up a four-drive raidz1 array by himself, with no prior Unix experience, just by following the instructions on this web site.  Then he got minimal post-installation configuration help (how to use 'chmod') from our volunteers on IRC.  No joke.
 
 Some people have a single laptop drive shared with HFS+, some people have eSATA JBODs on a Mac Mini, and some people have 16 terabytes on a Mac clone.  MacZFS can handle the biggest, most expensive setup that you can probably imagine seeing in your home or office.  Given any MacOS system, there is no limit to the size or complexity.
 
