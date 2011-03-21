@@ -1,4 +1,4 @@
-#summary Known issues, and hopefully their workarounds!
+#summary Known issues and workarounds
 
 =Known Issues=
 
