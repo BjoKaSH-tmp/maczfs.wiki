@@ -8,6 +8,8 @@ Supported systems include any system running MacOS 10.5/10.6/10.7 with either Po
   * How stable is MacZFS?  Can I totally trust it?
 MacZFS 74.1 is a stable release based on Oracle's onnv_74.  It is from a timeframe where ZFS was already almost ten years mature, in massively widespread and large-scale enterprise usage, and was already several years beyond virtually any other storage platform in the world.  Its zpool version 8 is about a year or two behind the mainstream free release found in OpenIndiana, but is nevertheless a highly venerable, stable, widely tested, and mature product.
 
+Kernel panics are truly rare, and are unheard of for most users.  If your system crashes, you can be sure that all of your data will still be there.  There have been no reported cases of data loss using any implementation of ZFS on MacOS in recent history.  That spans years, if ever.
+
 We believe it to be the best storage solution currently available for most MacOS users, at any price.
 
 Your typical point of comparison on MacOS is HFS+.  We hope that helps to put things into perspective.
