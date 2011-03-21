@@ -6,7 +6,7 @@
 A raidz will sometimes not replace a vdev that was previously pulled during replacement, instead leaving 2 devices in 'replacing' status, and the pool in a degraded state.
 Example:
 {{{
-dtm$ zpool status big 
+$ zpool status big 
   pool: big 
  state: DEGRADED 
  scrub: resilver completed with 0 errors on Sun Mar 13 01:46:16 2011 
