@@ -28,7 +28,7 @@ Kernel panics are truly rare, and are unheard of for most users.  If your system
 
 We believe it to be the best storage solution currently available for most MacOS users, at any price.
 
-Your typical point of comparison on MacOS is HFS+.  So let's rephrase the question.  Do you consider HFS+ to be perfectly stable?  Do you trust HFS+ with your money and your time?  We hope that helps to put things into perspective.
+Your typical point of comparison on MacOS is the mighty HFS+.  So let's rephrase the question.  Do you consider HFS+ to be perfectly stable?  Do you trust HFS+ with your money and your time?  Is all of your HFS+ data still there?  Are you sure?  We hope that helps to put things into perspective.
 
   * What software versions and features does MacZFS support?
 MacZFS 74.1 is the current stable release, based on Oracle's {{{onnv_74}}}, providing zpool version 8 and zfs version 2.  This supports L2ARC, hot spares, raidz2/mirror/stripe, gzip compression, separate ZIL devices, and every bit of bit-for-bit data integrity guarantee that ZFS ever provided.  Zpool version 8 is a highly venerable and mature codebase which provides all functionality and integrity that are absolutely essential.
