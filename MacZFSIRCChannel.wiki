@@ -3,7 +3,7 @@
 = MacZFS IRC Channel =
 
 On irc.freenode.net, there is channel #mac-zfs.  There are always several 
-people idling there 24/7/365, and we'll read and respond even if we're not active.  I'm there every day.  Some of the most active people are dtm, JasonRM (of MacZFS and iPhone development fame), and VictorI (of Mac emulation fame).
+people idling there 24/7/365, and we'll read and respond eventually, if we're not active when you arrive.  So go ahead and talk.  Some of the most active people are dtm, JasonRM (of MacZFS and iPhone development fame), and VictorI (of Mac emulation fame).
 
 Also on irc.freenode.net, there is #zfs for access to people with an even broader and more general 
 and more professional ZFS experience.  Beware of platform bigots who scorn anything other than Solaris and FreeBSD.
