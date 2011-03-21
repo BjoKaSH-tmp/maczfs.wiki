@@ -131,7 +131,7 @@ Yes, but not directly.  Time Machine, itself, requires either a raw block device
 See [http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x this] or [http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html this].
 
   * _*Does anyone have MacZFS in commercial production, with their reputations staked on it?*_
-Yes.  Lots of them.  They range from a huge number of personal installations, to consultants and offices, to several unattended Mac Mini server deployments in dental offices.  Some people have some *serious* hardware and livelihoods devoted to MacZFS.  If they have critical problems, it's safe to bet that we hear about them.  Check the mailing list archives and IRC channel for stories!
+Yes, although it's impossible to count the users of free software.  They range from personal installations, to consultants, to several unattended Mac Mini server deployments in dental offices.  All ZFS users tend to have some *serious* hardware and livelihoods devoted to it.  If they have critical problems, it's safe to bet that we hear about them.  Check the mailing list archives and IRC channel for stories!
 
   * _*Is there any point of using it on a laptop?  What if I only have one hard drive?*_
 We have lots of users, including primary MacZFS developers, who have a single-drive laptop partitioned as HFS+ for booting and ZFS for data.  No problem.  And ZFS can give you some single-drive redundancy anyway by [http://blogs.sun.com/relling/entry/zfs_copies_and_data_protection making copies].
