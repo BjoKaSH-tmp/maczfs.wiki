@@ -74,6 +74,11 @@ Yes.  ZFS was always designed to be portable and to respect crossplatform behavi
 
 If you do not, it will be permanently unreadable in any ZFS system of a lower zpool version, such as MacZFS 74.  In this case, you will have to *copy* your data over from the previous system to another zpool on your MacZFS system.  You can use {{{zfs send}}} to preserve all basic ZFS metadata, or use the totally generic rsync.
 
+Beware of filenames containing non-ASCII characters. Any such filename needs to be encoded in utf-8 with MacOS's peculiar normalization, or you won't be able to access the file on MacOS, not 
+even to delete it.
+
+And as with any cross-platform filesystem access, beware of [http://en.wikipedia.org/wiki/Access_control_list ACL] incompatibilities.
+
   * Does anyone have MacZFS in commercial production, with their reputations staked on it?
 Yes.  Lots of them.  They range from a huge number of personal installations, to consultants and offices, to several unattended Mac Mini server deployments in dental offices.  Some people have some *serious* hardware and livelihoods devoted to MacZFS.  If they have critical problems, it's safe to bet that we hear about them.  Check the mailing list archives and IRC channel for stories!
 
