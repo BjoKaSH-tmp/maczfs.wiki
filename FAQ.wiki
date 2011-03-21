@@ -6,9 +6,13 @@
 MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to [http://code.google.com/p/maczfs/wiki/GettingStarted partition your drives, make a zpool, and use ZFS].
 
   * What is the future of MacZFS?
-Development is moving along, although slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project for a niche community, and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being motivated by pain and suffering to hack or fix it.  Because it absolutely just works.
+Development is moving along, although slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project for a niche community, and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being motivated by pain and suffering to hack or fix it.
+
+Because it absolutely just works.
 
 However, we are *very* enthusiastically accepting any new developers or sponsors.  We will *joyfully* find any appropriate way to collaborate with [http://code.google.com/p/maczfs/wiki/TensComplement Ten's Complement] upon their imminent source code release.
+
+In any case, MacOS's architectural development path has been so stable that the old svn 119 ZFS still loads on MacOS 10.6, and MacZFS 74 loads on MacOS 10.7 beta.
 
   * Who is MacZFS intended for?  Is it easy to use?
 MacZFS is for people who have MacOS, who have data, and who really *care* about keeping *all* of their data.  It'll store your petabytes with raging speed, or it'll keep the bit-rotted bleeps and bloops out of your iTunes library.
@@ -81,7 +85,7 @@ If you have to ask whether you need any of that, then the answer is *no*.  For t
 If that's the case, then you probably aren't reading this because you already know what to do.  ;-)  You can get another machine to use as a ZFS server running a different OS and share that via NFS, iSCSI, AFP, or whatever.  Or you can run, say, [http://openindiana.org OpenIndiana], inside a virtual machine such as VMware or VirtualBox hosted on MacOS, giving the VM access to a host file or to your raw hard drives containing its own zpool, and exporting that zpool back to the MacOS host using iSCSI/NFS/AFP.  *Whew*.  There are several people doing this, in order to achieve deduplication of things like source code repositories.
 
   * Can I boot from it?  Can I convert totally from HFS+ to ZFS?
-No, you can't boot from ZFS on MacOS.  MacOS can currently only boot from HFS+ volumes.  That would require another level of work.  It was said long ago, that some people migrated everything to ZFS except for /System and /Library.
+No, you can't boot from ZFS on MacOS.  MacOS can currently only boot from HFS+ volumes.  [http://groups.google.com/group/zfs-macos/browse_thread/thread/69c3e7b098a691e2 That would require another level of work].  It was said years ago, that some people migrated everything to ZFS except for /System and /Library.
 
 Furthermore, if you have auto-login enabled for your user's desktop, it is recommended that you keep your ~/Library on HFS+ just in case ZFS hasn't mounted by the time your user has logged in.
 
@@ -110,3 +114,6 @@ Yes.  Lots of them.  They range from a huge number of personal installations, to
 
   * Is there any point of using it on a laptop?  What if I only have one hard drive?
 We have lots of users, including primary MacZFS developers, who have a single-drive laptop partitioned as HFS+ for booting and ZFS for data.  No problem.
+
+  * Does ZFS run on iOS?
+LOL, [http://www.macworld.com/article/156796/2011/01/2011_predictions.html not to our knowledge]!
