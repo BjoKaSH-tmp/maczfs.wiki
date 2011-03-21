@@ -18,13 +18,13 @@ We believe it to be the best storage solution currently available for most MacOS
 Your typical point of comparison on MacOS is the mighty HFS+.  So let's rephrase the question.  Do you consider HFS+ to be perfectly stable?  Do you trust HFS+ with your money and your time?  Is all of your HFS+ data still there?  Are you sure?  We hope that helps to put things into perspective.
 
   * _*What is the future of MacZFS?*_
-Development is moving along, although slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project for a niche community, and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being motivated by pain and suffering to hack or fix it.
+Development is moving along, although slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project for a niche community, and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being forced by pain and suffering to hack or fix it.
 
-Because it absolutely just works.
+Because as far as we know, it absolutely just works.
 
 However, we are *very* enthusiastically accepting any new developers or sponsors.  We will *joyfully* find any appropriate way to collaborate with [http://code.google.com/p/maczfs/wiki/TensComplement Ten's Complement] upon their imminent source code release.
 
-In any case, MacOS's architectural development path has been so stable that the old svn 119 ZFS still loads on MacOS 10.6, and MacZFS 74 loads on MacOS 10.7 beta.
+In any case, MacOS's architectural development path has been so stable that the old svn 119 ZFS still loads on MacOS 10.6, and MacZFS 74 loads on MacOS 10.7 beta.  So we expect it to continue to work.
 
   * _*Does Apple support or interact with MacZFS?*_
 No, we have had no contact from any current Apple employees.  But we would love to hear from past or present Apple employees, on any level!  Good job, guys.  We're kinda fans.
