@@ -3,7 +3,7 @@
 = Frequently Asked Questions about MacZFS =
 
   * Where do I get MacZFS and how do I install it?
-MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes MacZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to [http://code.google.com/p/maczfs/wiki/GettingStarted partition your drives, make a zpool, and use ZFS].
+MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to [http://code.google.com/p/maczfs/wiki/GettingStarted partition your drives, make a zpool, and use ZFS].
 
   * What is the future of MacZFS?
 Development is moving along, although slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project for a niche community, and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being motivated by pain and suffering to hack or fix it.  Because it absolutely just works.
