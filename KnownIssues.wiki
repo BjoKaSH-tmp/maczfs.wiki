@@ -2,7 +2,7 @@
 
 =Known Issues=
 
-  # *zpool cannot complete a 'replace' operation.*
+  * *zpool cannot complete a 'replace' operation.*
 A raidz will sometimes not replace a vdev that was previously pulled during replacement, instead leaving 2 devices in 'replacing' status, and the pool in a degraded state.
 Example:
 {{{
@@ -25,8 +25,8 @@ disk3
 
 This is an upstream ZFS bug which will disappear upon the eventual porting of newer code. http://bugs.opensolaris.org/bugdatabase/view_bug.do?bug_id=6782540
 
-  # *Spotlight doesn't really work with ZFS.*
+  * *Spotlight doesn't really work with ZFS.*
 [http://groups.google.com/group/zfs-macos/browse_thread/thread/dfcda6a9b71b0dac Not really.]
 
-  # *Integrating ZFS more into the Finder.*
+  * *Integrating ZFS more into the Finder.*
 [http://groups.google.com/group/zfs-macos/browse_thread/thread/d6add98139df1df5 Read this.]
