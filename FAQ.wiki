@@ -38,14 +38,14 @@ When Apple left, the world missed out on a lot of anticipated software gifts, to
 
 Apple continues to actively bolster countless free software projects and open standards that we all use daily.  We regret to see them leave the project, and the whole world hopes that they return at any time.
 
-  * _*Who is MacZFS intended for?  Is it easy to use?  Does it work like a normal hard drive?*_
+  * _*Who is MacZFS intended for?  Is it easy to set up?  Is it Mac-like?*_
 MacZFS is for people who have MacOS, who have data, and who really *care* about keeping *all* of their data.  It'll store your petabytes with raging speed, or it'll keep the bit-rotted bleeps and bloops out of your iTunes library.
 
 Assuming that you're not terrified of Terminal.app, it's about as easy as you make it.  The simplest MacZFS setup can begin with one partition on one hard drive, double-clicking the installer, and typing one or two commands.  Boom, guaranteed data integrity on all platforms, forever.  That may include dozens of terabytes and the ability to withstand the loss of several hard drives.
 
 Then, all of your hard drives automatically pop up as one giant hard drive in the Finder from then on, just like any other hard drive.  Your files look and act exactly like any other files, appearing in all your applications, except that they're case-sensitive.  MacOS makes it all magically work just how you expected.
 
-We have one user who quickly set up a four-drive array by himself, with no prior Unix experience, just by following instructions online, and with minimal post-installation configuration help from our volunteers on IRC.
+We have one user who quickly set up a four-drive array by himself, with no prior Unix experience, just by following instructions online, and with minimal post-installation configuration help (how to use 'chmod') from our volunteers on IRC.  No joke.
 
 Some people have a single laptop drive shared with HFS+, some people have eSATA JBODs on a Mac Mini, and some people have 16 terabytes on a Mac clone.  MacZFS can handle the biggest, most expensive setup that you can probably imagine seeing in your home or office.  Given any MacOS system, there is no limit to the size or complexity.
 
