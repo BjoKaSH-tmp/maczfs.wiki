@@ -119,3 +119,9 @@ We have lots of users, including primary MacZFS developers, who have a single-dr
 
   * _*Does ZFS run on iOS?*_
 LOL, [http://www.macworld.com/article/156796/2011/01/2011_predictions.html not to our knowledge]!
+
+  * _*Does Apple support or interact with MacZFS?*_
+No, we have had no contact from any current Apple employees.  The company was absolutely done with it.
+
+  * _*How does it compare to Apple's 10a286 beta release?*_
+Apple obviously had done some amazing work, and we thank them for the partial source code release (all of which we have incorporated into MacZFS), but that release is considered to be totally obsolete.
