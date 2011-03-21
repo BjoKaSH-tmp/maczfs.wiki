@@ -18,6 +18,12 @@ MacZFS suits the raw technological needs of Mac users who have the drive (ha!) t
 
 If you're reading this, then it's almost certainly for you.
 
+  * Should I install one of the development versions, one that's not the stable version?  The number is higher!
+No!
+
+  * Well, I did.  And I learned my lesson.  How do I go back?
+You should [http://code.google.com/p/maczfs/wiki/Uninstalling completely uninstall it], reboot, and then install the latest stable package.  If you had created a zpool with a zpool version higher than that which is supported by the stable release, then you must either destroy and recreate that zpool, or you must use the development MacZFS to create an additional and backward-compatible zpool on another partition using {{{zpool create -o version=8 penitentpool}}} and then copy your data.
+
   * On what systems does MacZFS run?
 Supported systems include any system running MacOS 10.5/10.6/10.7 or PureDarwin, with either PowerPC or Intel CPUs, 32-bit or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode and at least 1 or 2 GB of RAM are recommended on any ZFS platform.
 
@@ -91,4 +97,4 @@ Yes.  Lots of them.  They range from a huge number of personal installations, to
 We have lots of users, including primary MacZFS developers, who have a single-drive laptop partitioned as HFS+ for booting and ZFS for data.  No problem.
 
   * What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?
-You can get another machine to use as a ZFS server running a different OS and share that via NFS, iSCSI, AFP, or whatever.  Or you can run, say, OpenIndiana, inside a virtual machine such as VMware or VirtualBox hosted on MacOS, giving the VM access to a host file or to your raw hard drives containing its own zpool, and exporting that zpool back to the MacOS host using iSCSI/NFS/AFP.  *Whew*.  There are several people doing this, in order to achieve deduplication of things like source code repositories.
+You can get another machine to use as a ZFS server running a different OS and share that via NFS, iSCSI, AFP, or whatever.  Or you can run, say, [http://openindiana.org OpenIndiana], inside a virtual machine such as VMware or VirtualBox hosted on MacOS, giving the VM access to a host file or to your raw hard drives containing its own zpool, and exporting that zpool back to the MacOS host using iSCSI/NFS/AFP.  *Whew*.  There are several people doing this, in order to achieve deduplication of things like source code repositories.
