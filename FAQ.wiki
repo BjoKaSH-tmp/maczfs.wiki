@@ -109,7 +109,7 @@ And as with any cross-platform filesystem access, beware of [http://en.wikipedia
   * _*Can I host my Time Machine archives on ZFS?*_
 Yes, but not directly.  Time Machine, itself, requires either a raw block device formatted with HFS+, or the latest version of AFP.  To host your Time Machine directly on ZFS, directly on MacOS, you must set up an AFP server such as netatalk on your LAN or on localhost.  Alternately, if your ZFS is hosted on a platform other than MacOS, you can export it to MacOS as an iSCSI device, and format that as HFS+.
 
-See [http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x this] or [this http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html].
+See [http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x this] or [http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html this].
 
   * _*Does anyone have MacZFS in commercial production, with their reputations staked on it?*_
 Yes.  Lots of them.  They range from a huge number of personal installations, to consultants and offices, to several unattended Mac Mini server deployments in dental offices.  Some people have some *serious* hardware and livelihoods devoted to MacZFS.  If they have critical problems, it's safe to bet that we hear about them.  Check the mailing list archives and IRC channel for stories!
