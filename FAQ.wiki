@@ -94,6 +94,9 @@ Furthermore, if you have auto-login enabled for your user's desktop, it is recom
   * _*Will my ZFS volumes automatically appear upon boot?*_
 Yes, if you followed the instructions in the [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started guide].  If not, such as with zpools you moved from another system, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.  FIXME: document this.
 
+  * _*Does MacZFS work with Spotlight?*_
+[http://groups.google.com/group/zfs-macos/browse_thread/thread/dfcda6a9b71b0dac Not really.]
+
   * _*Can I share zpools between other operating systems such as Linux, FreeBSD, or Solaris?*_
 Yes.  ZFS was always designed to be portable and to respect crossplatform behavior, including endianness.  As with almost any other data format, you have to use the lowest common denominator of versions.  MacZFS 74 supports zpool version 8.  So if you create a zpool on MacZFS, it'll work on any recent version of Linux, FreeBSD, or Solaris.  But if you create a zpool on those other systems, you must create it at version 8 using this:
 
