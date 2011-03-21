@@ -14,6 +14,9 @@ However, we are *very* enthusiastically accepting any new developers or sponsors
 
 In any case, MacOS's architectural development path has been so stable that the old svn 119 ZFS still loads on MacOS 10.6, and MacZFS 74 loads on MacOS 10.7 beta.
 
+  * _*Is there any negative ramification from the fact that Apple doesn't support ZFS?*_
+No.  The free software community loves its corporate benefactors, but they neither grant nor deny us the right to exist, and they don't define who we are as people.  Apple started things off in a big, big way and marshaled tremendous groundswell support, for which we're forever grateful.  They withdrew amicably from the project, in their corporate fashion; we picked up the pieces and moved on.  We regret to see them leave the project, and the whole world hopes that they return at any time.
+
   * _*Who is MacZFS intended for?  Is it easy to use?*_
 MacZFS is for people who have MacOS, who have data, and who really *care* about keeping *all* of their data.  It'll store your petabytes with raging speed, or it'll keep the bit-rotted bleeps and bloops out of your iTunes library.
 
@@ -77,9 +80,9 @@ Where 'N' is the version number.
 The unstable MacZFS 77, based on Oracle's {{{onnv_77}}} is at zpool version 9.
 
   * _*How does it compare to the current, free Solaris-based release?*_
-It's missing some very high-end features, including deduplication, raidz3, relocatable ZIL support, and it's missing case insensitivity.  It's missing some non-critical bug fixes (*please inform us if there are any critical bugs in onnv_74!*).  It's missing some higher end performance enhancements.
+It's missing some very high-end features, including deduplication, raidz3, relocatable ZIL support, ACL support, and it's missing case insensitivity.  It's missing some non-critical bug fixes (*please inform us if there are any critical bugs in onnv_74!*).  It's missing some higher end performance enhancements.
 
-If you have to ask whether you need any of that, then the answer is *no*.  For the rest of you, you almost certainly don't absolutely require it, at least not on your MacOS system.  You can still make a totally reliable and fast system with dozens of hard drives using the same strategies which almost all of the world's ZFS users still use anyway.  You can scale by striping your raidz1/2 vdevs, and you can speed it up by adding an SSD and/or a hard drive stripe for L2ARC and/or ZIL.
+If you have to ask whether you need any of that, then the answer is *no*.  For the rest of you, you almost certainly don't absolutely require it, at least not on your MacOS system.  You can still make a totally reliable and fast system with dozens of hard drives using the same strategies which almost all of the world's ZFS users still use anyway.  You can scale by striping your raidz1/2 vdevs, and you can speed it up by adding an SSD and/or a hard drive stripe for L2ARC and/or ZIL.  And you can make sparse bundles containing HFS+, for your case insensitivity.
 
   * _*What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?*_
 If that's the case, then you probably aren't reading this because you already know what to do.  ;-)  You can get another machine to use as a ZFS server running a different OS and share that via NFS, iSCSI, AFP, or whatever.  Or you can run, say, [http://openindiana.org OpenIndiana], inside a virtual machine such as VMware or VirtualBox hosted on MacOS, giving the VM access to a host file or to your raw hard drives containing its own zpool, and exporting that zpool back to the MacOS host using iSCSI/NFS/AFP.  *Whew*.  There are several people doing this, in order to achieve deduplication of things like source code repositories.
