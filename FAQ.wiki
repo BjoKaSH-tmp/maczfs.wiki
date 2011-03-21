@@ -77,7 +77,7 @@ Where 'N' is the version number.
 The unstable MacZFS 77, based on Oracle's {{{onnv_77}}} is at zpool version 9.
 
   * _*How does it compare to the current, free Solaris-based release?*_
-It's missing some very high-end features, including deduplication, raidz3, relocatable ZIL support.  It's missing some non-critical bug fixes (*please inform us if there are any critical bugs in onnv_74!*).  It's missing some higher end performance enhancements.
+It's missing some very high-end features, including deduplication, raidz3, relocatable ZIL support, and it's missing case insensitivity.  It's missing some non-critical bug fixes (*please inform us if there are any critical bugs in onnv_74!*).  It's missing some higher end performance enhancements.
 
 If you have to ask whether you need any of that, then the answer is *no*.  For the rest of you, you almost certainly don't absolutely require it, at least not on your MacOS system.  You can still make a totally reliable and fast system with dozens of hard drives using the same strategies which almost all of the world's ZFS users still use anyway.  You can scale by striping your raidz1/2 vdevs, and you can speed it up by adding an SSD and/or a hard drive stripe for L2ARC and/or ZIL.
 
@@ -87,7 +87,9 @@ If that's the case, then you probably aren't reading this because you already kn
   * _*Can I boot from ZFS?  Can I convert totally from HFS+ to ZFS?*_
 No, you can't boot from ZFS on MacOS.  MacOS can currently only boot from HFS+ volumes.  [http://groups.google.com/group/zfs-macos/browse_thread/thread/69c3e7b098a691e2 That would require another level of work].
 
-You can move almost everything to ZFS.  It was said years ago, that some people migrated everything to ZFS except for /System and /Library.  But some apps, such as Adobe Creative Suite, and some of the art from Final Cut Studio, are case-insensitive.  And MacZFS doesn't support case insensitivity, requiring you to install them to HFS+-formatted DMGs using symlinks or something like that.
+You can move almost everything to ZFS.  It was said years ago, that some people migrated everything to ZFS except for /System and /Library.  The other issue is [http://groups.google.com/group/zfs-macos/browse_thread/thread/00651a71ebc64448 a lack of case insensitivity in MacZFS].
+
+Some apps, such as Adobe Creative Suite, and some of the art from Final Cut Studio, are case-insensitive.  And MacZFS doesn't support case insensitivity, requiring you to install them to HFS+-formatted DMGs using symlinks or something like that.
 
 Furthermore, if you have auto-login enabled for your user's desktop, it is recommended that you keep your ~/Library on HFS+ just in case ZFS hasn't mounted by the time your user has logged in.
 
