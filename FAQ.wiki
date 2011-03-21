@@ -79,8 +79,16 @@ even to delete it.
 
 And as with any cross-platform filesystem access, beware of [http://en.wikipedia.org/wiki/Access_control_list ACL] incompatibilities.
 
+  * Can I host my Time Machine archives on ZFS?
+Yes, but not directly.  Time Machine, itself, requires either a raw block device formatted with HFS+, or the latest version of AFP.  To host your Time Machine directly on ZFS, directly on MacOS, you must set up an AFP server such as netatalk on your LAN or on localhost.  Alternately, if your ZFS is hosted on a platform other than MacOS, you can export it to MacOS as an iSCSI device, and format that as HFS+.
+
+See [http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x this] or [this http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html].
+
   * Does anyone have MacZFS in commercial production, with their reputations staked on it?
 Yes.  Lots of them.  They range from a huge number of personal installations, to consultants and offices, to several unattended Mac Mini server deployments in dental offices.  Some people have some *serious* hardware and livelihoods devoted to MacZFS.  If they have critical problems, it's safe to bet that we hear about them.  Check the mailing list archives and IRC channel for stories!
 
   * Is there any point of using it on a laptop?  What if I only have one hard drive?
 We have lots of users, including primary MacZFS developers, who have a single-drive laptop partitioned as HFS+ for booting and ZFS for data.  No problem.
+
+  * What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?
+You can get another machine to use as a ZFS server running a different OS and share that via NFS, iSCSI, AFP, or whatever.  Or you can run, say, OpenIndiana, inside a virtual machine such as VMware or VirtualBox hosted on MacOS, giving the VM access to a host file or to your raw hard drives containing its own zpool, and exporting that zpool back to the MacOS host using iSCSI/NFS/AFP.  *Whew*.  There are several people doing this, in order to achieve deduplication of things like source code repositories.
