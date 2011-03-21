@@ -29,7 +29,7 @@ No, we have had no contact from any current Apple employees.  But we would love 
   * _*Is there any negative ramification from the fact that Apple doesn't support ZFS?*_
 No.  Thanks to Sun's initial release years ago, ZFS is forever free software.  The free software volunteer community loves its corporate benefactors, but corporations neither grant nor deny a community its right to exist, and they don't define who the community are as people.  Not even those who own all of the copyrights, as long as the software is truly free.
 
-Apple started things off in a big, big way and marshaled tremendous groundswell support, for which we're forever grateful.  The company withdrew amicably from the project, in their impersonally policy-driven corporate fashion; we picked up the pieces and moved on.  The canonical free ZFS platform -- the whole operating system of OpenSolaris -- has been completely discontinued, and their community did likewise.
+Apple started things off in a big, big way and marshaled tremendous groundswell support, for which we're forever grateful.  The company withdrew amicably from the project, in their impersonally policy-driven corporate fashion; we picked up the pieces and moved on.  When Apple left, the world missed out on a lot of anticipated software gifts, to which the world was never entitled to begin with.  Similarly, the canonical free ZFS platform -- the whole operating system of OpenSolaris -- has been completely discontinued by Oracle, and their community carried on nevertheless.
 
 Apple continues to actively bolster countless free software projects and open standards that we all use daily.  We regret to see them leave the project, and the whole world hopes that they return at any time.
 
