@@ -2,18 +2,6 @@
 
 = Frequently Asked Questions about MacZFS =
 
-  * On what systems does MacZFS run?
-Supported systems include any system running MacOS 10.5/10.6/10.7 with either PowerPC or Intel, 32-bit or 64-bit.
-
-  * How stable is MacZFS?  Can I totally trust it?
-MacZFS 74.1 is a stable release based on Oracle's onnv_74.  It is from a timeframe where ZFS was already almost ten years mature, in massively widespread and large-scale enterprise usage, and was already several years beyond virtually any other storage platform in the world.  Its zpool version 8 is about a year or two behind the mainstream free release found in OpenIndiana, but is nevertheless a highly venerable, stable, widely tested, and mature product.
-
-Kernel panics are truly rare, and are unheard of for most users.  If your system crashes, you can be sure that all of your data will still be there.  There have been no reported cases of data loss using any implementation of ZFS on MacOS in recent history.  That spans years, if ever.
-
-We believe it to be the best storage solution currently available for most MacOS users, at any price.
-
-Your typical point of comparison on MacOS is HFS+.  We hope that helps to put things into perspective.
-
   * Who is MacZFS intended for?
 The easiest answer is that it's *generally* for system administrators and people who follow that mentality.  Its one-time initial setup is command line only, but ideally you just set it up and forget it.  It automatically shows up in Finder and uses the Trash, just like any hard drive.  You just need to develop a basic storage strategy, about how to use your hard drives, and you can chat with us on the mailing list or on IRC to quickly sum one up.
 
@@ -23,8 +11,46 @@ We have one user who set up a four-drive array by himself, with no prior Unix ex
 
 MacZFS suits the raw technological needs of Mac users who have the drive (ha!) to set it up, ranging from personal to small enterprise level users.  If you're reading this, then it's almost certainly for you.
 
+  * On what systems does MacZFS run?
+Supported systems include any system running MacOS 10.5/10.6/10.7 with either PowerPC or Intel CPUs, 32-bit or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode is recommended on any ZFS platform.
+
+  * What features does it support?
+The stable release supports hot spares, raidz2/mirror/stripe, gzip compression, separate ZIL devices.
+{{{dtm$ zpool upgrade -v
+This system is currently running ZFS pool version 8.
+
+The following versions are supported:
+
+VER  DESCRIPTION
+---  --------------------------------------------------------
+ 1   Initial ZFS version
+ 2   Ditto blocks (replicated metadata)
+ 3   Hot spares and double parity RAID-Z
+ 4   zpool history
+ 5   Compression using the gzip algorithm
+ 6   pool properties
+ 7   Separate intent log devices
+ 8   Delegated administration
+For more information on a particular version, including supported releases, see:
+
+http://www.opensolaris.org/os/community/zfs/version/N
+
+Where 'N' is the version number.}}}
+
+  * How stable is MacZFS?  Can I totally trust it?
+MacZFS 74.1 is a stable release based on Oracle's onnv_74.  It is from a timeframe where ZFS was already almost ten years mature, in massively widespread and large-scale enterprise usage, and was already several years beyond virtually any other storage platform in the world.  Its zpool version 8 is about a year or two behind the mainstream free release found in [http://openindiana.org/ OpenIndiana], but is nevertheless a highly venerable, stable, widely tested, and mature product.
+
+Kernel panics are truly rare, and are unheard of for most users.  If your system crashes, you can be sure that all of your data will still be there.  There have been no reported cases of data loss using any implementation of ZFS on MacOS in recent history.  That spans years, if ever.
+
+We believe it to be the best storage solution currently available for most MacOS users, at any price.
+
+Your typical point of comparison on MacOS is HFS+.  We hope that helps to put things into perspective.
+
+* Is it missing out on anything compared to the current, free Solaris-based release?
+It's missing some features, including deduplication, raidz3, relocatable ZIL support.
+
   * Does anyone have MacZFS in commercial production?
-Yes.  Lots of them.  They range from a huge number of large personal installations, to consultants and offices, to unattended Mac server deployments in dental offices.  Check the mailing list archives for stories!
+Yes.  Lots of them.  They range from a huge number of personal installations, to consultants and offices, to unattended Mac server deployments in dental offices.  Check the mailing list archives for stories!
 
   * Where do I get MacZFS and how do I install it?
 MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  Then you're ready to [http://code.google.com/p/maczfs/wiki/GettingStarted partition your drives, make a zpool, and use ZFS].
