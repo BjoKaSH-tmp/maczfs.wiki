@@ -14,11 +14,11 @@ However, we are *very* enthusiastically accepting any new developers or sponsors
 
 In any case, MacOS's architectural development path has been so stable that the old svn 119 ZFS still loads on MacOS 10.6, and MacZFS 74 loads on MacOS 10.7 beta.
 
+  * _*Does Apple support or interact with MacZFS?*_
+No, we have had no contact from any current Apple employees.  But we would love to hear from past or present Apple employees, on any level!  Good job, guys.
+
   * _*Is there any negative ramification from the fact that Apple doesn't support ZFS?*_
 No.  The free software community loves its corporate benefactors, but they neither grant nor deny us the right to exist, and they don't define who we are as people.  Apple started things off in a big, big way and marshaled tremendous groundswell support, for which we're forever grateful.  They withdrew amicably from the project, in their corporate fashion; we picked up the pieces and moved on.  We regret to see them leave the project, and the whole world hopes that they return at any time.
-
-  * _*Does Apple support or interact with MacZFS?*_
-No, we have had no contact from any current Apple employees.  But we would love to hear from them, on any level!  Good job, guys.
 
   * _*Who is MacZFS intended for?  Is it easy to use?*_
 MacZFS is for people who have MacOS, who have data, and who really *care* about keeping *all* of their data.  It'll store your petabytes with raging speed, or it'll keep the bit-rotted bleeps and bloops out of your iTunes library.
