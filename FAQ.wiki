@@ -10,7 +10,7 @@ MacZFS 74.1 is a stable release based on Oracle's onnv_74.  It is from a timefra
 
 We believe it to be the best storage solution currently available for most MacOS users, at any price.
 
-And your built-in alternative in MacOS is HFS+.
+Your typical point of comparison on MacOS is HFS+.  We hope that helps to put things into perspective.
 
   * Who is MacZFS intended for?
 The easiest answer is that it's *generally* for system administrators and people who follow that mentality.  Its one-time initial setup is command line only, but ideally you just set it up and forget it.  It automatically shows up in Finder and uses the Trash, just like any hard drive.  You just need to develop a basic storage strategy, about how to use your hard drives, and you can chat with us on the mailing list or on IRC to quickly sum one up.
