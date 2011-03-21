@@ -29,7 +29,7 @@ No, we have had no contact from any current Apple employees.  But we would love 
   * _*Is there any negative ramification from the fact that Apple doesn't support ZFS?*_
 No.  Thanks to Sun's initial release years ago, ZFS is forever free software.  The free software volunteer community loves its corporate benefactors, but corporations neither grant nor deny a community its right to exist, and they don't define who the community are as people.  Not even those who own all of the copyrights, as long as the software is truly free.
 
-Apple started things off in a big, big way.  They marshaled a global groundswell of awareness and support for ZFS and for the concept of data integrity, for which the MacZFS project forever grateful.  The company withdrew amicably from the project, in their impersonally policy-driven corporate fashion; we picked up the pieces and moved on.  We maintained the viability and market share of ZFS on MacOS beyond *two* -- going on three -- major operating system releases, should they ever return.
+Apple started things off in a big, big way.  They marshalled a global groundswell of awareness and support for ZFS and for the concept of data integrity, for which the MacZFS project forever grateful.  The company withdrew amicably from the project, in their impersonally policy-driven corporate fashion; we picked up the pieces and moved on.  We maintained the viability and market share of ZFS on MacOS beyond *two* -- going on three -- major operating system releases, should they ever return.
 
 When Apple left, the world missed out on a lot of anticipated software gifts, to which the world was never entitled to begin with.  Similarly, the canonical free ZFS platform -- the whole operating system of OpenSolaris -- has been completely discontinued by Oracle, and their community carried on nevertheless.
 
@@ -112,7 +112,7 @@ Yes, if you followed the instructions in the [http://code.google.com/p/maczfs/wi
 [http://groups.google.com/group/zfs-macos/browse_thread/thread/dfcda6a9b71b0dac Not really.]
 
   * _*Can I share zpools between other operating systems such as Linux, FreeBSD, or Solaris?*_
-Yes.  ZFS was always designed to be portable and to respect crossplatform behavior, including endianness.  As with almost any other data format, you have to use the lowest common denominator of versions.  MacZFS 74 supports zpool version 8.  So if you create a zpool on MacZFS, it'll work on any recent version of Linux, FreeBSD, or Solaris.  But if you create a zpool on those other systems, you must create it at version 8 using this:
+Yes.  ZFS was always designed to be portable and to respect cross-platform behavior, including endianness.  As with almost any other data format, you have to use the lowest common denominator of versions.  MacZFS 74 supports zpool version 8.  So if you create a zpool on MacZFS, it'll work on any recent version of Linux, FreeBSD, or Solaris.  But if you create a zpool on those other systems, you must create it at version 8 using this:
 
 {{{zpool create -o version=8 mypool}}}
 
