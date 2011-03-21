@@ -24,10 +24,3 @@ disk3
 *Workaround:* {{{zpool detach <pool> <missing device id>}}}
 
 This is an upstream ZFS bug which will disappear upon the eventual porting of newer code. http://bugs.opensolaris.org/bugdatabase/view_bug.do?bug_id=6782540
-
-= Details =
-
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
