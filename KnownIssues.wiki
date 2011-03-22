@@ -32,4 +32,4 @@ This is an upstream ZFS bug which will disappear upon the eventual porting of ne
   * *Integrating ZFS more into the Finder.*
 [http://groups.google.com/group/zfs-macos/browse_thread/thread/d6add98139df1df5 Read this.]
 
-  * * Does this affect MacOS? [http://bugs.opensolaris.org/bugdatabase/view_bug.do?bug_id=6522017 The ARC allocates memory inside the kernel cage, preventing DR]*
+  * *Does this affect MacOS? [http://bugs.opensolaris.org/bugdatabase/view_bug.do?bug_id=6522017 The ARC allocates memory inside the kernel cage, preventing DR]*
