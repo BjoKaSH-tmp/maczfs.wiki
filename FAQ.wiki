@@ -65,7 +65,7 @@ No!
 You should [http://code.google.com/p/maczfs/wiki/Uninstalling completely uninstall it], reboot, and then install the latest stable package.  If you had created a zpool with a zpool version higher than that which is supported by the stable release, then you must either destroy and recreate that zpool, or you must use the development MacZFS to create an additional and backward-compatible zpool on another partition using {{{zpool create -o version=8 penitentpool}}} and then copy your data.
 
   * _*What software versions and features does MacZFS support?*_
-MacZFS 74.1 is the current stable release, based on Oracle's {{{onnv_74}}}, providing zpool version 8 and zfs version 2.  This supports L2ARC, hot spares, raidz2/mirror/stripe, gzip compression, separate ZIL devices, and every bit of bit-for-bit data integrity guarantee that ZFS ever provided.  Zpool version 8 is a highly venerable and mature codebase which provides all functionality and integrity that are absolutely essential.
+MacZFS 74.1 is the current stable release, based on Oracle's {{{onnv_74}}}, providing zpool version 8 and zfs version 2.  This supports L2ARC, hot spares, raidz2/mirror/stripe, gzip compression, block duplication, separate ZIL devices, and every bit of bit-for-bit data integrity guarantee that ZFS ever provided.  Zpool version 8 is a highly venerable and mature codebase which provides all functionality and integrity that are absolutely essential.
 {{{
 $ zpool upgrade -v
 This system is currently running ZFS pool version 8.
