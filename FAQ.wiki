@@ -87,6 +87,20 @@ For more information on a particular version, including supported releases, see:
 http://www.opensolaris.org/os/community/zfs/version/N
 
 Where 'N' is the version number.
+
+$ zfs upgrade -v
+The following filesystem versions are supported:
+
+VER  DESCRIPTION
+---  --------------------------------------------------------
+ 1   Initial ZFS filesystem version
+ 2   Enhanced directory entries
+
+For more information on a particular version, including supported releases, see:
+
+http://www.opensolaris.org/os/community/zfs/version/zpl/N
+
+Where 'N' is the version number.
 }}}
 The unstable MacZFS 77, based on Oracle's {{{onnv_77}}} is at zpool version 9.
 
