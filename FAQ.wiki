@@ -3,6 +3,21 @@
 
 = Frequently Asked Questions about MacZFS =
 
+Index
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Where_do_I_get_MacZFS_and_how_do_I_install_it? Where do I get MacZFS and how do I install it?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#On_what_systems_does_MacZFS_run? On what systems does MacZFS run?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#How_stable_is_MacZFS?__Can_I_totally_trust_it? How stable is MacZFS?  Can I totally trust it?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_is_the_future_of_MacZFS? What is the future of MacZFS?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Does_Apple_support_or_interact_with_MacZFS? Does Apple support or interact with MacZFS?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Is_there_any_negative_ramification_from_the_fact_that_Apple_does Is there any negative ramification from the fact that Apple doesn't support ZFS?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Who_is_MacZFS_intended_for?__Is_it_easy_to_set_up?__Is_it_Mac-li Who is MacZFS intended for? Is it easy to set up? Is it Mac-like?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Can_it_fill_and_empty_the_Trash_in_the_normal_Mac_way? Can it fill and empty the Trash in the normal Mac way?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Should_I_install_one_of_the_development_versions,_one_that' Should I install one of the development versions, one that's not the stable version? The number is higher!]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Well,_I_did.__And_I_learned_my_lesson.__How_do_I_go_back? Well, I did. And I learned my lesson. How do I go back?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_software_versions_and_features_does_MacZFS_support? What software versions and features does MacZFS support?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#How_does_it_compare_to_the_current,_free_Solaris-based_release? How does it compare to the current, free Solaris-based release?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_do_I_do_if_I_absolutely_need_ZFS_features_which_are_more_ad What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?]
+
 == _*Where do I get MacZFS and how do I install it?*_ ==
 MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to [http://code.google.com/p/maczfs/wiki/GettingStarted partition your drives, make a zpool, and use ZFS].
 
