@@ -80,6 +80,9 @@ MacZFS suits the raw technological needs of Mac users who have the drive (ha!) t
 
 If you're reading this, then it's almost certainly for you.
 
+== _*Is there a GUI with which to manage MacZFS?*_
+Not officially, but we need someone to see if [http://zfsguru.com/download ZFSGuru's web-based GUI] works on MacOS!
+
 == _*Can it fill and empty the Trash in the normal Mac way?*_ ==
 Yes!
 
