@@ -135,6 +135,8 @@ The unstable MacZFS 77, based on Oracle's {{{onnv_77}}} is at zpool version 9.  
 == _*How does it compare to the current, free Solaris-based release?*_ ==
 It's missing some very high-end features, including deduplication, encryption, raidz3, relocatable ZIL support, ACL support, and it's missing case insensitivity.  It's missing some non-critical bug fixes (*please inform us if there are any critical bugs in onnv_74!*).  It's missing some higher end performance enhancements.  See [http://en.wikipedia.org/wiki/ZFS#Version_numbers Wikipedia's list] of notable features above zpool version 8.
 
+Here's the list of [http://hub.opensolaris.org/bin/view/Community+Group+zfs/ all zpool versions on any platform].
+
 If you have to ask whether you need any of that, then the answer is *no*.  For the rest of you, you almost certainly don't absolutely require it, at least not on your MacOS system.  You can still make a totally reliable and fast system with dozens of hard drives using the same strategies which almost all of the world's ZFS users still use anyway.  You can scale by striping your raidz1/2 vdevs, and you can speed it up by adding an SSD and/or a hard drive stripe for L2ARC and/or ZIL.  And you can make sparse bundles containing HFS+, for your case insensitivity.
 
 == _*What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?*_ ==
