@@ -3,7 +3,7 @@
 
 = The other ZFS on OSX =
 
-Don Brady, former Apple engineer who worked on the ZFS implementation for the Mac, has started a company <a href="http://info.tenscomplement.com/">http://tenscomplement.com/</a> to provide a commercially supported version of ZFS for OSX including a GUI.  Their Internet domain name was registered on June 9, 2010 and they recently made their first closed beta release in March, 2011.
+Don Brady, former Apple engineer who worked on the ZFS implementation for the Mac, has started a company <a href="http://info.tenscomplement.com/">http://tenscomplement.com/</a> to provide a commercially supported version of ZFS for OSX including a GUI.  Their Internet domain name was registered on June 9, 2010 and they recently made their external release in March, 2011, as a limited public beta.
 
 Currently this implementation is sync'd to ZFS pool version 28 directly from Illumos, which is significantly further ahead than the MacZFS port's zpool version 8. In addition, Don knows the architecture and implementation of behind-the-scenes OSX specifics which means that it will likely be a much better port ultimately than MacZFS.  [http://code.google.com/p/maczfs/wiki/FAQ#How_does_it_compare_to_the_current,_free_Solaris-based_release? Here are more comparative details.]
 
