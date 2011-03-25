@@ -184,4 +184,4 @@ We have lots of users, including primary MacZFS developers, who have a single-dr
 LOL, [http://www.macworld.com/article/156796/2011/01/2011_predictions.html not to our knowledge]!
 
 == _*How does MacZFS compare to Apple's 10a286 beta release?*_ ==
-Apple obviously had done some amazing work, and we thank them for the partial source code release (not all of which we have incorporated into MacZFS), but that release is not to be put into use.  Please take a look at [http://code.google.com/p/maczfs/downloads/detail?name=zfs-10a286-cddl.tar.bz2&can=4&q= the 10a286 source code] which Apple released.
+Apple obviously had done some amazing work, and we thank them for the partial source code release (not all of which we have incorporated into MacZFS), but that release is not to be put into use.  Please take a look at [http://maczfs.googlecode.com/files/zfs-10a286-cddl.tar.bz2 the 10a286 source code] which Apple released.
