@@ -12,3 +12,5 @@ Ten's Complement describes itself as "an open source company" and is working clo
 All that is publicly known to date is the fact that the CDDL requires the release and copyright assignment of any derivative work (patches to the upstream ZFS code), for example as Apple had already done.
 
 The MacZFS community very excitedly awaits news of their further plans, and offers to help them in any possible way.
+
+[http://arstechnica.com/apple/news/2011/03/how-zfs-is-slowly-making-its-way-to-mac-os-x.ars Ars Technica] article about them, interviewing Don, and mentioning MacZFS at the end.
