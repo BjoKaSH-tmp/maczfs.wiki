@@ -3,7 +3,7 @@
 
 = Frequently Asked Questions about MacZFS =
 
-Index
+*Index*
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Where_do_I_get_MacZFS_and_how_do_I_install_it? Where do I get MacZFS and how do I install it?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#On_what_systems_does_MacZFS_run? On what systems does MacZFS run?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#How_stable_is_MacZFS?__Can_I_totally_trust_it? How stable is MacZFS?  Can I totally trust it?]
