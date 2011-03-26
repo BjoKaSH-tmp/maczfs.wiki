@@ -16,6 +16,7 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Well,_I_did.__And_I_learned_my_lesson.__How_do_I_go_back? Well, I did. And I learned my lesson. How do I go back?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_software_versions_and_features_does_MacZFS_support? What software versions and features does MacZFS support?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#How_does_it_compare_to_the_current,_free_Solaris-based_release? How does it compare to the current, free Solaris-based release?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ#How_does_MacZFS_compare_to_Apple's_10a286_beta_release? How does MacZFS compare to Apple's 10a286 beta release?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_do_I_do_if_I_absolutely_need_ZFS_features_which_are_more_ad What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_boot_from_ZFS?__Can_I_convert_totally_from_HFS+_to_ZFS? Can I boot from ZFS? Can I convert totally from HFS+ to ZFS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot? Will my ZFS volumes automatically appear upon boot?]
@@ -25,7 +26,6 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ#Does_anyone_have_MacZFS_in_commercial_production,_with_their_rep Does anyone have MacZFS in commercial production, with their reputations staked on it?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Is_there_any_point_of_using_it_on_a_laptop_or_a_system_with_only Is there any point of using it on a laptop or a system with only one hard drive?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Does_ZFS_run_on_iOS? Does ZFS run on iOS?]
-  * [http://code.google.com/p/maczfs/wiki/FAQ#How_does_MacZFS_compare_to_Apple's_10a286_beta_release? How does MacZFS compare to Apple's 10a286 beta release?]
 
 == _*Where do I get MacZFS and how do I install it?*_ ==
 MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to follow our [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide] to partition your drives, make a zpool, and use ZFS.
@@ -139,6 +139,9 @@ Here's the list of [http://hub.opensolaris.org/bin/view/Community+Group+zfs/ all
 
 If you have to ask whether you need any of that, then the answer is *no*.  For the rest of you, you almost certainly don't absolutely require it, at least not on your MacOS system.  You can still make a totally reliable and fast system with dozens of hard drives using the same strategies which almost all of the world's ZFS users still use anyway.  You can scale by striping your raidz1/2 vdevs, and you can speed it up by adding an SSD and/or a hard drive stripe for L2ARC and/or ZIL.  And you can make sparse bundles containing HFS+, for your case insensitivity.
 
+== _*How does MacZFS compare to Apple's 10a286 beta release?*_ ==
+Apple obviously had done some amazing work, and we thank them for the partial source code release (not all of which we have incorporated into MacZFS), but that release is not to be put into use.  Please take a look at [http://maczfs.googlecode.com/files/zfs-10a286-cddl.tar.bz2 the 10a286 source code] which Apple released.
+
 == _*What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?*_ ==
 If that's the case, then you probably aren't reading this because you already know what to do.  ;-)  You can get another machine to use as a ZFS server running a different OS and share that via NFS, iSCSI, AFP, or whatever.  Or you can run, say, [http://openindiana.org OpenIndiana], inside a virtual machine such as VMware or VirtualBox hosted on MacOS, giving the VM access to a host file or to your raw hard drives containing its own zpool, and exporting that zpool back to the MacOS host using iSCSI/NFS/AFP.  *Whew*.  There are several people doing this, in order to achieve deduplication of things like source code repositories.
 
@@ -182,6 +185,3 @@ We have lots of users, including primary MacZFS developers, who have a single-dr
 
 == _*Does ZFS run on iOS?*_ ==
 LOL, [http://www.macworld.com/article/156796/2011/01/2011_predictions.html not to our knowledge]!  iOS is essentially an embedded MacOS, and it would take about the same effort.  iOS does use HFS, but it is case sensitive!  As a side note, NEC has created an embedded ZFS for ARM, mentioned [http://mail.opensolaris.org/pipermail/osarm-dev/2009-June/000068.html here]
-
-== _*How does MacZFS compare to Apple's 10a286 beta release?*_ ==
-Apple obviously had done some amazing work, and we thank them for the partial source code release (not all of which we have incorporated into MacZFS), but that release is not to be put into use.  Please take a look at [http://maczfs.googlecode.com/files/zfs-10a286-cddl.tar.bz2 the 10a286 source code] which Apple released.
