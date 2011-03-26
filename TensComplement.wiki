@@ -11,7 +11,7 @@ The company continues to develop their source release strategy.  All that is pub
 
 The company recently made its external release in March, 2011, as a limited public beta.  Currently this implementation is synchronized with ZFS pool version 28 directly from Illumos, which is significantly further ahead than the MacZFS port's zpool version 8. In addition, Don knows the architecture and implementation of behind-the-scenes Mac OS specifics which means that it will likely be a much better port ultimately than MacZFS.  [http://code.google.com/p/maczfs/wiki/FAQ#How_does_it_compare_to_the_current,_free_Solaris-based_release? Here are more comparative details.]
 
-Don is one of two intrepid and visionary originators of the port of ZFS to Mac OS.  Historically starting as a skunkworks project within Apple, Don's work would later tentatively define Apple's future storage strategy.  For all we know, it could yet do so.  His work is the spiritual successor of the MacZFS project, without which, we may not be here.
+Don is one of two intrepid and visionary originators of the port of ZFS to Mac OS.  Historically starting as a skunkworks project within Apple, Don's work would later tentatively define Apple's future storage strategy.  For all we know, it could yet do so.  His work is the spiritual successor of the MacZFS project, which may not otherwise exist as we know it.
 
 The MacZFS community very excitedly awaits news of their further plans, and offers to help them in any possible way.
 
