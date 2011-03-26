@@ -25,7 +25,7 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ#Does_anyone_have_MacZFS_in_commercial_production,_with_their_rep Does anyone have MacZFS in commercial production, with their reputations staked on it?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Is_there_any_point_of_using_it_on_a_laptop?__What_if_I_only_have Is there any point of using it on a laptop or a system with only one hard drive?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Does_ZFS_run_on_iOS? Does ZFS run on iOS?]
-  * [http://code.google.com/p/maczfs/wiki/FAQ#How_does_it_compare_to_Apple's_10a286_beta_release? How does MacZFS compare to Apple's 10a286 beta release?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ#How_does_MacZFS_compare_to_Apple's_10a286_beta_release? How does MacZFS compare to Apple's 10a286 beta release?]
 
 == _*Where do I get MacZFS and how do I install it?*_ ==
 MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to follow our [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide] to partition your drives, make a zpool, and use ZFS.
