@@ -181,7 +181,7 @@ Yes, although it's impossible to count the users of free software.  They range f
 We have lots of users, including primary MacZFS developers, who have a single-drive laptop partitioned as HFS+ for booting and ZFS for data.  No problem.  And ZFS can give you some single-drive redundancy anyway by [http://blogs.sun.com/relling/entry/zfs_copies_and_data_protection making copies].
 
 == _*Does ZFS run on iOS?*_ ==
-LOL, [http://www.macworld.com/article/156796/2011/01/2011_predictions.html not to our knowledge]!  iOS is essentially an embedded MacOS, and it would take about the same effort.  iOS does use HFS, but it is case sensitive!
+LOL, [http://www.macworld.com/article/156796/2011/01/2011_predictions.html not to our knowledge]!  iOS is essentially an embedded MacOS, and it would take about the same effort.  iOS does use HFS, but it is case sensitive!  As a side note, NEC has created an embedded ZFS for ARM, mentioned [http://mail.opensolaris.org/pipermail/osarm-dev/2009-June/000068.html here]
 
 == _*How does MacZFS compare to Apple's 10a286 beta release?*_ ==
 Apple obviously had done some amazing work, and we thank them for the partial source code release (not all of which we have incorporated into MacZFS), but that release is not to be put into use.  Please take a look at [http://maczfs.googlecode.com/files/zfs-10a286-cddl.tar.bz2 the 10a286 source code] which Apple released.
