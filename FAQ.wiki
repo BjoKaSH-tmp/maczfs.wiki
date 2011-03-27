@@ -166,7 +166,7 @@ Furthermore, if you have auto-login enabled for your user's desktop, it is recom
 == _*Will my ZFS volumes automatically appear upon boot and then properly shut down?*_ ==
 Yes, if you followed the instructions in the [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started guide] upon the initial creation of your zpools.  All it requires is a valid hard drive partition type on a GPT volume.  If not, such as with zpools you moved from another system or zpools you created inside of a loopback file, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.
 
-Here are tentative workarounds as [http://groups.google.com/group/zfs-macos/browse_thread/thread/c102d4421d9f6796 discussed here].  Don't forget how paranoid launchd is, and do this: {{{sudo chown 0:0 /etc/rc.shutdown.local ; sudo chmod u+x /etc/rc.shutdown.local}}}  Please read about `launchd` and submit something better!
+Here are tentative workarounds as [http://groups.google.com/group/zfs-macos/browse_thread/thread/c102d4421d9f6796 discussed here].  Don't forget how paranoid launchd is, and do this: {{{sudo chown 0:0 /etc/rc.shutdown.local ; sudo chmod u+x /etc/rc.shutdown.local}}}  Please read about `launchd` and submit something better!  See [http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man5/launchd.plist.5.html Apple's launchd documentation] and [http://lists.apple.com/archives/macos-x-server/2007/Oct/msg00016.html this discussion].
 
 {{{
 $ cat /etc/rc.shutdown.local
