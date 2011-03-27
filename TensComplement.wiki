@@ -3,7 +3,7 @@
 
 = The other ZFS on OSX =
 
-Don Brady, former Senior Software engineer at Apple with a twenty year tenure there, has started [http://tenscomplement.com/ a company] to provide a commercially supported version of the latest free ZFS for Mac OS.  The company's plans include an all-new native GUI for ZFS management.
+Don Brady, formerly of a twenty year tenure of software engineering at Apple, has started [http://tenscomplement.com/ a company] to provide a commercially supported version of the latest free ZFS for Mac OS.  The company's plans include an all-new native GUI for ZFS management.
 
 Ten's Complement describes itself as "an open source company" and is working closely with the Illumos community, while they decide how to handle the specific licensing terms of their impending code release.
 
