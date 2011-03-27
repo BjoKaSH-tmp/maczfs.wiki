@@ -210,7 +210,11 @@ errors: No known data errors
 
 ==Manual startup and shutdown==
 
-If you created a zpool using loopback files, as with `mkfile 1g file0 ; zpool create filepool /Users/user/file0`, or if you're in any other way not using a GPT with a ZFS partition type as exactly described above, you'll need a manual startup and shutdown procedure as [http://code.google.com/p/maczfs/wiki/FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot_and_then_prop described here].
+If you created a zpool using any method not explicitly listed above, such as ...
+ * loopback files, as with `mkfile 1g file0 ; zpool create filepool /Users/user/file0`
+ * an MBR or APM or any other partition type
+ * not using Mac OS's ZFS partition type
+... then you'll need a manual startup and shutdown procedure as [http://code.google.com/p/maczfs/wiki/FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot_and_then_prop described here].
 
 ==Spotlight==
 
