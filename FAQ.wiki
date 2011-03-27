@@ -40,6 +40,8 @@ MacZFS is ZFS.  Kernel panics are truly rare, and are unheard of for most users.
 
 We believe it to be the best storage solution currently available for most MacOS users, at any price.
 
+Please see our suggested [http://code.google.com/p/maczfs/issues/detail?id=14 quality assurance methods].
+
 Your typical point of comparison on MacOS is the mighty HFS+.  So let's rephrase the question.  Do you consider HFS+ to be perfectly stable?  Do you trust HFS+ with your money and your time?  Is all of your HFS+ data still there?  Are you sure?  We hope that helps to put things into perspective.
 
 == _*What is the future of MacZFS?*_ ==
@@ -79,6 +81,9 @@ As with other ZFS systems, MacZFS is *generally* for system administrators, for 
 MacZFS suits the raw technological needs of Mac users who have the drive (ha!) to set it up, ranging from personal to small enterprise level users.  The only features that it lacks are the higher end features which are largely unique to ZFS and which are found near the enterprise level of IT, in major data centers.  And even then, those missing features are usually provided only by ZFS on another platform.
 
 If you're reading this, then it's almost certainly for you.
+
+== _*What quality assurance methods can I use to ensure stability for my needs?*_ ==
+Please see our suggested [http://code.google.com/p/maczfs/issues/detail?id=14 quality assurance methods].
 
 == _*Is there a GUI with which to manage MacZFS?*_ ==
 Not officially, but we need someone to see if [http://zfsguru.com/download ZFSGuru's web-based GUI] works on MacOS!  Here is the [http://forums.freebsd.org/showthread.php?t=14904 feature list with screenshots].
