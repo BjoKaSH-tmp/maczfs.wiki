@@ -25,7 +25,7 @@ First, find out which device node to use with a "diskutil list" command. In the 
    2:              Apple_HFS FW                  9.2 GB   disk2s3 
 }}}
 
-Now I'm going to place a GPT label on that disk: *Note this step is very important! You must format the disk before you create a ZFS pool on it*
+Now I'm going to place a GPT label on that disk: *Note this step is very important! You must format the partition before you create a ZFS pool on it*
 
 {{{
 # diskutil partitiondisk /dev/disk2 GPTFormat ZFS %noformat% 100% 
