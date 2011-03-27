@@ -90,7 +90,7 @@ Yes!
 No!
 
 == _*Well, I did.  And I learned my lesson.  How do I go back?*_ ==
-You should [http://code.google.com/p/maczfs/wiki/Uninstalling completely uninstall it], reboot, and then install the latest stable package.  If you had created a zpool with a zpool version higher than that which is supported by the stable release, then you must either destroy and recreate that zpool, or you must use the development MacZFS to create an additional and backward-compatible zpool on another partition using {{{zpool create -o version=8 penitentpool}}} and then copy your data.
+You should [http://code.google.com/p/maczfs/wiki/Uninstalling completely uninstall it], reboot, and then install the latest stable package.  If you had created a zpool with a zpool version higher than that which is supported by the stable release, then you must either destroy and recreate that zpool, or you must use the development MacZFS to create an additional and backward-compatible zpool on another partition using {{{zpool create -o version=8 penitentpool}}} and possibly {{{zfs create -o version=2 penitentpool/filesystem}}} and then copy your data.
 
 == _*What software versions and features does MacZFS support?*_ ==
 MacZFS 74.1 is the current stable release, based on Oracle's {{{onnv_74}}}, providing zpool version 8 and zfs version 2.  This supports L2ARC, hot spares, raidz2/mirror/stripe, gzip compression, block duplication, separate ZIL devices, and every bit of bit-for-bit data integrity guarantee that ZFS ever provided.  Zpool version 8 is a highly venerable and mature codebase which provides all functionality and integrity that are absolutely essential.
@@ -210,7 +210,10 @@ $ cat /Library/LaunchDaemons/com.bandlem.mac.zfs.fs.plist
 == _*Can I share zpools between other operating systems such as Linux, FreeBSD, or Solaris?*_ ==
 Yes.  ZFS was always designed to be portable and to respect cross-platform behavior, including endianness.  As with almost any other data format, you have to use the lowest common denominator of versions.  MacZFS 74 supports zpool version 8.  So if you create a zpool on MacZFS, it'll work on any recent version of Linux, FreeBSD, or Solaris.  But if you create a zpool on those other systems, you must create it at version 8 using this:
 
-{{{zpool create -o version=8 mypool}}}
+{{{
+zpool create -o version=8 mypool
+zfs create -o version=2 mypool/myfilesystem
+}}}
 
 If you do not, it will be permanently unreadable in any ZFS system of a lower zpool version, such as MacZFS 74.  In this case, you will have to *copy* your data over from the previous system to another zpool on your MacZFS system.  You can use {{{zfs send}}} to preserve all basic ZFS metadata, or use the totally generic rsync.
 
