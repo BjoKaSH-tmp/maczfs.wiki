@@ -11,6 +11,8 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Does_Apple_support_or_interact_with_MacZFS? Does Apple support or interact with MacZFS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Is_there_any_negative_ramification_from_the_fact_that_Apple_does Is there any negative ramification from the fact that Apple doesn't support ZFS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Who_is_MacZFS_intended_for?__Is_it_easy_to_set_up?__Is_it_Mac-li Who is MacZFS intended for? Is it easy to set up? Is it Mac-like?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ#What_quality_assurance_methods_can_I_use_to_ensure_MacZFS's What quality assurance methods can I use to ensure MacZFS's stability for my needs?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ#Is_there_a_GUI_with_which_to_manage_MacZFS? Is there a GUI with which to manage MacZFS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Can_it_fill_and_empty_the_Trash_in_the_normal_Mac_way? Can it fill and empty the Trash in the normal Mac way?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Should_I_install_one_of_the_development_versions,_one_that' Should I install one of the development versions, one that's not the stable version? The number is higher!]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Well,_I_did.__And_I_learned_my_lesson.__How_do_I_go_back? Well, I did. And I learned my lesson. How do I go back?]
