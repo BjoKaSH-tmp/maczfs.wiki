@@ -214,7 +214,7 @@ If you created a zpool using loopback files, as with `mkfile 1g file0 ; zpool cr
 
 ==Spotlight==
 
-Unless you know exactly what you're doing, you should permanently disable Spotlight on all ZFS volumes using `mdutil -i off /Volumes/mypool`.
+Unless you know exactly what you're doing, you should permanently disable Spotlight on all ZFS filesystems which are listed with `mdutil -vas`.  For example: `mdutil -i off /Volumes/mypool`.
 
 ==Problems==
 
