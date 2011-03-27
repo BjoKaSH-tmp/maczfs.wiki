@@ -1,4 +1,4 @@
-#summary TensComplement and MacZFS
+#summary Ten's Complement and MacZFS
 #labels Featured
 
 = The other ZFS on OSX =
