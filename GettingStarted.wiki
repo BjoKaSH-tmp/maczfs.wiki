@@ -1,7 +1,7 @@
 #labels Featured
 = Getting Started =
 
-(note that these instructions assume you've already installed a package as found in the [https://groups.google.com/group/zfs-macos/files downloads] section of the mailing list)
+(note that these instructions assume you've already installed the stable package as found in the [https://groups.google.com/group/zfs-macos/files downloads] section of the mailing list)
 
 The underlying storage used by ZFS filesystems involves pools. A pool may consist of one or more whole disks or disk partitions. Basically, these whole disks and/or disk partitions can be combined in several different ways: dynamic striping, mirroring, or RAIDZ. 
 
@@ -205,3 +205,7 @@ config:
  
 errors: No known data errors 
 }}}
+
+==Manual startup and shutdown==
+
+If you created a zpool using loopback files, as with `mkfile 1g file0 ; zpool create filepool /Users/user/file0`, or if you're in any other way not using a GPT with a ZFS partition type as exactly described above, you'll need a manual startup and shutdown procedure as [http://code.google.com/p/maczfs/wiki/FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot_and_then_prop described here].
