@@ -19,7 +19,7 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ#How_does_MacZFS_compare_to_Apple's_10a286_beta_release? How does MacZFS compare to Apple's 10a286 beta release?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_do_I_do_if_I_absolutely_need_ZFS_features_which_are_more_ad What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_boot_from_ZFS?__Can_I_convert_totally_from_HFS+_to_ZFS? Can I boot from ZFS? Can I convert totally from HFS+ to ZFS?]
-  * [http://code.google.com/p/maczfs/wiki/FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot? Will my ZFS volumes automatically appear upon boot?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1301233420&updated=FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot_and_shut_down Will my ZFS volumes automatically appear upon boot and then properly shut down?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Does_MacZFS_work_with_Spotlight? Does MacZFS work with Spotlight?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_share_zpools_between_other_operating_systems_such_as_Linux Can I share zpools between other operating systems such as Linux, FreeBSD, or Solaris?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_host_my_Time_Machine_archives_on_ZFS? Can I host my Time Machine archives on ZFS?]
@@ -156,7 +156,7 @@ Some apps, such as Adobe Creative Suite, and some of the art from Final Cut Stud
 
 Furthermore, if you have auto-login enabled for your user's desktop, it is recommended that you keep your ~/Library on HFS+ just in case ZFS hasn't mounted by the time your user has logged in.
 
-== _*Will my ZFS volumes automatically appear upon boot and shut down properly?*_ ==
+== _*Will my ZFS volumes automatically appear upon boot and then properly shut down?*_ ==
 Yes, if you followed the instructions in the [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started guide] upon the initial creation of your zpools.  All it requires is a valid hard drive partition type on a GPT volume.  If not, such as with zpools you moved from another system or zpools you created inside of a loopback file, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.
 
 Here are tentative workarounds.  Please read about `launchd` and submit something better!
