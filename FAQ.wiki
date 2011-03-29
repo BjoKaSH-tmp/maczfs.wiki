@@ -84,6 +84,8 @@ MacZFS suits the raw technological needs of Mac users who have the drive (ha!) t
 
 If you're reading this, then it's almost certainly for you.
 
+See [http://hub.opensolaris.org/bin/view/Community+Group+zfs/basics an old movie] on ZFS basics.
+
 == _*What quality assurance methods can I use to ensure MacZFS's stability for my needs?*_ ==
 Please see our suggested [http://code.google.com/p/maczfs/issues/detail?id=14 quality assurance methods].
 
