@@ -2,10 +2,6 @@
 
 = Introduction =
 
-Welcome to the fray!  Give us your tired drives, your poor sysadmins, your huddled backups.
-
-Our community is frugal but savvy, inventive but stable.  We are stylin' it up with our Mac OS systems, and we often need to cram and fit a lot into that style.  How do you heap endless terabytes onto a Mac Mini or a Macbook?  How do you attach more than four hard drives onto a Mac Pro?  How do you do it without spending a fortune on a handful of options at the Apple Store?
-
 Since ZFS is a software-only solution, you have the freedom to use it with any hardware that your operating system supports.  But not all hardware is created equally, in quality and in features.  The primary focus is on controllers which present individual drives, which is a mode commonly called JBOD (just a bunch of drives).  This contrasts with hardware RAID mode; you might find a great controller at a great price but which only presents an abstracted RAID to the operating system.  JBOD is especially challenging to find with low-end external drive enclosures, because they're targeting users who want cheap, dumb simplicity with the magical idea of per-drive data redundancy.
 
 Of final note is the fact that ZFS, and ZFS users, tend to find problems more aggressively than others.  So you might take our advice even if you're not going to use ZFS, when making your hardware purchases.
