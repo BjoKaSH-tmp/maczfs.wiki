@@ -16,4 +16,4 @@ This is a journal of individual MacZFS users, and their systems.  This will incr
 NAME                    SIZE    USED   AVAIL    CAP  HEALTH     ALTROOT
 soundwave              21.8T   4.43T   17.4T    20%  DEGRADED
 }}}
-  * "next step is getting 2x 2-bay sata/fw800 enclosures for hot spares.  i've had the zfs pool for over 3 years now, i think.  i just finished upgrading the 12x500GB to 12x2TB."
+  * "degraded because i'm doing the final disk replacement.  next step is getting 2x 2-bay sata/fw800 enclosures for hot spares.  i've had the zfs pool for over 3 years now, i think.  i just finished upgrading the 12x500GB to 12x2TB."
