@@ -29,3 +29,5 @@ Here are some good leads, but which lack empirically verified results with this 
 = Known Bad Hardware =
 
 Yeah, ShadowX (from IRC) was intrepid enough to try to salvage a first generation Drobo which only supports RAID mode.  No JBOD.  In addition to Drobo's internal RAID mode, he used its operating system block device abstraction as ZFS devices.  It functioned, but not very well!
+
+Also, [USB USB]!
