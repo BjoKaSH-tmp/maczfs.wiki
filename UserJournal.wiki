@@ -1,0 +1,19 @@
+#A Journal of individual MacZFS systems and their users
+
+= MacZFS User Journal =
+
+This is a journal of individual MacZFS users, and their systems.  This will increasingly include Z-410 users, as all users of ZFS on Mac OS are relevant and welcome!
+
+name: Daniel Bethe
+IRC nick: dtm
+
+  * home-built Mac clone with 8x2TB drives as a single RAIDZ2 on MacZFS 74.1.0
+  * 
+
+IRC nick: haides
+  * Mac Mini with 12x 2TB in three 4-bay sata/fw800 enclosures
+{{{
+#zpool list
+NAME                    SIZE    USED   AVAIL    CAP  HEALTH     ALTROOT
+soundwave              21.8T   4.43T   17.4T    20%  DEGRADED
+}}}
