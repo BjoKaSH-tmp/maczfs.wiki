@@ -12,6 +12,8 @@ See our [UserJournal other page] for a list of actual Mac OS based ZFS systems r
 
 = Known Good Hardware =
 
+  * "Nitro FireWire hub with drives in individual enclosures for safety" -- Jason Belec
+
 = Unknown Hardware =
 
 Here are some good leads, but which lack empirically verified results with this community.  If you do use these, please notify the mailing list of your experiences.
