@@ -3,7 +3,8 @@
 =Known Issues=
 
   * *Mac OS 10.7*
-    * ZFS filesystems are mounted in weird places.  On some systems, you may need to issue a 'zfs set mountpoint' explicitly.  The mailing list has heard of no reports of data loss of course, but there have been various anomalies with MacZFS on Mac OS 10.7.  We don't have enough conclusive reports to consider it to be perfectly stable, but we don't see why not.
+    * The mailing list has heard of no reports of data loss of course, but there have been various anomalies with MacZFS on Mac OS 10.7.  We don't have enough conclusive reports to consider it to be perfectly stable, but we don't see why not.  Please contribute!
+    * ZFS filesystems are mounted in weird places.  On some systems, you may need to issue a 'zfs set mountpoint' explicitly.
 
   * *zpool cannot complete a 'replace' operation.*
 A raidz will sometimes not replace a vdev that was previously pulled during replacement, instead leaving 2 devices in 'replacing' status, and the pool in a degraded state.
