@@ -1,4 +1,4 @@
-# Known and/or Recommended Hardware and Software Configurations for MacZFS
+#summary Known and/or Recommended Hardware and Software Configurations for MacZFS
 
 = Introduction =
 
