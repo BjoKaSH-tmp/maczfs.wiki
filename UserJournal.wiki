@@ -1,4 +1,4 @@
-#A Journal of individual MacZFS systems and their users
+#summary A Journal of individual MacZFS systems and their users
 
 = MacZFS User Journal =
 
