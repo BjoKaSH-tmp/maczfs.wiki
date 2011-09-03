@@ -23,9 +23,13 @@ soundwave              21.8T   4.43T   17.4T    20%  DEGRADED
 }}}
   * "degraded because i'm doing the final disk replacement.  next step is getting 2x 2-bay sata/fw800 enclosures for hot spares.  i've had the zfs pool for over 3 years now, i think.  i just finished upgrading the 12x500GB to 12x2TB."
 
+===name: Jason Belec===
+
+  * 6TB FireWire MacZFS on a mac mini
+
 ===IRC nick: ylluminate===
 
-  * 4x2TB Hitachi HDS723020BLA642 with 64MB cache (capable of 6GB/s access) in one RAIDZ1, Z-410 beta, Mac OS 10.7.2 beta with 64-bit kernel, Mac Pro 2009 Nehelem, 2.93GHz, to be 20GB of RAM, to be Corsair F240 SSD root filesystem.  ATI Radeon HD 5870, 30" cinema, 27" DELL U2711 and a 24" Dell 2408WFP.
+  * 4x2TB Hitachi HDS723020BLA642 with 64MB cache (capable of 6GB/s access) in one RAIDZ1, Z-410 beta, Mac OS 10.7 with 64-bit kernel, Mac Pro 2009 Nehelem, 2.93GHz, to be 20GB of RAM, to be Corsair F240 SSD root filesystem.  ATI Radeon HD 5870, 30" cinema, 27" DELL U2711 and a 24" Dell 2408WFP.
   * "the ssd will be in the upper bay just under the super drive as it has a spare sata connector there"
 
 ===IRC nick: samsambo===
