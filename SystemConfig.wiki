@@ -1,4 +1,4 @@
-#Known and/or Recommended Hardware and Software Configurations for MacZFS
+# Known and/or Recommended Hardware and Software Configurations for MacZFS
 
 = Introduction =
 
@@ -18,11 +18,11 @@ Of final note is the fact that ZFS, and ZFS users, tend to find problems more ag
 
 Here are some good leads, but which lack empirically verified results with this community.  If you do use these, please notify the mailing list of your experiences.
 
-* http://forums.macrumors.com/showthread.php?t=1077549
-* http://eshop.macsales.com/item/DAT%20Optic/UF8R5J/
-* http://www.datoptic.com/usb-firewire-jbod-raid-enclosure.html
-* http://www.amazon.com/DataTale-4-Bay-FireWire-eSATA-Enclosure/dp/B002GXEZ7I
-* http://www.ebay.com/itm/4-BAY-SATA-HARD-DRIVE-USB-2-0-1-PORT-ENCLOSURE-CASE-/310140025800?pt=PCC_Drives_Storage_Internal&hash=item4835c93bc8
+  * http://forums.macrumors.com/showthread.php?t=1077549
+  * http://eshop.macsales.com/item/DAT%20Optic/UF8R5J/
+  * http://www.datoptic.com/usb-firewire-jbod-raid-enclosure.html
+  * http://www.amazon.com/DataTale-4-Bay-FireWire-eSATA-Enclosure/dp/B002GXEZ7I
+  * http://www.ebay.com/itm/4-BAY-SATA-HARD-DRIVE-USB-2-0-1-PORT-ENCLOSURE-CASE-/310140025800?pt=PCC_Drives_Storage_Internal&hash=item4835c93bc8
 
 = Known Bad Hardware =
 
