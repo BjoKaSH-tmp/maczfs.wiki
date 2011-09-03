@@ -12,6 +12,8 @@ Of final note is the fact that ZFS, and ZFS users, tend to find problems more ag
 
 = Existing Configurations =
 
+See our [UserJournal other page] for a list of actual Mac OS based ZFS systems run by actual users.
+
 = Known Good Hardware =
 
 = Unknown Hardware =
