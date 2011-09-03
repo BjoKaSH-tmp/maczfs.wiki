@@ -4,7 +4,7 @@
 
 Welcome to the fray!  Give us your tired drives, your poor sysadmins, your huddled backups.
 
-Our community is frugal but savvy, inventive but stable.  We are stylin' it up with our Mac OS systems, and we often need to cram and fit a lot into that style.  How do you heap endless terabytes onto a Mac Mini or a Macbook?  How do you attach more than four hard drives onto a Mac Pro?  How do you do it without spending a fortune on a handful of options at the Apple Store?  Show it off, and bring the photos!
+Our community is comprised mostly of personal systems which are frugal but savvy, inventive but stable.  We are stylin' it up with our Mac OS systems, and we often need to cram and fit a lot into that style.  How do you heap endless terabytes onto a Mac Mini or a Macbook?  How do you attach more than four hard drives onto a Mac Pro?  How do you do it without spending a fortune on a handful of options at the Apple Store?  Show it off, and bring the photos!
 
 This is a journal of individual MacZFS users, and their systems.  This will increasingly include Z-410 users, as all users of ZFS on Mac OS are relevant and welcome!
 
