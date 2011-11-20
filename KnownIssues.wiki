@@ -3,7 +3,7 @@
 =Known Issues=
 
   * *Mac OS 10.7*
-    * The mailing list has heard of no reports of data loss of course, but there have been various anomalies with MacZFS on Mac OS 10.7.  We don't have enough conclusive reports to consider it to be perfectly stable, but we don't see why not.  Please contribute!
+    * The mailing list has heard of no reports of data loss of course, but there have been various cosmetic anomalies with MacZFS on Mac OS 10.7.  We know there are lots of deployments.  Please contribute!
     * ZFS filesystems are mounted in weird places.  On some systems, you may need to issue a 'zfs set mountpoint' explicitly.
 
   * *zpool cannot complete a 'replace' operation.*
@@ -37,3 +37,8 @@ This is an upstream ZFS bug which will disappear upon the eventual porting of ne
 [http://groups.google.com/group/zfs-macos/browse_thread/thread/d6add98139df1df5 Read this.]
 
   * *Does this affect MacOS? [http://bugs.opensolaris.org/bugdatabase/view_bug.do?bug_id=6522017 The ARC allocates memory inside the kernel cage, preventing DR]*
+
+  * *Snapshots can't be viewed with '.zfs/snapshot'*
+[http://code.google.com/p/maczfs/issues/detail?id=5 Ticket #5]
+
+*Workaround:* Clone your snapshots, and view them all that way.
