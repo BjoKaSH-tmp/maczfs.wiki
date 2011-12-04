@@ -219,6 +219,8 @@ If you created a zpool using any method not explicitly listed above, such as ...
 
 ==Spotlight==
 
+See the FAQ: [http://code.google.com/p/maczfs/wiki/FAQ#Does_MacZFS_work_with_Spotlight? Does MacZFS work with Spotlight?]
+
 Unless you know exactly what you're doing, you should permanently disable Spotlight on all ZFS filesystems which are listed with `mdutil -vas`.  For example: `mdutil -i off /Volumes/mypool`.
 
 ==Problems==
