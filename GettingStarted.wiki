@@ -3,6 +3,8 @@
 
 (note that these instructions assume you've already installed the stable package as found in the [https://groups.google.com/group/zfs-macos/files downloads] section of the mailing list)
 
+[http://code.google.com/p/maczfs/wiki/FAQ Please also see the MacZFS Frequently Asked Questions file!]  It contains detailed scenarios and explanations for all users, new and advanced.
+
 The underlying storage used by ZFS filesystems involves pools. A pool may consist of one or more whole disks or disk partitions. Basically, these whole disks and/or disk partitions can be combined in several different ways: dynamic striping, mirroring, or RAIDZ. 
 
 In all cases, the disks need to use the GUID Partition Table (GPT) and ZFS typically works best when it owns the entire disk due in part to how conservative it is with the write cache. 
