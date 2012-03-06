@@ -24,7 +24,8 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot_and_then_prop Will my ZFS volumes automatically appear upon boot and then properly shut down?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Does_MacZFS_work_with_Spotlight? Does MacZFS work with Spotlight?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_share_zpools_between_other_operating_systems_such_as_Linux Can I share zpools between other operating systems such as Linux, FreeBSD, or Solaris?]
-  * [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_host_my_Time_Machine_archives_on_ZFS? Can I host my Time Machine archives on ZFS?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_host_my_Time_Machine_archives_on_ZFS? Can I host my Time Machine archives on a ZFS target?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ#Will_Time_Machine_back_up_from_a_ZFS_source Will Time Machine back up from a ZFS source?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Does_anyone_have_MacZFS_in_commercial_production,_with_their_rep Does anyone have MacZFS in commercial production, with their reputations staked on it?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Is_there_any_point_of_using_it_on_a_laptop_or_a_system_with_only Is there any point of using it on a laptop or a system with only one hard drive?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Does_ZFS_run_on_iOS? Does ZFS run on iOS?]
@@ -231,12 +232,12 @@ even to delete it.
 
 And as with any cross-platform filesystem access, beware of [http://en.wikipedia.org/wiki/Access_control_list ACL] incompatibilities.
 
-== _*Can I host my Time Machine archives on ZFS?*_ ==
+== _*Can I host my Time Machine archives on a ZFS target?*_ ==
 Yes, but not directly.  Time Machine, itself, requires either a raw block device formatted with HFS+, or the latest version of AFP.  To host your Time Machine directly on ZFS, directly on MacOS, you must set up an AFP server such as netatalk on your LAN or on localhost.  Alternately, if your ZFS is hosted on a platform other than MacOS, you can export it to MacOS as an iSCSI device, and format that as HFS+.
 
 See [http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x this] or [http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html this].
 
-== _*Will Time Machine back up my ZFS volumes?*_==
+== _*Will Time Machine back up from a ZFS source?*_==
 No.  Time Machine is another one of Mac OS's features which is predominantly based on HFS+.  Please feel free to post to the MacZFS mailing list to contribute background information to explain this issue.
 
 == _*Does anyone have MacZFS in commercial production, with their reputations staked on it?*_ ==
