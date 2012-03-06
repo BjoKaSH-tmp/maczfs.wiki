@@ -236,6 +236,9 @@ Yes, but not directly.  Time Machine, itself, requires either a raw block device
 
 See [http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x this] or [http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html this].
 
+== _*Will Time Machine back up my ZFS volumes?*_==
+No.  Time Machine is another one of Mac OS's features which is predominantly based on HFS+.  Please feel free to post to the MacZFS mailing list to contribute background information to explain this issue.
+
 == _*Does anyone have MacZFS in commercial production, with their reputations staked on it?*_ ==
 Yes, although it's impossible to count the users of free software.  They range from personal installations, to consultants, to several unattended Mac Mini server deployments in dental offices.  All ZFS users tend to have some *serious* hardware and livelihoods devoted to it.  If they have critical problems, it's safe to bet that we hear about them.  Check the mailing list archives and IRC channel for stories!
 
