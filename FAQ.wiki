@@ -247,6 +247,8 @@ Alternatively, if your ZFS is hosted on a platform other than MacOS, you can eit
 
 See [http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x this] or [http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html this].
 
+[http://groups.google.com/group/zfs-macos/msg/e331eae204b183ba? Here] is an introduction to the reason why Time Machine is hardcoded to HFS+.
+
 == _*Will Time Machine back up from a ZFS source?*_==
 No.  Time Machine is another one of Mac OS's features which is predominantly based on HFS+.  Please feel free to post to the MacZFS mailing list to contribute background information to explain this issue.
 
