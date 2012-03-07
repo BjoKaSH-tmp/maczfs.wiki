@@ -60,11 +60,13 @@ In any case, MacOS's architectural development path has been so stable that the 
 No, we have had no contact from any current Apple employees.  But we would love to hear from past or present Apple employees, on any level!  Good job, guys.  We're kinda fans.
 
 == _*Is there any negative ramification from the fact that Apple doesn't support ZFS?*_ ==
-No.  There is no tangible thing which the community had, or was entitled to receive, which was truly taken away.  Thanks to Sun's initial release years ago, ZFS is forever free software.  The free software volunteer community loves its corporate benefactors, but corporations neither grant nor deny a community its right to exist, and they don't define who the community are as people.  Not even those who own all of the copyrights, as long as the software is truly free.
+There is no absolute technical detriment.  But it would be really really nice to have completed the low level integration with XNU and with Finder and maybe with a few APIs.  And it would be very helpful if Mac OS and various applications were not hardcoded to be based on case-insensitivity and on HFS+.
+
+Thanks to Sun's initial release years ago, ZFS is forever free software.  Existentially speaking, there is no tangible thing which the community had, or was entitled to receive, which was truly taken away by Apple's withdrawal.  The free software volunteer community loves its corporate benefactors, but corporations neither grant nor deny a community its right to exist, and they don't define who the community are as people.  Not even those who own all of the copyrights can completely grant or define such things, as long as the software is truly free.  This is the case with ZFS.
 
 Apple started things off in a big, big way.  They marshalled a global groundswell of awareness and support for ZFS and for the concept of data integrity, for which the MacZFS project is forever grateful.  The company withdrew amicably from the project, in their impersonally policy-driven corporate fashion; we picked up the pieces and moved on.  We maintained the viability and market share of ZFS on MacOS beyond *two* -- going on three -- major operating system releases, should they ever return.
 
-When Apple left, the world missed out on a lot of anticipated software gifts, to which the world was never entitled to begin with.  Similarly, the canonical free ZFS platform -- the whole operating system of OpenSolaris -- has been completely discontinued by Oracle, and their community carried on nevertheless.
+When Apple left, the world missed out on a lot of anticipated software gifts, to which the world was never entitled to begin with.  Similarly, the canonical free ZFS platform -- the whole operating system of OpenSolaris -- has been completely discontinued by Oracle, and yet their community has carried on in full force nevertheless.  There is a ZFS working group, so that ZFS can theoretically exist independently of any operating system, any entity, or any private interest.
 
 Apple continues to actively bolster countless free software projects and open standards that we all use daily.  We regret to see them leave the project, and the whole world hopes that they return at any time.
 
@@ -233,7 +235,10 @@ even to delete it.
 And as with any cross-platform filesystem access, beware of [http://en.wikipedia.org/wiki/Access_control_list ACL] incompatibilities.
 
 == _*Can I host my Time Machine archives on a ZFS target?*_ ==
-Yes, but not directly.  Time Machine, itself, requires either a raw block device formatted with HFS+, or the latest version of AFP.  To host your Time Machine directly on ZFS, directly on MacOS, you must set up an AFP server such as netatalk on your LAN or on localhost.  Alternately, if your ZFS is hosted on a platform other than MacOS, you can export it to MacOS as an iSCSI device, and format that as HFS+.
+Yes, but not directly.  Time Machine, itself, requires either a raw block device formatted with HFS+, or the latest version of AFP.  To host your Time Machine on a local MacZFS volume, you must do one of the following:
+  * set up an AFP server such as netatalk on your LAN or on localhost
+  * Create a sparsebundle disk image, formatted to HFS+, and run this systemwide command once: defaults write com.apple.systempreferences TMShowUnsupportedNetworkVolumes 1
+Alternatively, if your ZFS is hosted on a platform other than MacOS, you can either use netatalk or you can export a zvol as an iSCSI device, to a Mac OS iSCSI connector, and format that as HFS+.
 
 See [http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x this] or [http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html this].
 
