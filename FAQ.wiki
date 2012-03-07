@@ -237,7 +237,12 @@ And as with any cross-platform filesystem access, beware of [http://en.wikipedia
 == _*Can I host my Time Machine archives on a ZFS target?*_ ==
 Yes, but not directly.  Time Machine, itself, requires either a raw block device formatted with HFS+, or the latest version of AFP.  To host your Time Machine on a local MacZFS volume, you must do one of the following:
   * set up an AFP server such as netatalk on your LAN or on localhost
-  * Create a sparsebundle disk image, formatted to HFS+, and run this systemwide command once: defaults write com.apple.systempreferences TMShowUnsupportedNetworkVolumes 1
+  * Create a sparsebundle disk image, formatted to HFS+, and run this systemwide command once:
+{{{
+defaults write com.apple.systempreferences TMShowUnsupportedNetworkVolumes 1
+and/or this:
+touch .com.apple.timemachine.supported
+}}}
 Alternatively, if your ZFS is hosted on a platform other than MacOS, you can either use netatalk or you can export a zvol as an iSCSI device, to a Mac OS iSCSI connector, and format that as HFS+.
 
 See [http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x this] or [http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html this].
