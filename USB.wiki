@@ -29,3 +29,11 @@ See also: [http://code.google.com/p/maczfs/issues/detail?id=3 Issue 3]
 Lastly, note that not all USB drives are made equal. If there are power fluctuations on USB then this can cause the USB drive to momentarily disconnect and reconnect.
 
 In addition, some USB drives may spin down after a period of time and return an error until they've spun up again, which triggers this failure scenario. This issue can be somewhat mitigated by disabling the "Put the disks to sleep where possible" in the Energy Saver of System Preferences, or by running `sudo pmset -a disksleep 0` from the command line.
+
+== Competition for scarce resources ==
+
+The USB drive needs to be performant and give data upon request. However, if the drive is busy, powered down, or being used by other applications heavily the device returns errors. Any errors from a device under Zpool management automatically get marked as failed; and if this failure brings the data copies to below the required amount will result in a kernel panic.
+
+== Reporting issues ==
+
+Please don't report issues regarding panics for USB based devices. 
