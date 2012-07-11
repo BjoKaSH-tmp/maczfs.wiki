@@ -173,6 +173,10 @@ Yes, if you followed the instructions in the [http://code.google.com/p/maczfs/wi
 
 Here are tentative workarounds as [http://groups.google.com/group/zfs-macos/browse_thread/thread/c102d4421d9f6796 discussed here].  Don't forget how paranoid launchd is, and do this: {{{sudo chown 0:0 /etc/rc.shutdown.local ; sudo chmod u+x /etc/rc.shutdown.local}}}  Please read about `launchd` and submit something better!  See [http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man5/launchd.plist.5.html Apple's launchd documentation] and [http://lists.apple.com/archives/macos-x-server/2007/Oct/msg00016.html this discussion].
 
+Here's a fairly comprehensive set of scripts: http://smuckola.org/etc/maczfs_launchd_scripts.tar.bz2
+
+Here's a simpler set of scripts, if it helps anyone to understand things better.
+
 {{{
 $ cat /etc/rc.shutdown.local
 #!/bin/bash
