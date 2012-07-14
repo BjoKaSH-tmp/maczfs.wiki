@@ -36,6 +36,21 @@ MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/dow
 == _*On what systems does MacZFS run?*_ ==
 Supported systems include any system running MacOS 10.5/10.6/10.7 or [http://puredarwin.org PureDarwin], with either PowerPC or Intel CPUs, 32-bit or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode and at least 1 or 2 GB of RAM are recommended on any ZFS platform.
 
+== _*How do I install MacZFS manually?*_ ==
+To install MacZFS on a target which isn't known by the Installer package, it looks like this is how to manually install it.  Get the MacZFS-74.1.0.pkg file, and assuming ~/tmp does not exist, do this:
+
+{{{
+pkgutil --expand MacZFS-74.1.0.pkg ~/tmp
+cd /
+sudo tar zxvf ~/tmp/zfs106.pkg/Payload
+}}}
+
+To get a list of contents (the "bill of materials"), do this:
+
+{{{
+lsbom ~/tmp/zfs106.pkg/Bom 
+}}}
+
 == _*How stable is MacZFS?  Can I totally trust it?*_ ==
 First and foremost, MacZFS is ZFS.  MacZFS 74.1 is a stable release based on Oracle's stable onnv_74.  It is from a timeframe where ZFS was already almost ten years mature, in massively widespread and large-scale enterprise usage, and was already several years beyond virtually any other storage platform in the world.  Its zpool version 8 is about a year or two behind the mainstream free release found in [http://openindiana.org/ OpenIndiana], but is nevertheless a highly venerable, stable, widely tested, and mature product.
 
