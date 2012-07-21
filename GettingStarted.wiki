@@ -1,9 +1,17 @@
 #labels Featured
 = Getting Started =
 
-(note that these instructions assume you've already installed the stable package as found in the [https://groups.google.com/group/zfs-macos/files downloads] section of the mailing list)
+==Prerequisites==
 
-[http://code.google.com/p/maczfs/wiki/FAQ Please also see the MacZFS Frequently Asked Questions file!]  It contains detailed scenarios and explanations for all users, new and advanced.
+[https://groups.google.com/group/zfs-macos/files Acquire the latest stable copy of MacZFS.]
+
+==Reading List==
+
+If you want to know what you're doing, and develop a storage strategy before starting, here are the best starting points.  Please feel free to dive in anyway, and you can always just experiment with sparse files created with 'mkfile -n' if you don't want to commit hard drives yet.  Try to read some of these before involving support channels.
+
+* [http://code.google.com/p/maczfs/wiki/FAQ MacZFS Frequently Asked Questions file]  It contains detailed scenarios and explanations for all users, new and advanced.
+* [http://www.zfsbuild.com/2010/05/26/zfs-raid-levels/ Explanation of ZFS's RAID levels].  MacZFS doesn't have RAIDZ3 yet.
+* [http://www.solarisinternals.com/wiki/index.php/ZFS_Best_Practices_Guide ZFS Best Practices Guide], for greater and more technical orientation needs.
 
 The underlying storage used by ZFS filesystems involves pools. A pool may consist of one or more whole disks or disk partitions. Basically, these whole disks and/or disk partitions can be combined in several different ways: dynamic striping, mirroring, or RAIDZ. 
 
