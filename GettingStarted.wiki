@@ -7,7 +7,7 @@
 
 ==Reading List==
 
-If you want to know what you're doing, and develop a storage strategy before starting, here are the best starting points.  Please feel free to dive in anyway, and you can always just experiment with sparse files created with 'mkfile -n' if you don't want to commit hard drives yet.  Try to read some of these before involving support channels.
+If you want to know what you're doing, and develop a storage strategy before starting, here are the best starting points.  Please feel free to dive in anyway, and you can always just experiment with creating zpools on sparse files created with 'mkfile -n' instead of with whole hard drives.  Try to read some of these pages before involving support channels.
 
  * [http://code.google.com/p/maczfs/wiki/FAQ MacZFS Frequently Asked Questions file], which includes what MacZFS can and can't do.
  * [http://www.zfsbuild.com/2010/05/26/zfs-raid-levels/ Explanation of ZFS's RAID levels].  The only difference is that MacZFS doesn't have RAIDZ3 yet.
