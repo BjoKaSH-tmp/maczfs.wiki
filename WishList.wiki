@@ -6,8 +6,8 @@
  * Package MacZFS for MacPorts and Homebrew
  * Add '-o ashift=12' to the 'zpool' binary.
  * Update the installer for Mac OS 10.8
- * port zfsguru web GUI to Mac OS
- * Successful hardware deployment profiles
+ * Port zfsguru web GUI to Mac OS
+ * Profiles of successful hardware deployment -- where is MacZFS being deployed?
  * Recognition of major historical contributors
  * Join ZFS working group
  * Deploy something in the App Stores
