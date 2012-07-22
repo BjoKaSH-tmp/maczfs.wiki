@@ -9,7 +9,6 @@
  * Port [http://zfsguru.com/download zfsguru web GUI] to Mac OS
  * Join ZFS working group
  * Make a new icon
- * Hold a contest to deploy a loosely relevant app in the App Stores, even if it's a game of "swat the bad blocks".  ADC account will be sponsored by dtm.
  * Web site relaunch as maczfs.org
   * basic promotion in various existing ZFS communities and projects, and with relevant existing articles, and with journalists
   * Recognition of major historical contributors
@@ -17,3 +16,4 @@
   * Profiles of successful hardware deployment -- where is MacZFS being deployed?
   * Project roadmap and plan
  * Find a way to recruit new developers, promoting a roadmap, and possibly via cheap outsourcing of sponsored features
+ * Hold a contest to deploy a loosely relevant app in the App Stores, even if it's a game of "swat the bad blocks", in order to drive traffic to MacZFS.org.  ADC account will be sponsored by dtm.
