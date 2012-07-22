@@ -8,7 +8,7 @@
  * Update the installer for Mac OS 10.8
  * Port zfsguru web GUI to Mac OS
  * Join ZFS working group
- * Deploy a loosely relevant app in the App Stores, even if it's a game
+ * Hold a contest to deploy a loosely relevant app in the App Stores, even if it's a game.  ADC account sponsored by dtm.
  * Web site relaunch as maczfs.org
   * basic promotion in various existing ZFS communities and projects, and with relevant existing articles, and with journalists
   * Recognition of major historical contributors
