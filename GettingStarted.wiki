@@ -12,6 +12,7 @@ If you want to know what you're doing, and develop a storage strategy before sta
  * [http://code.google.com/p/maczfs/wiki/FAQ MacZFS Frequently Asked Questions file], which includes what MacZFS can and can't do.
  * [http://www.zfsbuild.com/2010/05/26/zfs-raid-levels/ Explanation of ZFS's RAID levels].  The only difference is that MacZFS doesn't have RAIDZ3 yet.
  * [http://unixfoo.blogspot.com/2009/02/zfs-basic-administration-guide.html ZFS Basic Administration Guide] with a video of a Sun engineer trying to physically destroy ZFS with a sledgehammer.
+ * [http://docs.huihoo.com/opensolaris/solaris-zfs-administration-guide/html/index.html ZFS Administration Guide], where most things apply to MacZFS.
  * [http://www.solarisinternals.com/wiki/index.php/ZFS_Best_Practices_Guide ZFS Best Practices Guide], for greater and more technical orientation needs of all ZFS users.
 
 The underlying storage used by ZFS filesystems involves pools. A pool may consist of one or more whole disks or disk partitions. Basically, these whole disks and/or disk partitions can be combined in several different ways: dynamic striping, mirroring, or RAIDZ. 
