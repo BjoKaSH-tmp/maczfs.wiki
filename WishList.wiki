@@ -2,6 +2,8 @@
 
 = Wish List for MacZFS =
 
+<g:plusone size="tall"></g:plusone>
+
  * Create a project engineering roadmap and project plan, enumerating the known and unknown issues, challenges, and dilemmas
  * Are the kernel performance parameters optimally tuned for most usage cases?  Since we can't currently tune those at runtime, maybe we can provide alternative binaries for desktops or for servers.  Modify the Installer script to allow checkboxes for desktop, server, low RAM, big RAM, etc.
  * Add '-o ashift=12' to the 'zpool' binary.  JasonRM published a hack patch, and upstream ZFS has an official patch.
