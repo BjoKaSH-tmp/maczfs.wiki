@@ -16,5 +16,6 @@
   * Profiles of successful hardware deployment -- where is MacZFS being deployed?
   * Project roadmap and plan
  * Find a way to recruit new developers, promoting a roadmap, and possibly via cheap outsourcing of sponsored features
+ * Get corporate sponsors, even if just for small token gifts like tshirts or USB flash drives
  * Hold a contest to deploy a loosely relevant app in the App Stores, even if it's a game of "swat the bad blocks", in order to drive traffic to MacZFS.org.  ADC account will be sponsored by dtm.
  * Make an installation demo and training video
