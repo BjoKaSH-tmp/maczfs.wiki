@@ -5,3 +5,4 @@
  * Are the kernel performance parameters optimally tuned for most usage cases?  Since we can't currently tune those at runtime, maybe we can provide alternative binaries for desktops or for servers.
  * Package MacZFS for MacPorts and Homebrew
  * Add '-o ashift=12' to the 'zpool' binary.
+ * Update the installer for Mac OS 10.8
