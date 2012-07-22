@@ -4,7 +4,7 @@
 
  * Project roadmap and plan
  * Are the kernel performance parameters optimally tuned for most usage cases?  Since we can't currently tune those at runtime, maybe we can provide alternative binaries for desktops or for servers.
- * Add '-o ashift=12' to the 'zpool' binary.
+ * Add '-o ashift=12' to the 'zpool' binary.  JasonRM published a hack patch, and upstream ZFS has an official patch.
  * Update the installer for Mac OS 10.8
  * Web site relaunch as maczfs.org
   * basic promotion in various existing ZFS communities and projects, and with relevant existing articles, and with journalists
