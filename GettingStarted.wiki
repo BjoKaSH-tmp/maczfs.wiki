@@ -17,7 +17,7 @@ If you want to know what you're doing, and develop a storage strategy before sta
 
 The underlying storage used by ZFS filesystems involves pools. A pool may consist of one or more whole disks or disk partitions. Basically, these whole disks and/or disk partitions can be combined in several different ways: dynamic striping, mirroring, or RAIDZ. 
 
-In all cases, the disks need to use the GUID Partition Table (GPT) and ZFS typically works best when it owns the entire disk due in part to how conservative it is with the write cache. 
+In all cases, MacZFS functions optimally (automatically and most safely mounting and unmounting) with a GUID Partition Table (GPT) and ZFS typically works best when it owns the entire disk due in part to how conservative it is with the write cache. 
 
 ==Create a Simple 1 Disk Pool==
 
