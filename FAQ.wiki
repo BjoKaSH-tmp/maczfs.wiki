@@ -174,7 +174,7 @@ If you have to ask whether you need any of that, then the answer is *no*.  For t
 Apple obviously had done some amazing work, and we thank them for the partial source code release (not all of which we have incorporated into MacZFS), but that release is not to be put into use.  Please take a look at [http://maczfs.googlecode.com/files/zfs-10a286-cddl.tar.bz2 the 10a286 source code] which Apple released.
 
 == _*What should I do with 4k (Advanced Format) hard drives?*_ ==
-The following is partially an opinion piece, and I invite criticism, correction, and clarity.
+The following is partially an opinion piece, and I invite correction and clarity.
 
 If you create your partitions on Mac OS, using Disk Utility (such as via the [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide]), then the system automatically aligns everything to 4k blocks.  Then, you create your zpool.
 
