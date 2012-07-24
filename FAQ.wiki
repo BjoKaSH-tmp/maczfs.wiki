@@ -20,7 +20,7 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_software_versions_and_features_does_MacZFS_support? What software versions and features does MacZFS support?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#How_does_it_compare_to_the_current,_free_Solaris-based_release? How does it compare to the current, free Solaris-based release?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#How_does_MacZFS_compare_to_Apple's_10a286_beta_release? How does MacZFS compare to Apple's 10a286 beta release?]
-  * [http://code.google.com/p/maczfs/w/edit.do#What_should_I_do_with_4k_(Advanced_Format)_hard_drives? What should I do with 4k (Advanced Format) hard drives?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ#What_should_I_do_with_4k_(Advanced_Format)_hard_drives? What should I do with 4k (Advanced Format) hard drives?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_do_I_do_if_I_absolutely_need_ZFS_features_which_are_more_ad What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_boot_from_ZFS?__Can_I_convert_totally_from_HFS+_to_ZFS? Can I boot from ZFS? Can I convert totally from HFS+ to ZFS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot_and_then_prop Will my ZFS volumes automatically appear upon boot and then properly shut down?]
