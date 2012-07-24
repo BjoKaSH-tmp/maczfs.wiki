@@ -13,7 +13,7 @@
   * Recognition of major historical contributors
   * Index of MacZFS-related web sites and articles
   * Profiles of successful hardware deployment -- where is MacZFS being deployed?
- * Package MacZFS for MacPorts and Homebrew
+ * Package MacZFS for MacPorts, Homebrew, and fink
  * Port [http://zfsguru.com/download zfsguru web GUI] to Mac OS
  * Make an installation demo and training video
  * Join ZFS working group
