@@ -176,13 +176,15 @@ Apple obviously had done some amazing work, and we thank them for the partial so
 == _*What should I do with 4k (Advanced Format) hard drives?*_ ==
 The following is partially an opinion piece, and I invite criticism, correction, and clarity.
 
-You must create your zpool with 4k alignment from the beginning; you can't change it later.  You'd have to destroy and recreate it.  Until the code bounty for a real syntax is completed, you can create a 4k zpool on Mac OS using [http://smuckola.org/etc/zpool_ashift JasonRM's binary].
+If you create your partitions on Mac OS, using Disk Utility (such as via the [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide]), then the system automatically aligns everything to 4k blocks.  Then, you create your zpool.
+
+You must create your zpool with 4k alignment from the beginning; you can't change it later.  You'd have to destroy and recreate it.  Until the code bounty for a real syntax is completed, you can create a 4k zpool on Mac OS using [http://smuckola.org/etc/zpool_ashift JasonRM's binary].  Or you can create it on another operating system, if you follow [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_share_zpools_between_other_operating_systems_such_as_Linux this guide].
 
 For a long time, the upstream ZFS community wasn't exactly sure how to handle the 4k debacle, so they also relied on hacking a separate Solaris executable.  So if you wanted to activate 4k support, then you booted Solaris to create your zpool.  But now there is officially accepted syntax in the form of 'zpool create -o ashift=12'.
 
-What's the debacle?  The hard drive manufacturer community has been designing their 4k hard drives to lie to the host, for compatibility with lesser, decrepit, proprietary operating systems.  Furthermore, as I understand it, this is not a hack, because ZFS has always had variable support for block sizes.  It's just that the hard drives defeated ZFS's autodetection with their filthy, filthy lies.  So ZFS always autodetected 512 byte block sizes.
+What's the debacle?  The hard drive manufacturer community has been designing most or all of their 4k hard drives to lie to the host, for compatibility with lesser, decrepit, proprietary operating systems.  Furthermore, as I understand it, ZFS's 4k support is not a hack, because ZFS has always had variable support for block sizes.  It's just that the hard drives defeated ZFS's autodetection with their filthy, filthy lies.  So ZFS always autodetected 512 byte block sizes.
 
-I am honestly not sure why it was as big of a deal as it was.  4k support is not an enterprise critical path and it wouldn't have caused the sale of a lot more hard drives, because most enterprise drives have been 512 bytes.  And I can guess that people wanted more widespread deployment first, like a chicken and the egg.  But I believe they found that it had been fine all along, and that it's just another variable in the code.  Enterprise engineers are cautious.
+I am honestly not sure why it was as big of a deal as it was.  4k support is not an enterprise critical path and it wouldn't have caused the sale of a lot more hard drives, because most enterprise drives have been 512 bytes.  And I can guess that people wanted more widespread deployment first, like a chicken and the egg.  But I believe they found that it had been fine all along, and that it's just another variable in the code.  Enterprise engineers are cautious.  And then, they have had a hard time agreeing on the command line syntax, as it relates to the rest of the internal code.
 
 In any case, that's what we're all doing with our 4k drives -- hacked executable behavior or not.
 
