@@ -9,6 +9,7 @@
  * Add '-o ashift=12' to the 'zpool' binary.  JasonRM published a hack patch, and upstream ZFS has an official patch.
  * Update the installer for Mac OS 10.8
  * Create an automated method of hosting Time Machine backups on ZFS (non-HFS+)
+ * Note how to enable Spotlight support of Netatalk volumes
  * Web site relaunch as maczfs.org
   * basic promotion in various existing ZFS communities and projects, and with relevant existing articles, and with journalists
   * Recognition of major historical contributors
