@@ -180,7 +180,7 @@ The following is partially an opinion piece, and I invite correction and clarity
 
 If you create your partitions on Mac OS, using Disk Utility (such as via the [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide]), then the system automatically aligns everything to 4k blocks.  Then, you create your zpool.
 
-You must create your zpool with 4k alignment from the beginning; you can't change it later.  You'd have to destroy and recreate it.  Until the code bounty for a real syntax is completed, you can create a 4k zpool on Mac OS using [http://smuckola.org/etc/zpool_ashift JasonRM's binary].  Or you can create it on another operating system, if you follow [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_share_zpools_between_other_operating_systems_such_as_Linux this guide].
+You must create your zpool with 4k alignment from the beginning; you can't change it later.  You'd have to destroy and recreate it.  Until the code bounty for a real syntax is completed, you can create a 4k zpool on Mac OS using [http://code.google.com/p/maczfs/downloads/list the modified binary].  Or you can create it on another operating system, if you follow [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_share_zpools_between_other_operating_systems_such_as_Linux this guide].
 
 For a long time, the upstream ZFS community wasn't exactly sure how to handle the 4k debacle, so they also relied on hacking a separate Solaris executable.  So if you wanted to activate 4k support, then you booted Solaris to create your zpool with that particular version of the 'zpool' executable.  FreeBSD sets it with the 'gnop' layer, which allows its ZFS layer to autodetect the desired setting.  ZFSonLinux sets it with their own syntax of 'zpool create -o ashift=12'.
 
