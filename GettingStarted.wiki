@@ -3,7 +3,7 @@
 
 ==Prerequisites==
 
-[https://groups.google.com/group/zfs-macos/files Acquire the latest stable copy of MacZFS] and Mac OS 10.5 or higher.  That's all you need in order to start, and you can uninstall MacZFS without a trace at any time.
+[https://groups.google.com/group/zfs-macos/files Acquire the latest stable copy of MacZFS] and Mac OS 10.5 or higher.  That's all you need in order to start, and you can uninstall MacZFS without a trace at any time.  [http://code.google.com/p/maczfs/wiki/FAQ#What_should_I_do_with_4k_(Advanced_Format)_hard_drives? Read this about 4k drives.]
 
 ==ZFS Orientation==
 
