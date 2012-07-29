@@ -15,6 +15,7 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ#What_quality_assurance_methods_can_I_use_to_ensure_MacZFS's What quality assurance methods can I use to ensure MacZFS's stability for my needs?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Is_there_a_GUI_with_which_to_manage_MacZFS? Is there a GUI with which to manage MacZFS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Can_it_fill_and_empty_the_Trash_in_the_normal_Mac_way? Can it fill and empty the Trash in the normal Mac way?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ#Does_it_work_ok_with_USB_and_other_external_drives? Does it work ok with USB and other external drives?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Should_I_install_one_of_the_development_versions,_one_that' Should I install one of the development versions, one that's not the stable version? The number is higher!]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Well,_I_did.__And_I_learned_my_lesson.__How_do_I_go_back? Well, I did. And I learned my lesson. How do I go back?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_software_versions_and_features_does_MacZFS_support? What software versions and features does MacZFS support?]
