@@ -2,6 +2,9 @@
 
 =Known Issues=
 
+
+  * *USB*
+    * http://code.google.com/p/maczfs/wiki/USB
   * *Mac OS 10.8*
     * Reports are still inconclusive!  You must [http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_install_MacZFS_manually? install it manually.]
   * *Mac OS 10.7*
