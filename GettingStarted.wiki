@@ -5,6 +5,8 @@
 
 [https://groups.google.com/group/zfs-macos/files Acquire the latest stable copy of MacZFS] and Mac OS 10.5 or higher.  That's all you need in order to start, and you can uninstall MacZFS without a trace at any time.  [http://code.google.com/p/maczfs/wiki/FAQ#What_should_I_do_with_4k_(Advanced_Format)_hard_drives? Read this about 4k drives.]
 
+[http://code.google.com/p/maczfs/wiki/USB Be aware of issues inherent in USB] and avoid it wherever possible, or be careful.
+
 ==ZFS Orientation==
 
 If you want to know what you're doing, and develop a storage strategy before starting, here are the best starting points.  Please feel free to dive in anyway, and you can always just experiment with creating zpools on sparse files created with 'mkfile -n' instead of with whole hard drives.  Try to read some of these pages before involving support channels.
