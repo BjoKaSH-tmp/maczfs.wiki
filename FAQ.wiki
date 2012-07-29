@@ -119,6 +119,9 @@ Not officially, but we need someone to see if [http://zfsguru.com/download ZFSGu
 == _*Can it fill and empty the Trash in the normal Mac way?*_ ==
 Yes!
 
+== _*Does it work ok with USB and other external drives?*_ ==
+[http://code.google.com/p/maczfs/wiki/USB Be aware of issues inherent in USB] and avoid it wherever possible, or be careful.  eSATA is just the same as SATA, but removable, and most or all versions of Mac OS don't support hot plugging eSATA anyway.  Information about hot swapping non-USB drives is forthcoming.
+
 == _*Should I install one of the development versions, one that's not the stable version?  The number is higher!*_ ==
 No!
 
