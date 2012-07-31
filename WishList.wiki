@@ -19,7 +19,7 @@
   * Index of MacZFS-related web sites and articles
   * Profiles of successful hardware deployment -- where is MacZFS being deployed?
   * Solicit storage products for review with MacZFS and ZEVO
- * Package MacZFS for MacPorts, Homebrew, and fink
+ * Package MacZFS for MacPorts, Homebrew, Gentoo, and Fink
  * Cross-promote and recruit with other storage-related and ZFS-related projects -- ZFSonLinux, zfs-fuse, osxfuse, Netatalk, Samba
  * Port [http://zfsguru.com/download zfsguru web GUI] to Mac OS
  * Make an installation demo and training video
