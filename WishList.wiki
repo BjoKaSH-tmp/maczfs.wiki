@@ -6,7 +6,7 @@
 
  * Create a project engineering roadmap and project plan, enumerating the known and unknown issues, challenges, and dilemmas.  Try to isolate or highlight code segments and engineering challenges which would or would not be affected by a miraculous source code release of ZEVO, either just the CDDL-mandated portion or the whole thing.
  * Are the kernel performance parameters optimally tuned for most usage cases?  Since we can't currently tune those at runtime, maybe we can provide alternative binaries for desktops or for servers.  Modify the Installer script to allow checkboxes for desktop, server, low RAM, big RAM, etc.
- * Add '-o ashift=12' to the 'zpool' binary.  JasonRM published a hack patch, and upstream ZFS has an official patch.
+ * Add '-o ashift=12' to the 'zpool' binary.  JasonRM published a hack patch, and ZFSonLinux has a tentative patch.
  * Update the installer for Mac OS 10.8
  * Create an automated method of hosting Time Machine backups on ZFS (non-HFS+)
  * Note how to enable Spotlight support of Netatalk volumes
