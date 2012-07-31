@@ -1,6 +1,12 @@
 #summary How to Report Problems on the Mailing List
 
-Every problem report can help to improve MacZFS.  If you don't know enough to create an issue ticket, then you might need to share your problem on the mailing list for group diagnosis.
+= Debugging =
+
+[http://code.google.com/p/maczfs/wiki/KernelPanic Debugging a kernel panic]
+
+= Reporting =
+
+Every problem report can help to improve MacZFS.  If you don't know enough to debug a kenrel panic or to create an issue ticket, then you might need to share your problem on the mailing list for group diagnosis.
 
 However, just saying "my box panicked while...." is of limited use.  To find out what went wrong, we need more information.  A Kernel Panic report should contain at least:
 
