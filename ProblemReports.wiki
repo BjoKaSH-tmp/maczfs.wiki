@@ -1,0 +1,56 @@
+#summary How to Report Problems on the Mailing List
+
+= Introduction =
+
+Every problem report can help to improve MacZFS.  If you don't know enough to create an issue ticket, then you might need to share your problem on the mailing list for group diagnosis.
+
+However, just saying "my box panicked while...." is of limited use.  To
+find out what went wrong, we need more information.  A Kernel Panic
+report should contain at least:
+
+ * The type of hardware (Macintosh model, homebuilt motherboard, etc) you are using
+
+ * The operating system version.  Not just the code name like "Lion", but
+  the release, like "Mac OS 10.7.4"
+
+ * The architecture: PPC, i386 or x86_64.  Mac OS 10.7 and higher can only run on x86_64, so that's given.  For older operating system releases, check Activity Monitor,
+  process list, then locate "kernel_task".  It should say something
+  like "Intel", "Intel (64-Bit)" or "PPC")
+
+ * The amount of RAM
+
+ * The version of MacZFS installed, which should generally be the current stable release
+
+ * The output of 'zpool status -v', if you can obtain this without a new panic
+
+ * The output of zfs list, if you can obtain this without a new panic
+
+ * What you tried to do while the panic happened, and what you expected to happen.
+
+
+Various Mac OS versions produce different kind of panic reports.  Run
+"Console.app" and look for things like "CrashReport" "DiagnosticReport"
+or similar.  If you find a file matching the time of your Kernel
+Panic, attach it.  You may want to check and clean the content first
+using your favorite text editor.  These crash reports have all the
+information needed, except the output of zpool and zfs and what you
+where doing from above.
+
+
+These crash reports look like this (this one is from ZEVO, because it can be easier to panic than MacZFS, but we are not officially ZEVO tech support):
+
+-----------------
+Interval Since Last Panic Report:  10794501 sec
+Panics Since Last Report:          12
+Anonymous UUID:                    036BFAD2-6CAF-415E-AD5B-6481662E4F9D
+
+Tue Feb 21 01:07:27 2012
+panic(cpu 1 caller 0x1ad754a):
+"/Volumes/depot/repo/z410/src/uts/common/fs/zfs/arc.c:3270 Z-410
+assertion failed:
+BP_GET_DEDUP(zio->io_bp)"@/Volumes/depot/repo/z410/src/uts/darwin/os/printf.c:42
+Backtrace (CPU 1), Frame : Return Address (4 potential args on stack)
+0x83ec3b88 : 0x21b837 (0x5dd7fc 0x83ec3bbc 0x223ce1 0x0)
+0x83ec3bd8 : 0x1ad754a (0x1baffb8 0x1bb1158 0xcc6 0x1bb1d68)
+0x83ec3bf8 : 0x1ae4fca (0x1bb1d68 0x1bb1158 0xcc6 0x1ad3b91)
+0x83ec3c68 : 0x1b98faa (0xb8cec7e8 0xc00 0x0 0x21)
