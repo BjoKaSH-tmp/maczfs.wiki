@@ -13,9 +13,7 @@ report should contain at least:
  * The operating system version.  Not just the code name like "Lion", but
   the release, like "Mac OS 10.7.4"
 
- * The architecture: PPC, i386 or x86_64.  Mac OS 10.7 and higher can only run on x86_64, so that's given.  For older operating system releases, check Activity Monitor,
-  process list, then locate "kernel_task".  It should say something
-  like "Intel", "Intel (64-Bit)" or "PPC")
+ * The architecture: PPC, i386 or x86_64.  Mac OS 10.7 and higher can only run on x86_64, so that's given.  For older operating system releases, check Activity Monitor, process list, then locate "kernel_task".  It should say something like "Intel", "Intel (64-Bit)" or "PPC")
 
  * The amount of RAM
 
@@ -28,17 +26,12 @@ report should contain at least:
  * What you tried to do while the panic happened, and what you expected to happen.
 
 
-Various Mac OS versions produce different kind of panic reports.  Run
-"Console.app" and look for things like "CrashReport" "DiagnosticReport"
-or similar.  If you find a file matching the time of your Kernel
-Panic, attach it.  You may want to check and clean the content first
-using your favorite text editor.  These crash reports have all the
-information needed, except the output of zpool and zfs and what you
-where doing from above.
-
+Various Mac OS versions produce different kind of panic reports.  Run "Console.app" and look for things like "CrashReport" "DiagnosticReport" or similar.  If you find a file matching the time of your Kernel
+Panic, attach it.  You may want to check and clean the content first using your favorite text editor.  These crash reports have all the information needed, except the output of zpool and zfs and what you were doing from above.
 
 These crash reports look like this (this one is from ZEVO, because it can be easier to panic than MacZFS, but we are not officially ZEVO tech support):
 
+{{{
 -----------------
 Interval Since Last Panic Report:  10794501 sec
 Panics Since Last Report:          12
@@ -54,3 +47,4 @@ Backtrace (CPU 1), Frame : Return Address (4 potential args on stack)
 0x83ec3bd8 : 0x1ad754a (0x1baffb8 0x1bb1158 0xcc6 0x1bb1d68)
 0x83ec3bf8 : 0x1ae4fca (0x1bb1d68 0x1bb1158 0xcc6 0x1ad3b91)
 0x83ec3c68 : 0x1b98faa (0xb8cec7e8 0xc00 0x0 0x21)
+}}}
