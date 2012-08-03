@@ -30,6 +30,13 @@ However, just saying "my box panicked while...." is of limited use.  To find out
 
  * The output of 'zfs list', if you can obtain this without a new panic
 
+ * Especially if you have a performance problem, try this and paste it:
+{{{
+dd if=/dev/zero of=foo bs=1m
+dd if=foo of=/dev/null bs=1m
+rm foo
+}}}
+
  * What you tried to do while the panic happened, and what you expected to happen.
 
 Various Mac OS versions produce different kind of panic reports.  Run "Console.app" and look for things like "CrashReport" "DiagnosticReport" or similar.  If you find a file matching the time of your Kernel
