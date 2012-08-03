@@ -28,7 +28,7 @@ However, just saying "my box panicked while...." is of limited use.  To find out
 
  * What implementation of ZFS did you use to create this zpool?  Did you create it using the latest stable MacZFS, using the Getting Started guide?  Or was it made with another partition method, or using another version of ZFS?
 
- * The output of zfs list, if you can obtain this without a new panic
+ * The output of 'zfs list', if you can obtain this without a new panic
 
  * What you tried to do while the panic happened, and what you expected to happen.
 
