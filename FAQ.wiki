@@ -8,6 +8,7 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#On_what_systems_does_MacZFS_run? On what systems does MacZFS run?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_install_MacZFS_manually? How do I install MacZFS manually?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#How_stable_is_MacZFS?__Can_I_totally_trust_it? How stable is MacZFS?  Can I totally trust it?]
+  * [http://code.google.com/p/maczfs/wiki/FAQ#I've_never_had_any_corruption,_so_is_ZFS_really_necessary? I've never had any corruption, so is ZFS really necessary?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_is_the_future_of_MacZFS? What is the future of MacZFS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Does_Apple_support_or_interact_with_MacZFS? Does Apple support or interact with MacZFS?]
   * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Is_there_any_negative_ramification_from_the_fact_that_Apple_does Is there any negative ramification from the fact that Apple doesn't support ZFS?]
@@ -68,7 +69,7 @@ Please see our suggested [http://code.google.com/p/maczfs/issues/detail?id=14 qu
 Your typical point of comparison on MacOS is the mighty HFS+.  So let's rephrase the question.  Do you consider HFS+ to be perfectly stable?  Do you trust HFS+ with your money and your time?  Is all of your HFS+ data still there?  Are you sure?  We hope that helps to put things into perspective.
 
 == _*I've never had any corruption, so is ZFS really necessary?*_ ==
-"You say that file corruption is a fact of life that every Mac user has to deal with. I haven't had one file get corrupted on my Macs. Where is your proof, to back up these claims?"  Your skepticism is easily understood and appreciated by the architects of ZFS who you would question.  That's because the question is a mirror. It goes both ways. Your claim that you know that every one of your billions of bits is empirically correct, is a truly extraordinary claim which requires extraordinary proof.
+"You say that file corruption is a fact of life that every Mac user has to deal with. I haven't had one file get corrupted on my Macs. Where is your proof, to back up these claims?"  You've never had any corruption, that you know of, yet.  Where's your proof?  Your skepticism is easily understood and appreciated by the architects of ZFS who you would question.  That's because the question is a mirror. It goes both ways. Your claim that you know that every one of your billions of bits is empirically correct, is a truly extraordinary claim which requires extraordinary proof.
 
 It requires extraordinary proof like that which, for example, would be provided by a guaranteed end-to-end block-level checksumming storage system, with free source code to be audited.
 
