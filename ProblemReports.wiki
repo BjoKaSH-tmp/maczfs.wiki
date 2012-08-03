@@ -22,6 +22,8 @@ However, just saying "my box panicked while...." is of limited use.  To find out
 
  * The output of {{{zpool status -v}}}, if you can obtain this without a new panic
 
+ * The output of the 'zoink' command
+
  * Can you always duplicate this behavior?  Even after a fresh reboot?  Even with a different storage system, like HFS+, or another operating system?
 
  * What implementation of ZFS did you use to create this zpool?  Did you create it using the latest stable MacZFS, using the Getting Started guide?  Or was it made with another partition method, or using another version of ZFS?
