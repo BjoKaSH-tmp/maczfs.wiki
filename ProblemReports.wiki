@@ -1,4 +1,4 @@
-#summary How to Report Problems on the Mailing List
+#summary General Troubleshooting and Problem Reporting
 
 = Kernel Panics =
 
@@ -8,7 +8,9 @@
 
 Every problem report can help to improve MacZFS.  If you don't know enough to debug a kenrel panic or to create an issue ticket, then you might need to share your problem on the mailing list for group diagnosis.
 
-However, just saying "my box panicked while...." is of limited use.  To find out what went wrong, we need more information.  A Kernel Panic report should contain at least:
+However, just saying "my box panicked while...." is of limited use.  To find out what went wrong, we need more information.  A report of a Kernel Panic or other unresolved error should contain at least:
+
+ * Did you try a scrub on another ZFS implementation?  You can boot an OpenIndiana or Illumos liveusb if they have enough drivers for your system, or you can boot Fedora liveusb and run 'yum install zfs-fuse', or you can get a FreeBSD system.  Run your scrub from there, run it again in MacZFS, and see if the errors disappear or change.
 
  * The type of hardware (Macintosh model, homebuilt motherboard, drive enclosures and controller chipset, etc) you are using
 
