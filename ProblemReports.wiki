@@ -10,7 +10,7 @@ Every problem report can help to improve MacZFS.  If you don't know enough to de
 
 However, just saying "my box panicked while...." is of limited use.  To find out what went wrong, we need more information.  A Kernel Panic report should contain at least:
 
- * The type of hardware (Macintosh model, homebuilt motherboard, etc) you are using
+ * The type of hardware (Macintosh model, homebuilt motherboard, drive enclosures and controller chipset, etc) you are using
 
  * The operating system version.  Not the code name like "Lion", but the actual version, like "Mac OS 10.7.4" and maybe the output of {{{uname -a}}}
 
