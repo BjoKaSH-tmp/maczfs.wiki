@@ -1,10 +1,10 @@
 #summary How to Report Problems on the Mailing List
 
-= Debugging =
+= Kernel Panics =
 
 [http://code.google.com/p/maczfs/wiki/KernelPanic Debugging a kernel panic]
 
-= Reporting =
+= General Reporting =
 
 Every problem report can help to improve MacZFS.  If you don't know enough to debug a kenrel panic or to create an issue ticket, then you might need to share your problem on the mailing list for group diagnosis.
 
