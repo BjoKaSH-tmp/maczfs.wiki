@@ -196,7 +196,7 @@ In any case, that's what we're all doing with our 4k drives -- hacked executable
 
 [http://oceansidecoding.wordpress.com/2011/09/13/maczfs-performance-analysis/ Here is an article] bearing some tests of the results.
 
-[https://github.com/zfsonlinux/zfs/issues/289 The ZFSonLinux community provided an analysis] of the difficulties inherent in the autodetection of 4k drives.  [https://www.illumos.org/issues/2663 Here is the status of Illumos's] work on the subject.
+[https://github.com/zfsonlinux/zfs/issues/289 The ZFSonLinux community provided an analysis] of the difficulties inherent in the autodetection of 4k drives.  [https://www.illumos.org/issues/2663 Here is the status of Illumos's] work on the subject.  [http://ivoras.net/blog/tree/2011-01-01.freebsd-on-4k-sector-drives.html Here is FreeBSD's status] on the subject.
 
 == _*What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?*_ ==
 If that's the case, then you probably aren't reading this because you already know what to do.  ;-)  You can get another machine to use as a ZFS server running a different OS and share that via NFS, iSCSI, AFP, or whatever.  Or you can run, say, [http://openindiana.org OpenIndiana], inside a virtual machine such as VMware or VirtualBox hosted on MacOS, giving the VM access to a host file or to your raw hard drives containing its own zpool, and exporting that zpool back to the MacOS host using iSCSI/NFS/AFP.  *Whew*.  There are several people doing this, in order to achieve deduplication of things like source code repositories.
