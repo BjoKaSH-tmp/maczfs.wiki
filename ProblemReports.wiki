@@ -4,6 +4,8 @@
 
 [http://code.google.com/p/maczfs/wiki/KernelPanic Debugging a kernel panic]
 
+The kernel panic is not an inherently bad phenomenon in ZFS's scope.  It is an inconvenient but certain way of preserving ZFS's data integrity.  It just means that ZFS found a situation where it is not willing to risk moving forward, and it volunteered an emergency stop.  One hopes that the resulting crash doesn't cause poor HFS+ any problems!
+
 = General Reporting =
 
 Every problem report can help to improve MacZFS.  If you don't know enough to debug a kenrel panic or to create an issue ticket, then you might need to share your problem on the mailing list for group diagnosis.
