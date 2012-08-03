@@ -67,6 +67,15 @@ Please see our suggested [http://code.google.com/p/maczfs/issues/detail?id=14 qu
 
 Your typical point of comparison on MacOS is the mighty HFS+.  So let's rephrase the question.  Do you consider HFS+ to be perfectly stable?  Do you trust HFS+ with your money and your time?  Is all of your HFS+ data still there?  Are you sure?  We hope that helps to put things into perspective.
 
+== _*I've never had any corruption, so is ZFS really necessary?*_ ==
+"You say that file corruption is a fact of life that every Mac user has to deal with. I haven't had one file get corrupted on my Macs. Where is your proof, to back up these claims?"  Your skepticism is easily understood and appreciated by the architects of ZFS who you would question.  That's because the question is a mirror. It goes both ways. Your claim that you know that every one of your billions of bits is empirically correct, is a truly extraordinary claim which requires extraordinary proof.
+
+It requires extraordinary proof like that which, for example, would be provided by a guaranteed end-to-end block-level checksumming storage system, with free source code to be audited.
+
+So in other words, if you don't have ZFS, then you must do something like the following.  Checksum each installed file against the Mac OS installation source.  You can't checksum it against a freshly installed copy, because you can't prove that the RAM, CPU, cables, hard drives, and software were absolutely error free during the installation.  You must get a file type checker utility, which knows the file format of every file you have, such as JPEG, MP3, plists, etc, and validate their structure.  You must open every file and inspect its contents -- the audio or image or video -- pixel by pixel or character by character, against a known good source which you can somehow cryptographically authenticate.  If you're able to do that for every file type that you have, then you can be *reasonably* sure that your data is intact, or at least good enough to your eyes and ears.  Now do it again, to prove that the act that you just performed in reading it, didn't inherently cause it to be corrupted.  Now, do it again.  Forever.
+
+By the way, while you're at it, when (not if) you eventually find a corrupt bit, you may as well be ready with a method to instantly fix it.
+
 == _*What is the future of MacZFS?*_ ==
 Development is moving along, although slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project for a niche community, and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being forced by pain and suffering to hack or fix it.
 
