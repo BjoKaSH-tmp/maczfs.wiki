@@ -9,8 +9,9 @@ We're starting with deciding how to define a roadmap.  The accepted course is to
 {{{
 "'Just starting again' sounds plausible until you realise what that means in practice. There's a lot of hard coded references to the way osx handles the vfs layer, and the fact that the zfs_context file is a huge blob of carefully crufted macros (including the remapping of the kernel memory alloc function) combined with the vfs functions having structs instead of argument lists, and it's an insane amount of work. 
 
-"By contrast the 77 bits I merged is almost fully functional except for a kernel panic caused by a double free when a file is deleted." -- alblue
+"By contrast the 77 bits I merged is almost fully functional except for a kernel panic caused by a double free when a file is deleted."
 }}}
+ -- alblue
 
 {{{
 "ZDB (as well as ztest) requires a working
@@ -33,8 +34,9 @@ macros (including the remapping of the kernel memory alloc function)"
 contains some serious (deep) magic [1] and is really difficult to get
 right.
 
-Once libzpool is again working, FUSE might become an option again." -- Bjoern
+Once libzpool is again working, FUSE might become an option again."
 }}}
+ -- Bjoern
 
 == Questions ==
 
