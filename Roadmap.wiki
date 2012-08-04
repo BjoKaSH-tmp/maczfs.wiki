@@ -4,9 +4,17 @@
 
 We're starting with deciding how to define a roadmap.
 
+{{{
 "'Just starting again' sounds plausible until you realise what that means in practice. There's a lot of hard coded references to the way osx handles the vfs layer, and the fact that the zfs_context file is a huge blob of carefully crufted macros (including the remapping of the kernel memory alloc function) combined with the vfs functions having structs instead of argument lists, and it's an insane amount of work. 
 
 "By contrast the 77 bits I merged is almost fully functional except for a kernel panic caused by a double free when a file is deleted." -- alblue
+}}}
 
  * Building the package
-   * Xcode 3 and PackageMaker on Mac OS 10.6
+   * The old build system is Xcode 3; the new build system is 'make'.
+   * PackageMaker on Mac OS 10.6
+
+= References =
+
+ * http://en.wikipedia.org/wiki/Magic_(programming)
+ *[http://youtu.be/NRoUC9P1PmA Orientation to ZFS architecture and porting] Jeff Bonwick and Bill Moore presenting at the SNIA Software Developers' Conference, Sept 2008, on "ZFS: The Last Word in File Systems".
