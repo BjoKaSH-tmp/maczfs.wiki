@@ -38,7 +38,7 @@
 MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to follow our [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide] to partition your drives, make a zpool, and use ZFS.
 
 == _*On what systems does MacZFS run?*_ ==
-Supported systems include any system running MacOS 10.5/10.6/10.7 or [http://puredarwin.org PureDarwin], with either PowerPC or Intel CPUs, 32-bit or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode and at least 1 or 2 GB of RAM are recommended on any ZFS platform.
+Supported systems include any combination of MacOS 10.5/10.6/10.7 or [http://puredarwin.org PureDarwin], PowerPC, Intel, 32-bit, or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode and at least 1 or 2 GB of RAM are recommended on any ZFS platform.
 
 Please install MacZFS on Mac OS 10.8 according to the [http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_install_MacZFS_manually? manual instructions], run the [http://code.google.com/p/maczfs/issues/detail?id=14&q=ztest burn-in software], and report your findings to the mailing list.  Thanks!
 
