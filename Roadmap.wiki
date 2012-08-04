@@ -22,6 +22,7 @@ contains some serious (deep) magic [1] and is really difficult to get
 right.
 
 Once libzpool is again working, FUSE might become an option again." -- Bjoern
+}}}
 
 == Questions ==
 
