@@ -19,7 +19,7 @@ We're starting with deciding how to define a roadmap.  The accepted course is to
  74, I got as far as to recognize that SUN's ZFS portability layer is
  dysfunctional since that merge.
 
-...making ZDB functional again, will give us ztest almost
+"...making ZDB functional again, will give us ztest almost
  for free.  (And for the records: I started fixing libzpool and ztest
  after I published the new build system, but got interrupted by my
  day-job soon after.  So far libzpool is an estimated 40 - 60 hours of
