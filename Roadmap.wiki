@@ -4,17 +4,39 @@
 
 We're starting with deciding how to define a roadmap.
 
+== Present Assumptions ==
+
 {{{
 "'Just starting again' sounds plausible until you realise what that means in practice. There's a lot of hard coded references to the way osx handles the vfs layer, and the fact that the zfs_context file is a huge blob of carefully crufted macros (including the remapping of the kernel memory alloc function) combined with the vfs functions having structs instead of argument lists, and it's an insane amount of work. 
 
 "By contrast the 77 bits I merged is almost fully functional except for a kernel panic caused by a double free when a file is deleted." -- alblue
 }}}
 
- * Building the package
-   * The old build system is Xcode 3; the new build system is 'make'.
-   * [https://developer.apple.com/library/mac/#documentation/DeveloperTools/Conceptual/PackageMakerUserGuide/Introduction/Introduction.html PackageMaker] on Mac OS 10.6
+{{{
+"The libzpool is in essence the ZFS in-kernel code adapted to run in
+Userland.  And compiling the same source files once for the kernel and
+once for userland requires these "huge blob of carefully crufted
+macros (including the remapping of the kernel memory alloc function)"
+(as Alex put it perfectly right) called "zfs_context.h"  That file
+contains some serious (deep) magic [1] and is really difficult to get
+right.
 
-= References =
+Once libzpool is again working, FUSE might become an option again." -- Bjoern
+
+== Questions ==
+
+ * Are the XNU portability assumptions still completely valid?
+ * Have the FreeBSD and ZFSonLinux porting procedures varied significantly since MacZFS maintainers last examined them?  Is there a new porting layer, or any other portability improvements in code or in technique which we can benefit from?
+
+== Outreach ==
+ * Contact the ZFSonLinux mailing list for advice.
+
+== Building and Packaging ==
+
+ * The old build system is Xcode 3; the new build system is 'make'.
+ * [https://developer.apple.com/library/mac/#documentation/DeveloperTools/Conceptual/PackageMakerUserGuide/Introduction/Introduction.html PackageMaker] on Mac OS 10.6
+
+== References ==
 
  * http://en.wikipedia.org/wiki/Magic_(programming)
  * [http://youtu.be/NRoUC9P1PmA Orientation to ZFS architecture and porting] Jeff Bonwick and Bill Moore presenting at the SNIA Software Developers' Conference, Sept 2008, on "ZFS: The Last Word in File Systems".
