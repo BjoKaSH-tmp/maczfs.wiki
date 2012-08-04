@@ -2,7 +2,7 @@
 
 = Roadmap =
 
-We're starting with deciding how to define a roadmap.
+We're starting with deciding how to define a roadmap.  The accepted course is to progressively synchronize upstream with Solaris.  The present stable release is based on onnv_74, and the next goal is onnv_77, and so on.
 
 == Present Assumptions ==
 
