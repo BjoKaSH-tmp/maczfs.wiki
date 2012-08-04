@@ -17,4 +17,5 @@ We're starting with deciding how to define a roadmap.
 = References =
 
  * http://en.wikipedia.org/wiki/Magic_(programming)
- *[http://youtu.be/NRoUC9P1PmA Orientation to ZFS architecture and porting] Jeff Bonwick and Bill Moore presenting at the SNIA Software Developers' Conference, Sept 2008, on "ZFS: The Last Word in File Systems".
+ * [http://youtu.be/NRoUC9P1PmA Orientation to ZFS architecture and porting] Jeff Bonwick and Bill Moore presenting at the SNIA Software Developers' Conference, Sept 2008, on "ZFS: The Last Word in File Systems".
+ * [http://2007.asiabsdcon.org/papers/P16-paper.pdf Porting the ZFS ﬁle system to the FreeBSD operating system]
