@@ -13,6 +13,18 @@ We're starting with deciding how to define a roadmap.  The accepted course is to
 }}}
 
 {{{
+"ZDB (as well as ztest) requires a working
+ libzpool.  The libzpool is currently broken, it got damaged with Alex's
+ merge of onnv_73...after Alex published
+ 74, I got as far as to recognize that SUN's ZFS portability layer is
+ dysfunctional since that merge.
+
+...making ZDB functional again, will give us ztest almost
+ for free.  (And for the records: I started fixing libzpool and ztest
+ after I published the new build system, but got interrupted by my
+ day-job soon after.  So far libzpool is an estimated 40 - 60 hours of
+ work away from being fixed.)
+
 "The libzpool is in essence the ZFS in-kernel code adapted to run in
 Userland.  And compiling the same source files once for the kernel and
 once for userland requires these "huge blob of carefully crufted
