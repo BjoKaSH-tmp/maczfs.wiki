@@ -12,7 +12,7 @@ We're starting with deciding how to define a roadmap.
 
  * Building the package
    * The old build system is Xcode 3; the new build system is 'make'.
-   * PackageMaker on Mac OS 10.6
+   * [https://developer.apple.com/library/mac/#documentation/DeveloperTools/Conceptual/PackageMakerUserGuide/Introduction/Introduction.html PackageMaker] on Mac OS 10.6
 
 = References =
 
