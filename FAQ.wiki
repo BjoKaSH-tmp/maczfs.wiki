@@ -204,6 +204,10 @@ So we have to specify it manually.  It has been unfortunately tough for ZFS engi
 
 In any case, that's what we're all doing with our 4k drives -- hacked executable behavior or not.
 
+So, again, to be clear, the issue is not supporting 4k drives.  Every ZFS implementation has supported the existence of different ashift values for a long time.  The only issue is how to *specify* your ashift value.  That is not yet completely resolved officially upstream, but they all have their methods or hacks.  Once that value is specified on a given zpool, however it was done, the issue is resolved for that given zpool.
+
+Why would you want to specify your ashift value?  You should do it if you have all 4k drives, or a mixture of 4k and 512b drives, or if you have an all-512b zpool but you  ever anticipate the possibility of replacing any of them with 4k drives.  4k is the way of the future, and it's already the increasing norm in the sub-enterprise world.  So Mac OS users almost certainly want this.  Some drives have reported even higher speeds with ashift=13.  You need to experiment with this value.
+
 [http://oceansidecoding.wordpress.com/2011/09/13/maczfs-performance-analysis/ Here is an article] bearing some tests of the results.
 
 [https://github.com/zfsonlinux/zfs/issues/289 The ZFSonLinux community provided an analysis] of the difficulties inherent in the autodetection of 4k drives.  [https://www.illumos.org/issues/2663 Here is the status of Illumos's] work on the subject.  [http://ivoras.net/blog/tree/2011-01-01.freebsd-on-4k-sector-drives.html Here is FreeBSD's status] on the subject.
