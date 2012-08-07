@@ -48,6 +48,8 @@ Once libzpool is again working, FUSE might become an option again."
  -- Bjoern
 
 == Porting to FUSE ==
+No work has been done to port MacZFS to FUSE, but here are some observations.
+
 The first observation is, that ztest has most of ZFS internals readily
 running in user space: The SPA, the DMU, and the DSL.  Only the ZPL
 (ZFS Posix Layer) is missing.
