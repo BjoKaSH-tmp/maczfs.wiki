@@ -4,6 +4,15 @@
 
 We're starting with deciding how to define a roadmap.  The accepted course is to progressively synchronize upstream (Illumos, FreeBSD, etc).  The present stable release is based on onnv_74, and the next goal is onnv_77, and so on.
 
+== Table of Contents ==
+
+ * [http://code.google.com/p/maczfs/wiki/Roadmap#Present_Assumptions Present Assumptions]
+ * [http://code.google.com/p/maczfs/wiki/Roadmap#Porting_to_FUSE Porting to FUSE]
+ * [http://code.google.com/p/maczfs/wiki/Roadmap#Questions Questions]
+ * [http://code.google.com/p/maczfs/wiki/Roadmap#Outreach Developer Outreach]
+ * [http://code.google.com/p/maczfs/wiki/Roadmap#Building_and_Packaging Building and Packaging]
+ * [http://code.google.com/p/maczfs/wiki/Roadmap#References References]
+
 == Present Assumptions ==
 
 {{{
@@ -95,7 +104,7 @@ found in smbclient (or in any terminal based FTP client).
  * Are the XNU portability assumptions still completely valid?
  * Have the FreeBSD and ZFSonLinux porting procedures varied significantly since MacZFS maintainers last examined them?  Is there a new porting layer, or any other portability improvements in code or in technique which we can benefit from?
 
-== Outreach ==
+== Developer Outreach ==
  * Contact the ZFSonLinux mailing list for advice.
 
 == Building and Packaging ==
