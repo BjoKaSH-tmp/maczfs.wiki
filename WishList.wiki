@@ -31,6 +31,7 @@
  * Make an installation demo and training video
  * Join ZFS working group
  * Make a new icon
+ * git statistics
  * automatic scrub and rotating snapshot scripts
  * Find a way to recruit new developers, promoting a roadmap, and possibly via cheap outsourcing of sponsored features
  * Get corporate sponsors, even if just for small token gifts like tshirts or USB flash drives
