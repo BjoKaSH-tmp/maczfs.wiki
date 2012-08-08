@@ -4,6 +4,7 @@
 
 == Table of Contents ==
 
+ * [http://code.google.com/p/maczfs/wiki/Roadmap#Introduction Introduction]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Present_Assumptions Present Assumptions]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Porting_to_FUSE Porting to FUSE]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Questions Questions]
