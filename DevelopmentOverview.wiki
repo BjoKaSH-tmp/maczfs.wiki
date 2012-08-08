@@ -1,11 +1,5 @@
 #summary MacZFS Development Overview
 
-----
-----
-= Development =
-----
-----
-
 ==Table of Contents==
 ----
 ----
