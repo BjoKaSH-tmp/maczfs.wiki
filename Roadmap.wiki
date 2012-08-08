@@ -3,16 +3,18 @@
 = Roadmap =
 
 == Table of Contents ==
+----
 
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Introduction Introduction]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Present_Assumptions Present Assumptions]
- * [http://code.google.com/p/maczfs/wiki/Roadmap#Porting_to_FUSE Porting to FUSE]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Questions Questions]
+ * [http://code.google.com/p/maczfs/wiki/Roadmap#Porting_to_FUSE Porting to FUSE]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Outreach Developer Outreach]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Building_and_Packaging Building and Packaging]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#References References]
 
 == Introduction ==
+----
 
 We're starting with deciding how to define a roadmap.  The accepted course is to progressively synchronize upstream until MacZFS reaches the current upstream code, as opposed to starting over with the current upstream ZFS code, as is explained below.  The present stable release is based on onnv_74, and the next goal is onnv_78, and so on.  A wild guess would then be 94 or 96.  Concurrently, we need to improve the Mac OS porting layer, which exists substantially in zfs_context.h.  It was heavily intermingled, by Apple, with the upstream ZFS code.  A variety of skill levels are appropriate to these various tasks.
 
@@ -27,6 +29,7 @@ Overall goals:
  * libzpool unblocks zdb and ztest
 
 == Present Assumptions ==
+----
 
 {{{
 "'Just starting again' sounds plausible until you realise what that means in practice. There's a lot of hard coded references to the way osx handles the vfs layer, and the fact that the zfs_context file is a huge blob of carefully crufted macros (including the remapping of the kernel memory alloc function) combined with the vfs functions having structs instead of argument lists, and it's an insane amount of work. 
@@ -60,7 +63,14 @@ Once libzpool is again working, FUSE might become an option again."
 }}}
  -- Bjoern
 
+== Questions ==
+----
+
+ * Are the XNU portability assumptions still completely valid?
+ * Have the FreeBSD and ZFSonLinux porting procedures varied significantly since MacZFS maintainers last examined them?  Is there a new porting layer, or any other portability improvements in code or in technique which we can benefit from?
+
 == Porting to FUSE ==
+----
 No work has been done to port MacZFS to FUSE, but here are some observations.
 
 === First ===
@@ -118,21 +128,17 @@ instead add a "file browser mode" to ztest, much like the browse mode
 found in smbclient (or in any terminal based FTP client).
  -- Bjoern
 
-== Questions ==
-
- * Are the XNU portability assumptions still completely valid?
- * Have the FreeBSD and ZFSonLinux porting procedures varied significantly since MacZFS maintainers last examined them?  Is there a new porting layer, or any other portability improvements in code or in technique which we can benefit from?
-
 == Developer Outreach ==
+----
  * Contact the ZFSonLinux mailing list for advice.
 
 == Building and Packaging ==
-
+----
  * The old build system is Xcode 3; the new build system is 'make'.
  * [https://developer.apple.com/library/mac/#documentation/DeveloperTools/Conceptual/PackageMakerUserGuide/Introduction/Introduction.html PackageMaker] on Mac OS 10.6
 
 == References ==
-
+----
  * http://en.wikipedia.org/wiki/Magic_(programming)
  * [http://youtu.be/NRoUC9P1PmA Orientation to ZFS architecture] Jeff Bonwick and Bill Moore presenting at the SNIA Software Developers' Conference, Sept 2008, on "ZFS: The Last Word in File Systems".
  * [http://2007.asiabsdcon.org/papers/P16-paper.pdf Porting the ZFS ﬁle system to the FreeBSD operating system]
