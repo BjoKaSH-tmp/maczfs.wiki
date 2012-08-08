@@ -1,16 +1,32 @@
 #summary MacZFS Development Overview
 
+----
+----
 = Development =
-
-If you are working on development, please publish your work and cc the mailing list as much as possible.  If you're interested in the status of development, subscribe to the mailing list and to these distributed repositories.
+----
+----
 
 ----
 ----
-==Official Release==
+==Table of Contents==
+----
+----
+
+* Insert here.
+
+----
+----
+==Repositories==
+----
+----
+
+If you are working on development, please publish your work and cc the mailing list as much as possible.  If you're interested in the status of development, subscribe to the mailing list and to these repositories.
+
+===Official Release===
 
 http://code.google.com/p/maczfs/source/checkout
 
-==Distributed Forks==
+===Distributed Forks===
 
 Alex Blewitt:
 http://github.com/alblue/mac-zfs
@@ -29,8 +45,9 @@ git clone git://github.com/dustin/mac-zfs.git
 
 ----
 ----
-
 ==References==
+----
+----
 A collection of references to MacOSX kernel/fs dev
 
 Kernel
@@ -47,8 +64,9 @@ Other
 
 ----
 ----
-
 ==Manual Installation==
+----
+----
 
 The tar ball will extract a “build” directory. After you’ve made a backup of:
 
@@ -87,14 +105,20 @@ sudo chown -R root:wheel /usr/lib/libzfs.dylib
 
 Then reboot.
 
+----
+----
 ==Compiling==
+----
+----
+
 
 Coming soon.
 
 ----
 ----
-
 ==Release Guidelines==
+----
+----
 
 - All releases produced by members of the community and originating
   from a common code base, but not considered official should carry
@@ -142,8 +166,9 @@ Coming soon.
 
 ----
 ----
-
 ==Troubleshooting==
+----
+----
 
 Here are some key steps for troubleshooting a general problem with MacZFS.  This goes hand in hand with formulating a support request on the mailing list and/or a code ticket.
 
@@ -207,8 +232,9 @@ Backtrace (CPU 1), Frame : Return Address (4 potential args on stack)
 
 ----
 ----
-
 ==Kernel Panics==
+----
+----
 
 *Introduction*
 
@@ -255,14 +281,15 @@ Currently, it only works on Intel systems, and it does not check that the versio
 
 ----
 ----
-
 ==Kernel Debugging==
+----
+----
 
 How to debug with a two-machine setup
 
 In order to do any kind of debugging on the Mac OS X ZFS implementation, you need to be able to set up a secondary machine in order to debug into the code. This explains how to set up such a system.
 
-==Requirements==
+===Requirements===
 
 You need two machines, both running exactly the same version of OSX (e.g. 10.5.8 and 10.5.8, or 10.6.2 and 10.6.2). It helps if they're the same architecture, but this isn't strictly necessary.
 
@@ -279,7 +306,7 @@ Alternatively, you can put it in the `/Library/Preferences/SystemConfiguration/c
   * `/usr/libexec/PlistBuddy -c 'set ":Kernel Flags" debug=0x14e' /Library/Preferences/SystemConfiguration/com.apple.Boot.plist`
  
 
-==Debug Flags==
+===Debug Flags===
 
 What do the debug flags mean? Well, they can take one of several values; they're listed at [http://developer.apple.com/library/mac/documentation/Darwin/Conceptual/KernelProgramming/build/build.html#//apple_ref/doc/uid/TP30000905-CH221-BABDGEGF Apple's Kernel Programming] documentation. Here is a succinct summary:
 
@@ -295,13 +322,13 @@ What do the debug flags mean? Well, they can take one of several values; they're
 
 These can be combined, so `0x14e` is Disable graphic + Allow ARP + Send data to serial + Drop on NMI + Send data to console. `0x144` is another common variant; that just has less logging printed.
 
-==Non Maskable Interrupt==
+===Non Maskable Interrupt===
 
 The non-maskable interrupt, also known as the programmer's button, is invoked by pressing the power switch on most macs. Note that by enabling the NMI the power switch loses its touch-to-sleep or touch-to-shutdown property. If you are using a Mac where there is no power switch, you can also send Command+PowerKey (e.g. if your keyboard has a power button) or Command+Option+Control+Shift+Escape. 
 
 By pressing the NMI you gain access to the debugger immediately, and is useful when booting a system normally and then wanting to attach a remote debugger.
 
-==Steps==
+===Steps===
 
   # `cd /path/to/maczfs`
   # `rm -rf build`
@@ -330,7 +357,7 @@ If you want to cycle through running test cases, you'll need to add `/target` to
 
   # `ssh target env PATH=/target DYLD_LIBRARY_PATH=/target zpool scrub`
 
-==References==
+===References===
 
   * [http://developer.apple.com/mac/library/DOCUMENTATION/Darwin/Conceptual/KEXTConcept/KEXTConceptDebugger/hello_debugger.html Kext debugging] from developer.apple.com
   * [http://developer.apple.com/mac/library/technotes/tn2002/tn2063.html TN2063] understanding kernel panic logs
@@ -339,3 +366,70 @@ If you want to cycle through running test cases, you'll need to add `/target` to
 
 ----
 ----
+==Porting==
+----
+----
+
+===Introduction===
+
+There are a number of differences between OSX and OpenSolaris that make porting more of a challenge than in other environments (including FreeBSD).
+
+===vnode_t===
+
+Mac OSX defines a `vnode_t` to be a pointer to a `struct vnode *`; but in OpenSolaris, a `vnode_t` is a pointer to a `struct vnode`. This was previously handled by [http://code.google.com/p/maczfs/issues/detail?id=27 Issue 27] and a set of `#ifdef` around the types - but this grows to be a porting problem generally.
+
+To solve this problem, `zfs_context.h` defines a `#def` to replace `vnode_t` on the fly with `struct vnode`. That way, we're source compatible at the point of use. However, this then breaks Mac OSX libraries like `ubc.h` and `mount.h` which (understandably) need to use the right type. 
+
+This means we need to (conditionally) replace any system headers, including:
+
+|| *Original code* || *Replacement* ||
+|| `#include <sys/mount.h>` || `#include <maczfs/maczfs_mount.h>` ||
+|| `#include <sys/file.h>` || `#include <maczfs/maczfs_file.h>` ||
+|| `#include <sys/ubc.h>` || `#include <maczfs/maczfs_ubc.h>` ||
+|| `#include <libc.h>` || `#include <maczfs/maczfs_libc.h>` ||
+
+For ease of subsequent modification, the code should be conditioned as follows:
+
+{{{
+#ifdef __APPLE__
+#include <maczfs/maczfs_mount.h>
+#else
+#include <sys/mount.h>
+#endif /* __APPLE__ */
+}}}
+
+== `ZFS_IOC_` not defined ==
+
+For various weird and whacky reasons, MacZFS needs to have `zfs_cmd_t` defined before the IOCs are defined (see IOCTL). The net effect of this is any import that uses `libzfs_impl.h` needs to have `libzfs_ioctl.h` before it (assuming it uses the `ZFS_IOC_` constants). See [http://code.google.com/p/maczfs/issues/detail?id=57 Issue 57].
+
+In other words, this:
+
+{{{
+#include "libzfs_impl.h"
+...
+#ifdef __APPLE__
+#include "libzfs_ioctl.h"
+#endif
+}}}
+
+needs to become this:
+
+{{{
+#ifdef __APPLE__
+#include "libzfs_ioctl.h"
+#endif
+
+#include "libzfs_impl.h"
+...
+}}}
+
+===`IO_APPEND` vs `FAPPEND`===
+
+Mac OS X uses IO_APPEND in the kernel to denote appending, instead of FAPPEND. So various `#ifdef` are set up to call with the same parameters but a switch of flag name.
+
+===VFS Flags===
+
+Instead of using bitwise flags (like `z_vfs->vfs_flag & VFS_RDONLY`) OSX uses functions in `mount.h` to achieve the same thing.
+
+  * `z_vfs->vfs_flag & VFS_RDONLY` is replaced with `vfs_isrdonly(z_vfs)`
+  * `z_vfs->vfs_flag &= ~VFS_RDONLY` is replaced with `vfs_clearflags(z_vfs, MNT_RDONLY` (t steflags, where appropriate)
