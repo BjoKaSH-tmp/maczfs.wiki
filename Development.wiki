@@ -2,20 +2,25 @@
 
 = Development =
 
-If you are working on development, please publish your work and cc the mailing list as much as possible.
+If you are working on development, please publish your work and cc the mailing list as much as possible.  If you're interested in the status of development, subscribe to the mailing list and to these distributed repositories.
 
-== Dustin's github repo: ==
+== Official Release ==
 
-Web View: http://github.com/dustin/mac-zfs
+http://code.google.com/p/maczfs/source/checkout
 
-{{{
-git clone git://github.com/dustin/mac-zfs.git
-}}}
+== Distributed Forks ==
 
-== AlBlue's github repo: ==
-
-Web View: http://github.com/alblue/mac-zfs
-
+Alex Blewitt:
+http://github.com/alblue/mac-zfs
 {{{
 git clone git://github.com/alblue/mac-zfs.git
+}}}
+
+Björn Kahl:
+Web View: https://github.com/BjoKaSH
+
+Dustin Sallings:
+Web View: http://github.com/dustin/mac-zfs
+{{{
+git clone git://github.com/dustin/mac-zfs.git
 }}}
