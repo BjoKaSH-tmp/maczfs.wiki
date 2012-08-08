@@ -143,7 +143,73 @@ Coming soon.
 ----
 ----
 
+==Troubleshooting==
+
+Here are some key steps for troubleshooting a general problem with MacZFS.  This goes hand in hand with formulating a support request on the mailing list and/or a code ticket.
+
+Every problem report can help to improve MacZFS, and we welcome general talk.  If you don't know enough to debug a kernel panic or to create an issue ticket, or to know whether those steps are warranted, then you might need to share your problem on the mailing list for group diagnosis.
+
+However, just saying "my box panicked while...." is of limited use.  To find out what went wrong, we need more information.  A report of a Kernel Panic or other unresolved error should contain at least:
+
+ * Did you try a scrub on another ZFS implementation?  You can boot an OpenIndiana or Illumos liveusb if they have enough drivers for your system, or you can boot Fedora liveusb and run 'yum install zfs-fuse', or you can get a FreeBSD system.  Run your scrub from there, run it again in MacZFS, and see if the errors disappear or change.
+
+ * The type of hardware (Macintosh model, homebuilt motherboard, drive enclosures and controller chipset, etc) you are using
+
+ * The operating system version.  Not the code name like "Lion", but the actual version, like "Mac OS 10.7.4" and maybe the output of {{{uname -a}}}
+
+ * The architecture: PPC, i386 or x86_64.  Mac OS 10.7 and higher can only run on x86_64, so that's given.  For older operating system releases, check Activity Monitor, process list, then locate "kernel_task".  It should say something like "Intel", "Intel (64-Bit)" or "PPC")
+
+ * The amount of RAM
+
+ * The version of MacZFS installed, which should generally be the current stable release
+
+ * The output of {{{zpool status -v}}}, if you can obtain this without a new panic
+
+ * The output of the 'zoink' command
+
+ * Can you always duplicate this behavior?  Even after a fresh reboot?  Even with a different storage system, like HFS+, or another operating system?
+
+ * What implementation of ZFS did you use to create this zpool?  Did you create it using the latest stable MacZFS, using the Getting Started guide?  Or was it made with another partition method, or using another version of ZFS?
+
+ * The output of 'zfs list', if you can obtain this without a new panic
+
+ * Especially if you have a performance problem, try this and paste it:
+{{{
+dd if=/dev/zero of=foo bs=1m
+dd if=foo of=/dev/null bs=1m
+rm foo
+}}}
+
+ * What you tried to do while the panic happened, and what you expected to happen.
+
+Various Mac OS versions produce different kind of panic reports.  Run "Console.app" and look for things like "CrashReport" "DiagnosticReport" or similar.  If you find a file matching the time of your Kernel
+Panic, attach it.  You may want to check and clean the content first using your favorite text editor.  These crash reports have all the information needed, except the output of zpool and zfs and what you were doing from above.
+
+These crash reports look like this (this one is from ZEVO, because it can be easier to panic than MacZFS, but we are not officially ZEVO tech support):
+
+{{{
+-----------------
+Interval Since Last Panic Report:  10794501 sec
+Panics Since Last Report:          12
+Anonymous UUID:                    036BFAD2-6CAF-415E-AD5B-6481662E4F9D
+
+Tue Feb 21 01:07:27 2012
+panic(cpu 1 caller 0x1ad754a):
+"/Volumes/depot/repo/z410/src/uts/common/fs/zfs/arc.c:3270 Z-410
+assertion failed:
+BP_GET_DEDUP(zio->io_bp)"@/Volumes/depot/repo/z410/src/uts/darwin/os/printf.c:42
+Backtrace (CPU 1), Frame : Return Address (4 potential args on stack)
+0x83ec3b88 : 0x21b837 (0x5dd7fc 0x83ec3bbc 0x223ce1 0x0)
+0x83ec3bd8 : 0x1ad754a (0x1baffb8 0x1bb1158 0xcc6 0x1bb1d68)
+0x83ec3bf8 : 0x1ae4fca (0x1bb1d68 0x1bb1158 0xcc6 0x1ad3b91)
+0x83ec3c68 : 0x1b98faa (0xb8cec7e8 0xc00 0x0 0x21)
+}}}
+
 ==Kernel Panics==
+
+*Introduction*
+
+The kernel panic is not an inherently bad phenomenon in ZFS's scope. It is an inconvenient but certain way of preserving ZFS's data integrity. It just means that ZFS found a situation where it is not willing to risk moving forward, and it volunteered an emergency stop. One hopes that the resulting crash doesn't cause poor HFS+ any problems!
 
 *Decoding*
 
