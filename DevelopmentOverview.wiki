@@ -1,0 +1,191 @@
+#summary MacZFS Development Overview
+
+= Development =
+
+If you are working on development, please publish your work and cc the mailing list as much as possible.  If you're interested in the status of development, subscribe to the mailing list and to these distributed repositories.
+
+----
+----
+==Official Release==
+
+http://code.google.com/p/maczfs/source/checkout
+
+==Distributed Forks==
+
+Alex Blewitt:
+http://github.com/alblue/mac-zfs
+{{{
+git clone git://github.com/alblue/mac-zfs.git
+}}}
+
+Björn Kahl:
+Web View: https://github.com/BjoKaSH
+
+Dustin Sallings:
+Web View: http://github.com/dustin/mac-zfs
+{{{
+git clone git://github.com/dustin/mac-zfs.git
+}}}
+
+----
+----
+
+==References==
+A collection of references to MacOSX kernel/fs dev
+
+Kernel
+* http://developer.apple.com/mac/library/documentation/Darwin/Conceptual/NKEConceptual/intro/intro.html
+
+IO Kit
+* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/Introduction/Intro.html
+
+Debugging drivers
+* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/DebuggingDrivers/DebuggingDrivers.html#//apple_ref/doc/uid/TP30000701-BBCFBJJI
+
+Other
+* http://osxbook.com/ is a very good book which covers earlier releases of OSx. This might be useful here; the author is also the developer behind MacFUSE http://code.google.com/p/macfuse/
+
+----
+----
+
+==Manual Installation==
+
+The tar ball will extract a “build” directory. After you’ve made a backup of:
+
+  * /usr/sbin/zfs
+  * /usr/sbin/zpool 
+  * /usr/lib/libzfs.dylib
+  * /System/Library/Extensions/zfs.kext
+  * /System/Library/Filesystems/zfs.fs
+
+you can:
+
+{{{
+sudo cp build/Leopard_Release/zfs /usr/sbin/zfs
+sudo cp build/Leopard_Release/zpool /usr/sbin/zpool
+sudo cp build/Leopard_Release/libzfs.dylib /usr/lib/libzfs.dylib
+}}}
+
+Not sure about cp(1) semantics, so we blow the existing directories away
+
+{{{
+sudo /bin/rm -rf /System/Library/Filesystems/zfs.fs /System/Library/Extensions/zfs.kext
+
+sudo cp -R build/Leopard_Release/zfs.fs /System/Library/Filesystems/zfs.fs
+sudo cp -R build/Leopard_Release/zfs.kext /System/Library/Extensions/zfs.kext
+}}}
+
+Also, make sure that all the files are owned by root:wheel after you have copied them over. If not you can do:
+
+{{{
+sudo chown -R root:wheel /System/Library/Extensions/zfs.kext
+sudo chown -R root:wheel /System/Library/Filesystems/zfs.fs
+sudo chown -R root:wheel /usr/sbin/zpool
+sudo chown -R root:wheel /usr/sbin/zfs
+sudo chown -R root:wheel /usr/lib/libzfs.dylib
+}}}
+
+Then reboot.
+
+==Compiling==
+
+Coming soon.
+
+----
+----
+
+==Release Guidelines==
+
+- All releases produced by members of the community and originating
+  from a common code base, but not considered official should carry
+  the label "MacZFS-<version>-<feature_or_author>"  in the filename
+  of the release archive
+
+- All such releases must include a readme.txt detailing the author
+  creating the releases, identifying the newest official release it
+  is based on, and the changes compared to the official release it is
+  based on.
+
+- All such releases must use a custom bundle identifier for the kext,
+  either completely custom by the author, or in the form of
+  "org.maczfs.<author>.zfs"
+
+- The bundle identifiers "org.maczfs.stable.*", "org.maczfs.devel.*",
+  "org.maczfs.pre.*", "org.maczfs.testing.*" and "org.maczfs.beta.*"
+  are reserved.
+
+- It goes without saying, that no-one should ever abuse someone else
+  identifier, including the "com.bandlem.*" identifiers currently
+  used by Alex for his releases and kind of hard-coded into the sources
+  as found in the alblue/mac-zfs repository at Github and in the
+  repository at code.google.com/p/maczfs.
+
+- The community will maintain the notion of an official release,
+  prepared by a senior contributor or small team and selected based on
+  technical merit, long standing contribution, custom and consensus.
+  Currently and for the foreseeable future these are Alex and his
+  releases.
+
+- The official releases will use the bundle identifier
+  "org.maczfs.stable.*"
+
+- All executables, be it in official or unofficial releases, must
+  report in their "help" message or, if supported, in their response
+  to a "version" command of what ever kind, the release they are part
+  of.  This report must include at least the bundle identifier and the
+  version number.  It should include a git commit ID identifying from
+  which revision they are build.
+
+- An executable that links against libzfs or libzpool should also
+  report the bundle identifier and version of the library used in that
+  specific invocation.
+
+----
+----
+
+==Kernel Panics==
+
+*Decoding*
+
+To support easy debugging of panics (on Intel systems, currently) there is a tool in `support/decode-panic` which can generate a list of files, based on the below.
+
+You can acquire a copy of this by doing:
+
+{{{
+curl https://github.com/alblue/mac-zfs/raw/untested/support/panic-decode > panic-decode
+chmod a+x panic-decode
+panic-decode
+}}}
+
+It will attempt to find the latest ZFS panic and generate the symbols from it. This should be attatched to an issue report for ease of debugging in the future.
+
+Currently, it only works on Intel systems, and it does not check that the version of the kernel is the same as reported in the code. Caveat emptor.
+
+= Introduction =
+
+  * You need to download a [http://developer.apple.com/hardwaredrivers/download/kerneldebugkits.html Kernel Debug Kit] which corresponds to your kernel (need to have a valid ADC account). It will be called something like `kernel_debug_kit_10.6.5_10h574.dmg`
+  * Mount it with `hdiutil attach kernel_debug_kit_10.6.5_10h574.dmg` or by double-clicking on the image
+  * Generate the symbol files for the installed kernel extension. You will need the first number as displayed in the kernel panic e.g. `com.bandlem.mac.zfs.fs(76.0.7)@0x34f56000->0x34fcffff` will give you `0x34f56000`
+{{{
+/Volumes/KernelDebugKit/createsymbolfiles -s /tmp /System/Library/Extensions/zfs.kext/
+}}}
+  * Debug into the kernel, specifying -arch i386 or -arch x86_64 depending on kernel flavour: 
+{{{
+gdb -arch i386 /Volumes/KernelDebugKit/mach_kernel
+}}}
+  * Load the kernel symbolic files:
+{{{
+set kext-symbol-file-path /tmp
+add-kext /System/Library/Extensions/zfs.kext/
+}}}
+  * Look at the individual stack exceptions, as described with `x/i`
+{{{
+x/i 0x34f9eb45
+0x34f9eb45 <zfs_log_write+654>:	add    %al,(%eax)
+}}}
+
+That will give you a clue as to where the problem is.
+
+= Reporting =
+
+[http://code.google.com/p/maczfs/wiki/ProblemReports Here's how] to generally report problems to the mailing list.
