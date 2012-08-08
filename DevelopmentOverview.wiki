@@ -185,7 +185,7 @@ rm foo
 Various Mac OS versions produce different kind of panic reports.  Run "Console.app" and look for things like "CrashReport" "DiagnosticReport" or similar.  If you find a file matching the time of your Kernel
 Panic, attach it.  You may want to check and clean the content first using your favorite text editor.  These crash reports have all the information needed, except the output of zpool and zfs and what you were doing from above.
 
-These crash reports look like this (this one is from ZEVO, because it can be easier to panic than MacZFS, but we are not officially ZEVO tech support):
+These crash reports look like this (this one is from ZEVO, because it can be easier to panic than MacZFS, although ZEVO has nothing to do with MacZFS and we are not officially ZEVO tech support):
 
 {{{
 -----------------
@@ -205,29 +205,14 @@ Backtrace (CPU 1), Frame : Return Address (4 potential args on stack)
 0x83ec3c68 : 0x1b98faa (0xb8cec7e8 0xc00 0x0 0x21)
 }}}
 
+----
+----
+
 ==Kernel Panics==
 
 *Introduction*
 
 The kernel panic is not an inherently bad phenomenon in ZFS's scope. It is an inconvenient but certain way of preserving ZFS's data integrity. It just means that ZFS found a situation where it is not willing to risk moving forward, and it volunteered an emergency stop. One hopes that the resulting crash doesn't cause poor HFS+ any problems!
-
-*Decoding*
-
-To support easy debugging of panics (on Intel systems, currently) there is a tool in `support/decode-panic` which can generate a list of files, based on the below.
-
-You can acquire a copy of this by doing:
-
-{{{
-curl https://github.com/alblue/mac-zfs/raw/untested/support/panic-decode > panic-decode
-chmod a+x panic-decode
-panic-decode
-}}}
-
-It will attempt to find the latest ZFS panic and generate the symbols from it. This should be attatched to an issue report for ease of debugging in the future.
-
-Currently, it only works on Intel systems, and it does not check that the version of the kernel is the same as reported in the code. Caveat emptor.
-
-= Introduction =
 
   * You need to download a [http://developer.apple.com/hardwaredrivers/download/kerneldebugkits.html Kernel Debug Kit] which corresponds to your kernel (need to have a valid ADC account). It will be called something like `kernel_debug_kit_10.6.5_10h574.dmg`
   * Mount it with `hdiutil attach kernel_debug_kit_10.6.5_10h574.dmg` or by double-clicking on the image
@@ -252,6 +237,21 @@ x/i 0x34f9eb45
 
 That will give you a clue as to where the problem is.
 
-= Reporting =
+*Decoding*
 
-[http://code.google.com/p/maczfs/wiki/ProblemReports Here's how] to generally report problems to the mailing list.
+To support easy debugging of panics (on Intel systems, currently) there is a tool in `support/decode-panic` which can generate a list of files, based on the below.
+
+You can acquire a copy of this by doing:
+
+{{{
+curl https://github.com/alblue/mac-zfs/raw/untested/support/panic-decode > panic-decode
+chmod a+x panic-decode
+panic-decode
+}}}
+
+It will attempt to find the latest ZFS panic and generate the symbols from it. This should be attatched to an issue report for ease of debugging in the future.
+
+Currently, it only works on Intel systems, and it does not check that the version of the kernel is the same as reported in the code. Caveat emptor.
+
+----
+----
