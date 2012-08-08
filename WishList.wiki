@@ -29,6 +29,10 @@
  * Cross-promote and recruit with other storage-related and ZFS-related projects -- ZFSonLinux, zfs-fuse, osxfuse, Netatalk, Samba
  * Port [http://zfsguru.com/download zfsguru web GUI] to Mac OS
  * Make an installation demo and training video
+ * Create a maximal ZFS-based Mac OS system
+  * Boot with HFS+ only containing /System and /Library, and the rest on ZFS
+  * Upon boot, use 'tmutil' to do Time Machine backup of the OS to an HFS+ sparsebundle on ZFS, and do snapshot
+  * Create a package to modify the Mac OS Installer to contain ZFS and to have a menu item to be able to restore this Time Machine image on the zpool
  * Join ZFS working group
  * Make a new icon
  * git statistics
