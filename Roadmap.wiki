@@ -18,15 +18,19 @@
 
 We're starting with deciding how to define a roadmap.  The accepted course is to progressively synchronize upstream until MacZFS reaches the current upstream code, as opposed to starting over with the current upstream ZFS code, as is explained below.  The present stable release is based on onnv_74, and the next goal is onnv_78, and so on.  A wild guess would then be 94 or 96.  Concurrently, we need to improve the Mac OS porting layer, which exists substantially in zfs_context.h.  It was heavily intermingled, by Apple, with the upstream ZFS code.  A variety of skill levels are appropriate to these various tasks.
 
+Once we achieve libzpool, zdb, and ztest, we will achieve a new level of efficacy and speed in porting.
+
 Overall goals:
 
- * Reorganize project management.  Identify existing issues and prioritize them by priority (order in time) and severity (complexity or requisite skill level).
+ * Reorganize project management.  Identify existing issues and prioritize them by priority (order in time) and severity (complexity or requisite skill level).  Provide virtual machine images of PureDarwin, and instructions to do likewise with Mac OS, as a development platform.
  * Recruit more developers.
  * Improve the Mac OS porting layer
  * Reexamine the upstream code for potentially improved portability, and reevaluate sourcing FreeBSD, ZFS-FUSE, and ZFSonLinux instead of just Solaris.
- * bugs block onnv_78:  segfault at dataset mount time
+ * bugs are blocking onnv_78 (segfault at dataset mount time).  ETA of a few tens of person-hours.
  * onnv_78 unblocks the port of libzpool
  * libzpool unblocks zdb and ztest
+ * ...
+ * PROGRESS!
 
 == Present Assumptions ==
 ----
