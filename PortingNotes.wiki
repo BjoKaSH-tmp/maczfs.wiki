@@ -104,7 +104,7 @@ Instead of using bitwise flags (like `z_vfs->vfs_flag & VFS_RDONLY`) OSX uses fu
 
 ----
 ----
-==IOCTL Introduction==
+=IOCTL Introduction=
 ----
 ----
 
