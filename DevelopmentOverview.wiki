@@ -111,6 +111,8 @@ Then reboot.
 ----
 ----
 
+Packages can be made using PackageMaker, downloadable with a free-of-charge [http://developer.apple.com/ Apple Developer Connection] account.  Log in, visit [http://developer.apple.com/downloads/index.action here], search for "PackageMaker", and download "Auxiliary Tools for XCode".
+
 {{{
 - All releases produced by members of the community and originating
   from a common code base, but not considered official should carry
