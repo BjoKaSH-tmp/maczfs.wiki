@@ -81,7 +81,7 @@ Kernel panics which are produced by MacZFS are really no different from kernel p
 
 Although ZFS will keep the zpool itself in a consistent state in the case of a panic, there is still some potential for data loss (e.g. any dirty pages in memory will simply be discarded).  Thus, there is a risk that the contents of individual files, which were in the process of updates at the time of the panic, could be left in a partially updated state.  Other blocks and files are almost certainly fine.
 
-In summary, kernel panics related to MacZFS are rare, and most users have probably never seen one unless they're [http://code.google.com/p/maczfs/wiki/USB hotplugging their USB devices].  Do be aware of the special needs of your HFS+ volumes though.  And don't consider panics to be normal.
+In summary, kernel panics related to MacZFS are rare, and most users have probably never seen one unless they're [http://code.google.com/p/maczfs/wiki/USB hotplugging their USB devices].  Do be aware of the special needs of your HFS+ volumes though, as they endure the crash.  Don't consider panics to be normal.
 
   * You need to download a [http://developer.apple.com/hardwaredrivers/download/kerneldebugkits.html Kernel Debug Kit] which corresponds to your kernel (need to have a valid ADC account). It will be called something like `kernel_debug_kit_10.6.5_10h574.dmg`
   * Mount it with `hdiutil attach kernel_debug_kit_10.6.5_10h574.dmg` or by double-clicking on the image
