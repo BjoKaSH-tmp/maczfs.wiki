@@ -1,7 +1,12 @@
 #summary Information about how to port new changes
 #labels Porting
 
+----
+----
 =Table of Contents=
+----
+----
+
 
  * [http://code.google.com/p/maczfs/wiki/PortingNotes#Introduction Introduction]
  * [http://code.google.com/p/maczfs/wiki/PortingNotes#vnode_t vnode_t]
@@ -13,11 +18,19 @@
  * [http://code.google.com/p/maczfs/wiki/PortingNotes#IOCTL_Summary IOCTL Summary]
  * [http://code.google.com/p/maczfs/wiki/PortingNotes#Porting_to_FUSE Porting to FUSE]
 
+----
+----
 ==Introduction==
+----
+----
 
 There are a number of differences between OSX and OpenSolaris that make porting more of a challenge than in other environments (including FreeBSD).
 
+----
+----
 == vnode_t ==
+----
+----
 
 Mac OSX defines a `vnode_t` to be a pointer to a `struct vnode *`; but in OpenSolaris, a `vnode_t` is a pointer to a `struct vnode`. This was previously handled by [http://code.google.com/p/maczfs/issues/detail?id=27 Issue 27] and a set of `#ifdef` around the types - but this grows to be a porting problem generally.
 
@@ -41,7 +54,11 @@ For ease of subsequent modification, the code should be conditioned as follows:
 #endif /* __APPLE__ */
 }}}
 
+----
+----
 == `ZFS_IOC_` not defined ==
+----
+----
 
 For various weird and whacky reasons, MacZFS needs to have `zfs_cmd_t` defined before the IOCs are defined (see IOCTL). The net effect of this is any import that uses `libzfs_impl.h` needs to have `libzfs_ioctl.h` before it (assuming it uses the `ZFS_IOC_` constants). See [http://code.google.com/p/maczfs/issues/detail?id=57 Issue 57].
 
@@ -66,18 +83,30 @@ needs to become this:
 ...
 }}}
 
+----
+----
 == `IO_APPEND` vs `FAPPEND` ==
+----
+----
 
 Mac OS X uses IO_APPEND in the kernel to denote appending, instead of FAPPEND. So various `#ifdef` are set up to call with the same parameters but a switch of flag name.
 
+----
+----
 == VFS Flags ==
+----
+----
 
 Instead of using bitwise flags (like `z_vfs->vfs_flag & VFS_RDONLY`) OSX uses functions in `mount.h` to achieve the same thing.
 
   * `z_vfs->vfs_flag & VFS_RDONLY` is replaced with `vfs_isrdonly(z_vfs)`
   * `z_vfs->vfs_flag &= ~VFS_RDONLY` is replaced with `vfs_clearflags(z_vfs, MNT_RDONLY` (t steflags, where appropriate)
 
+----
+----
 ==IOCTL Introduction==
+----
+----
 
 This is a discussion of how the user-land commands interact with the kernel-land commands.
 
@@ -87,13 +116,21 @@ For example the [https://github.com/alblue/mac-zfs/blob/master/usr/src/lib/libzf
 
 In fact, `ioctl` is `#defined` to `app_ioctl` (defined in  [https://github.com/alblue/mac-zfs/blob/master/usr/src/lib/libzfs/common/libzfs_util.c#L1065 libzfs_util.c] and mapped in [https://github.com/alblue/mac-zfs/blob/master/usr/src/lib/libzfs/common/libzfs_ioctl.h libzfs_ioctl.h]) so that the error number is appropriately copied across.
 
+----
+----
 ==IOCTL Kernelspace==
+----
+----
 
 The kernel receives the `ioctl` in the [https://github.com/alblue/mac-zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c#L2331 zfsdev_ioctl()] call, which in turn looks up (based on index) the value in the [https://github.com/alblue/mac-zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c#L2277 zfs_ioc_vec] array, which essentially is a list of function pointers, like [https://github.com/alblue/mac-zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c#L1154 zfs_ioc_dataset_list_next()].
 
 Ultimately, this function from the table gets invoked by invoking the [https://github.com/alblue/mac-zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c#L2393 zvec_func] call, which has been bound to the function pointer from the lookup table.
 
+----
+----
 ==IOCTL Summary==
+----
+----
 
   * Client invokes an `ioctl(ZFS_IOC_DATASET_LIST_NEXT)`, which is essentially `ioctl('Z',18,&zc)`
   * Gets mapped via the `app_ioctl()` macro to support re-acquisition of error number
@@ -102,9 +139,14 @@ Ultimately, this function from the table gets invoked by invoking the [https://g
   * Kernel invokes `zvec_func` which is the same as the acquired function pointer `zfs_ioc_dataset_list_next` in this case
   * Kernel steps into the `zfs_ios_dataset_list_next()` function
 
-Ultimately, the client's invocation of an `ioctl` ZFS_IOC_FOO_BAR` will translate to a call `zfs_ioc_foo_bar()` in the `[https://github.com/alblue/mac-zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c zfs_ioctl.c] file
+Ultimately, the client's invocation of an `ioctl` ZFS_IOC_FOO_BAR` will translate to a call `zfs_ioc_foo_bar()` in the `[https://github.com/alblue/mac-
+zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c zfs_ioctl.c] file
 
+----
+----
 ==Porting to FUSE==
+----
+----
 
 No work has been done to port MacZFS to FUSE, but here are some observations.
 
