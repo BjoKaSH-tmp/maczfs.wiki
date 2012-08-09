@@ -65,8 +65,7 @@ Instead of using bitwise flags (like `z_vfs->vfs_flag & VFS_RDONLY`) OSX uses fu
   * `z_vfs->vfs_flag & VFS_RDONLY` is replaced with `vfs_isrdonly(z_vfs)`
   * `z_vfs->vfs_flag &= ~VFS_RDONLY` is replaced with `vfs_clearflags(z_vfs, MNT_RDONLY` (t steflags, where appropriate)
 
-==IOCTL==
-===Introduction===
+==IOCTL Introduction==
 
 This is a discussion of how the user-land commands interact with the kernel-land commands.
 
@@ -76,13 +75,13 @@ For example the [https://github.com/alblue/mac-zfs/blob/master/usr/src/lib/libzf
 
 In fact, `ioctl` is `#defined` to `app_ioctl` (defined in  [https://github.com/alblue/mac-zfs/blob/master/usr/src/lib/libzfs/common/libzfs_util.c#L1065 libzfs_util.c] and mapped in [https://github.com/alblue/mac-zfs/blob/master/usr/src/lib/libzfs/common/libzfs_ioctl.h libzfs_ioctl.h]) so that the error number is appropriately copied across.
 
-===IOCTL Kernelspace===
+==IOCTL Kernelspace==
 
 The kernel receives the `ioctl` in the [https://github.com/alblue/mac-zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c#L2331 zfsdev_ioctl()] call, which in turn looks up (based on index) the value in the [https://github.com/alblue/mac-zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c#L2277 zfs_ioc_vec] array, which essentially is a list of function pointers, like [https://github.com/alblue/mac-zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c#L1154 zfs_ioc_dataset_list_next()].
 
 Ultimately, this function from the table gets invoked by invoking the [https://github.com/alblue/mac-zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c#L2393 zvec_func] call, which has been bound to the function pointer from the lookup table.
 
-===IOCTL Summary===
+==IOCTL Summary==
 
   * Client invokes an `ioctl(ZFS_IOC_DATASET_LIST_NEXT)`, which is essentially `ioctl('Z',18,&zc)`
   * Gets mapped via the `app_ioctl()` macro to support re-acquisition of error number
