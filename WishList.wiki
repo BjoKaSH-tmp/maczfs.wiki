@@ -13,7 +13,7 @@
   * Are all of our files covered under CDDL?
   * New man pages.
   * zpool_ashift binary.
-  * Boot scripts, appropriately attributed/copywrited.
+  * Boot scripts.  Appropriately attributed/copywrited.  Auto-mount all ZFS-hosted DMGs; inside of each zfs, could be a /DMG directory and it could run 'hdiutil attach $ZFS/DMG/*'
  * Create an automated method of hosting Time Machine backups on ZFS (non-HFS+)
  * Note how to enable Spotlight support of Netatalk volumes
  * Utilize github as a search engine.  Create a stub project on github.org which redirects people to maczfs.org and Google Code.  Possibly update the github repository in tandem, but don't do direct work there.
