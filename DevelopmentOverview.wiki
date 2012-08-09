@@ -12,7 +12,7 @@
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Manual_Installation Manual Installation]
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Release_Guidelines Release Guidelines]
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Kernel_Debugging Kernel Debugging]
- * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#References Developer References]
+ * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Developer_References Developer References]
 
 ----
 ----
