@@ -2,7 +2,7 @@
 
 ----
 ----
-==Table of Contents==
+=Table of Contents=
 ----
 ----
 
@@ -16,17 +16,17 @@
 
 ----
 ----
-==Repositories==
+=Repositories=
 ----
 ----
 
 If you are working on development, please publish your work and cc the mailing list as much as possible.  If you're interested in the status of development, subscribe to the mailing list and to these repositories.
 
-===Official Release===
+==Official Release==
 
 http://code.google.com/p/maczfs/source/checkout
 
-===Distributed Forks===
+==Distributed Forks==
 
 Alex Blewitt:
 http://github.com/alblue/mac-zfs
@@ -45,7 +45,7 @@ git clone git://github.com/dustin/mac-zfs.git
 
 ----
 ----
-==Development Tasks==
+=Development Tasks=
 ----
 ----
 
@@ -56,7 +56,7 @@ git clone git://github.com/dustin/mac-zfs.git
 
 ----
 ----
-==Compiling==
+=Compiling=
 ----
 ----
 
@@ -64,7 +64,7 @@ There is a new build system, based on 'make', in Bjoern's repository.  More info
 
 ----
 ----
-==Manual Installation==
+=Manual Installation=
 ----
 ----
 
@@ -107,7 +107,7 @@ Then reboot.
 
 ----
 ----
-==Release Guidelines==
+=Release Guidelines=
 ----
 ----
 
@@ -161,15 +161,19 @@ Then reboot.
 
 ----
 ----
-==Kernel Debugging==
+=Kernel Debugging=
 ----
 ----
+
+How to debug using virtualization:
+ * [http://reverse.put.as/2009/03/05/mac-os-x-kernel-debugging-with-vmware/ VMware]
+ * [http://ho.ax/tag/vmware/ VMware]
 
 How to debug with a two-machine setup
 
 In order to do any kind of debugging on the Mac OS X ZFS implementation, you need to be able to set up a secondary machine in order to debug into the code. This explains how to set up such a system.
 
-===Requirements===
+==Requirements==
 
 You need two machines, both running exactly the same version of OSX (e.g. 10.5.8 and 10.5.8, or 10.6.2 and 10.6.2). It helps if they're the same architecture, but this isn't strictly necessary.
 
@@ -186,7 +190,7 @@ Alternatively, you can put it in the `/Library/Preferences/SystemConfiguration/c
   * `/usr/libexec/PlistBuddy -c 'set ":Kernel Flags" debug=0x14e' /Library/Preferences/SystemConfiguration/com.apple.Boot.plist`
  
 
-===Debug Flags===
+==Debug Flags==
 
 What do the debug flags mean? Well, they can take one of several values; they're listed at [http://developer.apple.com/library/mac/documentation/Darwin/Conceptual/KernelProgramming/build/build.html#//apple_ref/doc/uid/TP30000905-CH221-BABDGEGF Apple's Kernel Programming] documentation. Here is a succinct summary:
 
@@ -202,13 +206,13 @@ What do the debug flags mean? Well, they can take one of several values; they're
 
 These can be combined, so `0x14e` is Disable graphic + Allow ARP + Send data to serial + Drop on NMI + Send data to console. `0x144` is another common variant; that just has less logging printed.
 
-===Non Maskable Interrupt===
+==Non Maskable Interrupt==
 
 The non-maskable interrupt, also known as the programmer's button, is invoked by pressing the power switch on most macs. Note that by enabling the NMI the power switch loses its touch-to-sleep or touch-to-shutdown property. If you are using a Mac where there is no power switch, you can also send Command+PowerKey (e.g. if your keyboard has a power button) or Command+Option+Control+Shift+Escape. 
 
 By pressing the NMI you gain access to the debugger immediately, and is useful when booting a system normally and then wanting to attach a remote debugger.
 
-===Steps===
+==Steps==
 
   # `cd /path/to/maczfs`
   # `rm -rf build`
@@ -239,15 +243,15 @@ If you want to cycle through running test cases, you'll need to add `/target` to
 
 ----
 ----
-==Porting==
+=Porting=
 ----
 ----
 
-===Introduction===
+==Introduction==
 
 There are a number of differences between OSX and OpenSolaris that make porting more of a challenge than in other environments (including FreeBSD).
 
-===vnode_t===
+==vnode_t==
 
 Mac OSX defines a `vnode_t` to be a pointer to a `struct vnode *`; but in OpenSolaris, a `vnode_t` is a pointer to a `struct vnode`. This was previously handled by [http://code.google.com/p/maczfs/issues/detail?id=27 Issue 27] and a set of `#ifdef` around the types - but this grows to be a porting problem generally.
 
@@ -296,11 +300,11 @@ needs to become this:
 ...
 }}}
 
-===`IO_APPEND` vs `FAPPEND`===
+==`IO_APPEND` vs `FAPPEND`==
 
 Mac OS X uses IO_APPEND in the kernel to denote appending, instead of FAPPEND. So various `#ifdef` are set up to call with the same parameters but a switch of flag name.
 
-===VFS Flags===
+==VFS Flags==
 
 Instead of using bitwise flags (like `z_vfs->vfs_flag & VFS_RDONLY`) OSX uses functions in `mount.h` to achieve the same thing.
 
