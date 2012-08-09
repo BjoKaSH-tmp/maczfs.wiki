@@ -39,7 +39,7 @@ This document is a dumping ground for ideas, both big and small, both fantastica
  * Join ZFS working group
  * Make a new icon
  * Scripts for automatic scrub, Time Machine, and rotating snapshots
- * Boot scripts.  Auto-mount all ZFS-hosted DMGs; inside of each zfs, could be a /DMG directory and it could run this --> hdiutil attach $ZFS/DMG/*.  Have an option to automatically run Time Machine upon each boot.  Have a variable to configure whether to disable Spotlight, set to 'true' by default.  Cause launchd to start ZFS ASAP in the boot process, pausing other things (at least user log login) until it completes.
+ * Boot scripts.  Auto-mount all ZFS-hosted DMGs; inside of each zfs, could be a /DMG directory and it could run `hdiutil attach $ZFS/DMG/*`.  Have an option to automatically run Time Machine upon each boot.  Have a variable to configure whether to disable Spotlight, set to 'true' by default.  Cause launchd to start ZFS ASAP in the boot process, pausing other things (at least user log login) until it completes.
  * Find a way to recruit new developers, promoting a roadmap, and possibly via cheap outsourcing of sponsored features http://fossfactory.org/
  * Get corporate sponsors, even if just for small token gifts like tshirts or USB flash drives
  * Hold a contest to deploy a loosely relevant app in the App Stores, even if it's a game of "swat the bad blocks", in order to drive traffic to MacZFS.org.  ADC account will be sponsored by dtm.
