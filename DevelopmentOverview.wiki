@@ -12,7 +12,7 @@
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Manual_Installation Manual Installation]
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Release_Guidelines Release Guidelines]
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Kernel_Debugging Kernel Debugging]
- * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#References References]
+ * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#References Developer References]
 
 ----
 ----
@@ -237,7 +237,7 @@ If you want to cycle through running test cases, you'll need to add `/target` to
 
   # `ssh target env PATH=/target DYLD_LIBRARY_PATH=/target zpool scrub`
 
-===References===
+===Developer References===
 
   * [http://developer.apple.com/mac/library/DOCUMENTATION/Darwin/Conceptual/KEXTConcept/KEXTConceptDebugger/hello_debugger.html Kext debugging] from developer.apple.com
   * [http://developer.apple.com/mac/library/technotes/tn2002/tn2063.html TN2063] understanding kernel panic logs
