@@ -75,7 +75,7 @@ Backtrace (CPU 1), Frame : Return Address (4 potential args on stack)
 
 Kernel panics which are produced by MacZFS are really no different from kernel panics in general, whether ZFS-related or not.  A panic means that the OS has halted the system to avoid the possibility of making a known problem worse by touching anything.  In other words, either ZFS or XNU have found a situation where it is not willing to risk moving forward, and it volunteered an emergency stop.  In this particular case, it's really a matter of functionality which had simply not been implemented at the time in which Apple had originally branched the ZFS code, rather than there being no safe way to proceed.
 
-Although ZFS will keep the zpool itself in a consistent state in the case of a panic, there is still some potential for data loss (e.g. any dirty pages in memory will simply be discarded).  Thus, there is a risk that the contents of individual files, which were in the process of updates at the time of the panic, could be left in a partially updated state.  Other files 
+Although ZFS will keep the zpool itself in a consistent state in the case of a panic, there is still some potential for data loss (e.g. any dirty pages in memory will simply be discarded).  Thus, there is a risk that the contents of individual files, which were in the process of updates at the time of the panic, could be left in a partially updated state.  Other blocks and files are almost certainly fine.
 
 In summary, kernel panics related to MacZFS are rare, and most users have probably never seen one.  Do be aware of the special needs of your HFS+ volumes though.
 
