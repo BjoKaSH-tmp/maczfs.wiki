@@ -13,7 +13,7 @@
   * Are all of our files covered under CDDL?
   * New man pages.
   * zpool_ashift binary.
-  * Boot scripts.  Appropriately attributed/copywrited.  Auto-mount all ZFS-hosted DMGs; inside of each zfs, could be a /DMG directory and it could run 'hdiutil attach $ZFS/DMG/*'
+  * Boot scripts.  Appropriately attributed/copywrited.
  * Create an automated method of hosting Time Machine backups on ZFS (non-HFS+)
  * Note how to enable Spotlight support of Netatalk volumes
  * Utilize github as a search engine.  Create a stub project on github.org which redirects people to maczfs.org and Google Code.  Possibly update the github repository in tandem, but don't do direct work there.
@@ -33,10 +33,11 @@
  * Create a maximal ZFS-based Mac OS system
   * Boot with HFS+ only containing /System and /Library, and the rest on ZFS
   * Upon boot, use 'tmutil' to do Time Machine backup of the OS to an HFS+ sparsebundle on ZFS, and do snapshot
-  * Create a package to modify the Mac OS Installer to contain ZFS and to have a menu item to be able to restore this Time Machine image on the zpool
+  * Create a package to modify the Mac OS Installer to contain ZFS.  Have a menu item to be able to restore this Time Machine image on the zpool.  Menu item to convert the new installation to ZFS.  It can create a zpool or start a Terminal so that you can create your own, then copy everything except the minimal HFS+ boot stub.
  * Join ZFS working group
  * Make a new icon
- * automatic scrub and rotating snapshot scripts
+ * Scripts for automatic scrub, Time Machine, and rotating snapshots
+ * Boot scripts.  Auto-mount all ZFS-hosted DMGs; inside of each zfs, could be a /DMG directory and it could run this --> hdiutil attach $ZFS/DMG/*.  Have an option to automatically run Time Machine upon each boot.
  * Find a way to recruit new developers, promoting a roadmap, and possibly via cheap outsourcing of sponsored features http://fossfactory.org/
  * Get corporate sponsors, even if just for small token gifts like tshirts or USB flash drives
  * Hold a contest to deploy a loosely relevant app in the App Stores, even if it's a game of "swat the bad blocks", in order to drive traffic to MacZFS.org.  ADC account will be sponsored by dtm.
