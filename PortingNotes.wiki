@@ -20,7 +20,7 @@
 
 ----
 ----
-==Introduction==
+=Introduction=
 ----
 ----
 
@@ -28,7 +28,7 @@ There are a number of differences between OSX and OpenSolaris that make porting 
 
 ----
 ----
-== vnode_t ==
+= vnode_t =
 ----
 ----
 
@@ -56,7 +56,7 @@ For ease of subsequent modification, the code should be conditioned as follows:
 
 ----
 ----
-== `ZFS_IOC_` not defined ==
+= `ZFS_IOC_` not defined =
 ----
 ----
 
@@ -85,7 +85,7 @@ needs to become this:
 
 ----
 ----
-== `IO_APPEND` vs `FAPPEND` ==
+= `IO_APPEND` vs `FAPPEND` =
 ----
 ----
 
@@ -93,7 +93,7 @@ Mac OS X uses IO_APPEND in the kernel to denote appending, instead of FAPPEND. S
 
 ----
 ----
-== VFS Flags ==
+= VFS Flags =
 ----
 ----
 
@@ -118,7 +118,7 @@ In fact, `ioctl` is `#defined` to `app_ioctl` (defined in  [https://github.com/a
 
 ----
 ----
-==IOCTL Kernelspace==
+=IOCTL Kernelspace=
 ----
 ----
 
@@ -128,7 +128,7 @@ Ultimately, this function from the table gets invoked by invoking the [https://g
 
 ----
 ----
-==IOCTL Summary==
+=IOCTL Summary=
 ----
 ----
 
@@ -144,7 +144,7 @@ zfs/blob/master/usr/src/uts/common/fs/zfs/zfs_ioctl.c zfs_ioctl.c] file
 
 ----
 ----
-==Porting to FUSE==
+=Porting to FUSE=
 ----
 ----
 
