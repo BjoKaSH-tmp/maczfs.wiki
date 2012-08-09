@@ -40,6 +40,6 @@
  * Find a way to recruit new developers, promoting a roadmap, and possibly via cheap outsourcing of sponsored features
  * Get corporate sponsors, even if just for small token gifts like tshirts or USB flash drives
  * Hold a contest to deploy a loosely relevant app in the App Stores, even if it's a game of "swat the bad blocks", in order to drive traffic to MacZFS.org.  ADC account will be sponsored by dtm.
- * Bug and petition campaign toward Apple, to remove all needless prejudice toward HFS+, and to remove roadblocks against non-HFS+.
+ * Bug-filing and petition-signing campaign toward Apple (ADC accounts and public feature requests), to remove all needless prejudice toward HFS+, and to remove roadblocks against non-HFS+.
   * Support in the bootloader (contact Chameleon)
   * Case sensitivity in apps and data (FCP X app, Motion clip art)
