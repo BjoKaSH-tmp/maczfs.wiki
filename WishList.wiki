@@ -23,6 +23,7 @@
   * Basic promotion in various existing ZFS communities and projects, and with relevant existing articles, and with journalists.  Proactively solicit and educate journalists.
   * Recognition of major historical contributors, back to Apple's roots.  Get a list of the famous people.  Don Brady, Don's partner at Apple, Noel, Dustin.  Who are all of them, and where are they now?  At least make a list of credits.
   * Index of MacZFS-related web sites and articles
+  * Statistics on web traffic, Google Analytics, and Git repository
   * Profiles of successful hardware deployment -- where is MacZFS being deployed?
   * Solicit storage products for review with MacZFS and ZEVO
  * Package MacZFS for MacPorts, Homebrew, Gentoo, and Fink
@@ -35,7 +36,6 @@
   * Create a package to modify the Mac OS Installer to contain ZFS and to have a menu item to be able to restore this Time Machine image on the zpool
  * Join ZFS working group
  * Make a new icon
- * git statistics
  * automatic scrub and rotating snapshot scripts
  * Find a way to recruit new developers, promoting a roadmap, and possibly via cheap outsourcing of sponsored features
  * Get corporate sponsors, even if just for small token gifts like tshirts or USB flash drives
