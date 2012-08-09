@@ -1,7 +1,19 @@
 #summary Information about how to port new changes
 #labels Porting
 
-= Introduction =
+=Table of Contents=
+
+ * [http://code.google.com/p/maczfs/wiki/PortingNotes#Introduction Introduction]
+ * [http://code.google.com/p/maczfs/wiki/PortingNotes#vnode_t vnode_t]
+ * [http://code.google.com/p/maczfs/wiki/PortingNotes#ZFS_IOC__not_defined ZFS_IOC_ not defined]
+ * [http://code.google.com/p/maczfs/wiki/PortingNotes#IO_APPEND_vs_FAPPEND IO_APPEND vs FAPPEND]
+ * [http://code.google.com/p/maczfs/wiki/PortingNotes#VFS_Flags VFS Flags]
+ * [http://code.google.com/p/maczfs/wiki/PortingNotes#IOCTL_Introduction IOCTL Introduction]
+ * [http://code.google.com/p/maczfs/wiki/PortingNotes#IOCTL_Kernelspace IOCTL Kernelspace]
+ * [http://code.google.com/p/maczfs/wiki/PortingNotes#IOCTL_Summary IOCTL Summary]
+ * [http://code.google.com/p/maczfs/wiki/PortingNotes#Porting_to_FUSE Porting to FUSE]
+
+==Introduction==
 
 There are a number of differences between OSX and OpenSolaris that make porting more of a challenge than in other environments (including FreeBSD).
 
