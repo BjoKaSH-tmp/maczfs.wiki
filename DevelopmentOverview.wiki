@@ -7,13 +7,11 @@
 ----
 
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Repositories Repositories]
- * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#References References]
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Manual_Installation Manual Installation]
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Compiling Compiling]
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Release_Guidelines Release Guidelines]
- * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Troubleshooting Troubleshooting]
- * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Kernel_Panics Kernel Panics]
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Kernel_Debugging Kernel Debugging]
+ * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview#References References]
 
 ----
 ----
@@ -55,24 +53,6 @@ git clone git://github.com/dustin/mac-zfs.git
  * [http://code.google.com/p/maczfs/wiki/Roadmap Roadmap]
  * [http://code.google.com/p/maczfs/wiki/WishList Wishlist]
 
-----
-----
-==References==
-----
-----
-A collection of references to MacOSX kernel/fs dev
-
-Kernel
-* http://developer.apple.com/mac/library/documentation/Darwin/Conceptual/NKEConceptual/intro/intro.html
-
-IO Kit
-* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/Introduction/Intro.html
-
-Debugging drivers
-* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/DebuggingDrivers/DebuggingDrivers.html#//apple_ref/doc/uid/TP30000701-BBCFBJJI
-
-Other
-* http://osxbook.com/ is a very good book which covers earlier releases of OSx. This might be useful here; the author is also the developer behind MacFUSE http://code.google.com/p/macfuse/
 
 ----
 ----
@@ -334,3 +314,22 @@ Instead of using bitwise flags (like `z_vfs->vfs_flag & VFS_RDONLY`) OSX uses fu
 
   * `z_vfs->vfs_flag & VFS_RDONLY` is replaced with `vfs_isrdonly(z_vfs)`
   * `z_vfs->vfs_flag &= ~VFS_RDONLY` is replaced with `vfs_clearflags(z_vfs, MNT_RDONLY` (t steflags, where appropriate)
+
+----
+----
+==References==
+----
+----
+A collection of references to MacOSX kernel/fs dev
+
+Kernel
+* http://developer.apple.com/mac/library/documentation/Darwin/Conceptual/NKEConceptual/intro/intro.html
+
+IO Kit
+* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/Introduction/Intro.html
+
+Debugging drivers
+* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/DebuggingDrivers/DebuggingDrivers.html#//apple_ref/doc/uid/TP30000701-BBCFBJJI
+
+Other
+* http://osxbook.com/ is a very good book which covers earlier releases of OSx. This might be useful here; the author is also the developer behind MacFUSE http://code.google.com/p/macfuse/
