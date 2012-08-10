@@ -14,7 +14,7 @@ Other original contributors at Apple, Inc
  * [https://github.com/pinkvelociraptor/ Noël Dellofano], software engineer
  * who else?
 
-Contributors to the public MacZFS project
+Contributors to the public MacZFS project (or, "here's to the crazy ones")
 
  * [https://plus.google.com/105229686595945792364/posts Dustin Sallings]: software engineer
  * [https://twitter.com/jasonrm Jason R. McNeil]: software engineer
