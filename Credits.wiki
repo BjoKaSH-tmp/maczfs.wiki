@@ -16,11 +16,11 @@ Other original contributors at Apple, Inc
 
 Contributors to the public MacZFS project (or, "here's to the crazy ones")
 
- * [https://plus.google.com/105229686595945792364/posts Dustin Sallings]: software engineer
+ * [https://plus.google.com/105229686595945792364/posts Dustin Sallings]: community pioneer, software engineer
  * [https://twitter.com/jasonrm Jason R. McNeil]: software engineer
  * [http://www.inf.hochschule-bonn-rhein-sieg.de/Personen/Akademische+Mitarbeiterinnen+und+Mitarbeiter/Kahl.html Dr. Björn Kahl]: software engineer, documentation -- [https://github.com/BjoKaSH/ github]
- * Alex Blewitt, software engineer, release engineer, documentation -- [https://github.com/alblue github]
- * Daniel Bethe -- webmaster, documentation
+ * Alex Blewitt: community pioneer, software engineer, release engineer, webmaster, documentation -- [https://github.com/alblue github]
+ * Daniel Bethe -- webmaster, documentation, launchd scripts
  * Lucien Pullen -- documentation
  * Matthew Earlywine -- launchd scripts
  * KonaB1end -- launchd scripts and hard core hacking
