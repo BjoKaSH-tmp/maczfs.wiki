@@ -332,3 +332,12 @@ We have lots of users, including primary MacZFS developers, who have a single-dr
 
 == _*Does ZFS run on iOS?*_ ==
 Here is [http://www.macworld.com/article/156796/2011/01/2011_predictions.html an older article] with speculation and here's [http://www.imore.com/2012/02/03/zfs-references-latest-ios-51-beta/ a newer article] with an unsubstantiated claim that it has arrived in iOS 5.1 beta, although that may actually be an unreleased internal-only experimental build.  iOS is essentially an embedded MacOS, and it would take about the same effort to port.  iOS is based on case-sensitive HFS+.  As a side note, NEC has created an embedded ZFS for ARM, mentioned [http://mail.opensolaris.org/pipermail/osarm-dev/2009-June/000068.html here]
+
+== _*How else can I monitor the health of my system?*_ ==
+Try these apps.  Note that some are even free software (GPL, etc)!  These are unrelated to MacZFS, and are not officially endorsed by this project.
+
+ * [http://www.corecode.at/smartreporter/ SMARTreporter] is a GUI for smartmontools (free software originating on Linux and friends), amongst other things, and has a freeware version.  This will run in the background and give you a popup warning when a drive is reporting imminent failure via SMART.
+ * [https://github.com/kasbert/OS-X-SAT-SMART-Driver/blob/master/SATSMARTDriver-0.5.dmg SATSMARTDriver] is a kext which may further enhance SMART reporting.
+ * [http://www.ragingmenace.com/software/menumeters/ MenuMeters] is completely awesome, and completely free, for monitoring many aspects of your system's health and performance at a glance.
+ * [http://www.bresink.com/osx/TemperatureMonitor.html TemperatureMonitor] is freeware for monitoring your system temperatures in your menu bar.
+ * There are other proprietary data integrity tools which report SMART, and can test other aspects of your system.  They usually focus mostly on fixing HFS+'s problems.  This includes TechTool.  There's another on
