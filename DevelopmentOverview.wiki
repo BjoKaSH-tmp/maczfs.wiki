@@ -60,7 +60,10 @@ git clone git://github.com/dustin/mac-zfs.git
 ----
 ----
 
-The default build target has been Mac OS 10.6 and XCode 3.  You can acquire XCode 3 using a free-of-charge [http://developer.apple.com/ Apple Developer Connection] account.  If its package certificate is expired for you, you can either temporarily reset your system clock to Februrary of 2012, or [http://managingosx.wordpress.com/2012/03/24/fixing-packages-with-expired-signatures/ permanently convert the package].  There is a new build system, based on 'make', in Bjoern's repository.  More info is coming soon.
+The default build host (the system it's built on) has been Mac OS 10.6 and XCode 3.  The build targets have been 10.5 or higher, Intel and PowerPC.
+
+==Toolchain==
+You can easily install Mac OS 10.6 in a virtual machine such as VirtualBox, as your build host.  You can acquire XCode 3 using a free-of-charge [http://developer.apple.com/ Apple Developer Connection] account.  If its package certificate is expired for you, you can either temporarily reset your build host's system clock to Februrary of 2012, or [http://managingosx.wordpress.com/2012/03/24/fixing-packages-with-expired-signatures/ permanently convert the package].  There is a new build system, based on 'make', in Bjoern's repository.  More info is coming soon.
 
 ----
 ----
