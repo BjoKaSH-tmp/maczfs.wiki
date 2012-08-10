@@ -2,7 +2,10 @@
 
 = Credits =
 
-Co-founders of ZFS on Mac OS, at Apple, Inc:
+The principal engineers at the mighty Sun
+ * Jeff Bonwick and Matthew Ahrens, and their team (possibly listed below; clarification is needed)
+
+Co-founders of the port of ZFS to Mac OS, at Apple, Inc:
  * Chris Emura, the Filesystem Development Manager within Apple's CoreOS organization (cemura at apple.com)
  * [http://tenscomplement.com/press-center Don Brady], principal software engineer
 
