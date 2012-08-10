@@ -18,7 +18,7 @@ Contributors to the public MacZFS project
  * [http://www.inf.hochschule-bonn-rhein-sieg.de/Personen/Akademische+Mitarbeiterinnen+und+Mitarbeiter/Kahl.html Dr. Björn Kahl]: software engineer, documentation -- [https://github.com/BjoKaSH/ github]
  * Alex Blewitt, software engineer, release engineer, documentation -- [https://github.com/alblue github]
  * Daniel Bethe -- webmaster, documentation
- * drurowin -- documentation
+ * Lucien Pullen -- documentation
  * Matthew Earlywine -- launchd scripts
  * KonaB1end -- launchd scripts and hard core hacking
  * many others; please comment below
