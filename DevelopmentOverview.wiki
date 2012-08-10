@@ -250,13 +250,13 @@ A collection of references to MacOSX kernel/fs dev
   * [http://blob.inf.ed.ac.uk/sxw/2010/01/17/debugging-a-mac-os-x-kernel-panic/ Debugging a kernel panic] by Simon, which suggests that a EDX containing 0x0 is symptomatic of a null dereference.
 
 Kernel
-* http://developer.apple.com/mac/library/documentation/Darwin/Conceptual/NKEConceptual/intro/intro.html
+ * http://developer.apple.com/mac/library/documentation/Darwin/Conceptual/NKEConceptual/intro/intro.html
 
 IO Kit
-* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/Introduction/Intro.html
+ * http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/Introduction/Intro.html
 
 Debugging drivers
-* http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/DebuggingDrivers/DebuggingDrivers.html#//apple_ref/doc/uid/TP30000701-BBCFBJJI
+ * http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/DebuggingDrivers/DebuggingDrivers.html#//apple_ref/doc/uid/TP30000701-BBCFBJJI
 
 Other
-* http://osxbook.com/ is a very good book which covers earlier releases of OSx. This might be useful here; the author is also the developer behind MacFUSE http://code.google.com/p/macfuse/
+ * http://osxbook.com/ is a very good book which covers earlier releases of OS X. This might be useful here; the author is also the developer behind MacFUSE http://code.google.com/p/macfuse/
