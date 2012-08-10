@@ -4,11 +4,11 @@
 
 Co-founders of ZFS on Mac OS, at Apple, Inc:
  * Chris Emura, the Filesystem Development Manager within Apple's CoreOS organization (cemura at apple.com)
- * Don Brady, principal software engineer
+ * [http://tenscomplement.com/press-center Don Brady], principal software engineer
 
 Other original contributors at Apple, Inc
 
- * [https://github.com/pinkvelociraptor/ Noël Dellofano], formerly of Apple, Inc
+ * [https://github.com/pinkvelociraptor/ Noël Dellofano], software engineer
 
 Contributors to the public MacZFS project
 
