@@ -32,7 +32,7 @@
   * [http://code.google.com/p/maczfs/wiki/FAQ#Will_Time_Machine_back_up_from_a_ZFS_source? Will Time Machine back up from a ZFS source?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Does_anyone_have_MacZFS_in_commercial_production,_with_their_rep Does anyone have MacZFS in commercial production, with their reputations staked on it?]
   * [http://code.google.com/p/maczfs/wiki/FAQ#Is_there_any_point_of_using_it_on_a_laptop_or_a_system_with_only Is there any point of using it on a laptop or a system with only one hard drive?]
-  * [http://code.google.com/p/maczfs/wiki/FAQ#Does_ZFS_run_on_iOS? Does ZFS run on iOS?]
+ * [http://code.google.com/p/maczfs/wiki/FAQ#Does_ZFS_run_on_iOS? Does ZFS run on iOS?]
  * [http://code.google.com/p/maczfs/wiki/FAQ#How_else_can_I_monitor_the_health_of_my_system? How else can I monitor the health of my system?]
 
 == _*Where do I get MacZFS and how do I install it?*_ ==
