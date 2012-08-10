@@ -1,4 +1,4 @@
-#summary How to debug with a two-machine setup
+#summary How to debug your kernel and MacZFS
 
 ----
 ----
