@@ -37,7 +37,7 @@ git clone git://github.com/alblue/mac-zfs.git
 Björn Kahl:
 Web View: https://github.com/BjoKaSH
 
-Dustin Sallings:
+Dustin Sallings (the original post-Apple source code):
 Web View: http://github.com/dustin/mac-zfs
 {{{
 git clone git://github.com/dustin/mac-zfs.git
