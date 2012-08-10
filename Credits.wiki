@@ -19,4 +19,5 @@ Contributors to the public MacZFS project
  * Alex Blewitt, software engineer, release engineer, documentation -- [https://github.com/alblue github]
  * Daniel Bethe -- webmaster, documentation
  * drurowin -- documentation
+ * Matthew Earlywine -- launchd scripts
  * many others
