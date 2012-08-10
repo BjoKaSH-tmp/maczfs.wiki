@@ -28,7 +28,7 @@ Contributors to the public MacZFS project (or, "here's to the crazy ones")
 
 These additional names were harvested from the git repository, dating back to the original ZFS code.  They are presented in no significant order.  When it comes to a volunteer project, remember this above all...
 
-=There are _NO_ small roles.=
+===There are _NO_ small roles.===
 ===You _ARE_ MacZFS.===
 ===The community thanks you _ALL_.===
 
