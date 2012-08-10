@@ -9,11 +9,12 @@ Co-founders of ZFS on Mac OS, at Apple, Inc:
 Other original contributors at Apple, Inc
 
  * [https://github.com/pinkvelociraptor/ Noël Dellofano], software engineer
+ * who else?
 
 Contributors to the public MacZFS project
 
- * Dustin Sallings: software engineer
- * Jason McNeil: software engineer
+ * [https://plus.google.com/105229686595945792364/posts Dustin Sallings]: software engineer
+ * [https://twitter.com/jasonrm Jason R. McNeil]: software engineer
  * [http://www.inf.hochschule-bonn-rhein-sieg.de/Personen/Akademische+Mitarbeiterinnen+und+Mitarbeiter/Kahl.html Dr. Björn Kahl]: software engineer, documentation -- [https://github.com/BjoKaSH/ github]
  * Alex Blewitt, software engineer, release engineer, documentation -- [https://github.com/alblue github]
  * Daniel Bethe -- webmaster, documentation
