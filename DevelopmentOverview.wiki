@@ -259,4 +259,4 @@ Debugging drivers
  * http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/DebuggingDrivers/DebuggingDrivers.html#//apple_ref/doc/uid/TP30000701-BBCFBJJI
 
 Other
- * http://osxbook.com/ is a very good book which covers earlier releases of OS X. This might be useful here; the author is also the developer behind MacFUSE http://code.google.com/p/macfuse/
+ * http://osxbook.com/ is a very good book which covers earlier releases of OS X, which is written by the author of [http://code.google.com/p/macfuse/ MacFUSE].
