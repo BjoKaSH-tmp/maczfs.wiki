@@ -34,4 +34,4 @@ soundwave              21.8T   4.43T   17.4T    20%  DEGRADED
 
 ===IRC nick: samsambo===
 
-  * Mac Mini with a dremel-modified case in order to facilitate an eSATA card in the Airport slot, connected to an eSATA JBOD.
+  * Mac Mini with a dremel-modified case in order to facilitate an eSATA card in the Airport slot, connected to an eSATA JBOD.  http://avoidant.org/MiniNAS/
