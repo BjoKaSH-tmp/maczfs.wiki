@@ -1,0 +1,21 @@
+#summary List of MacZFS Contributors
+
+= Credits =
+
+Co-founders of ZFS on Mac OS, at Apple, Inc:
+ * Chris Emura, the Filesystem Development Manager within Apple's CoreOS organization (cemura at apple.com)
+ * Don Brady, principal software engineer
+
+Other original contributors at Apple, Inc
+
+ * [https://github.com/pinkvelociraptor/ Noël Dellofano], formerly of Apple, Inc
+
+Contributors to the public MacZFS project
+
+ * Dustin Sallings: software engineer
+ * Jason McNeil: software engineer
+ * [http://www.inf.hochschule-bonn-rhein-sieg.de/Personen/Akademische+Mitarbeiterinnen+und+Mitarbeiter/Kahl.html Dr. Björn Kahl]: software engineer, documentation -- [https://github.com/BjoKaSH/ github]
+ * Alex Blewitt, software engineer, release engineer, documentation -- [https://github.com/alblue github]
+ * Daniel Bethe -- webmaster, documentation
+ * drurowin -- documentation
+ * many others
