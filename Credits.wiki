@@ -20,4 +20,4 @@ Contributors to the public MacZFS project
  * Daniel Bethe -- webmaster, documentation
  * drurowin -- documentation
  * Matthew Earlywine -- launchd scripts
- * many others
+ * many others; please comment below
