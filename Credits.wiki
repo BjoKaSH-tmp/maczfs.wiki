@@ -27,7 +27,7 @@ Please help to complete this file, by commenting below or on the email list.
  * KonaB1end -- launchd scripts and hard core hacking
  * many others; please comment below
 
-These additional names were harvested from the git repository, dating back to the original ZFS code.  They are presented in no significant order.  Please find out what YOU can do to get on this list.  When it comes to a volunteer project, remember this above all...
+The following names were harvested from the git repository, dating back to the original ZFS code.  They are presented in no significant order.  Please find out what YOU can do to get on this list.  When it comes to a volunteer project, remember this above all...
 
 ===There are _NO_ small roles.===
 ===You _ARE_ MacZFS.===
