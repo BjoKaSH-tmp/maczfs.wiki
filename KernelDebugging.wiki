@@ -8,8 +8,8 @@
 
 
 ==Virtualization==
- * [http://reverse.put.as/2009/03/05/mac-os-x-kernel-debugging-with-vmware/ VMware]
- * [http://ho.ax/tag/vmware/ VMware]
+ * With VMware: [http://reverse.put.as/2009/03/05/mac-os-x-kernel-debugging-with-vmware/ Reverse Engineering Mac OS X]
+ * With VMware: [http://ho.ax/tag/vmware/ VMware debugging II: "Hardware" debugging]
  * Please supply docs for use with free virtual machines, such as VirtualBox, Qemu, and Bochs
 
 ==Dual-Machine==
