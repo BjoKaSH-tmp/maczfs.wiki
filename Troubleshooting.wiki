@@ -13,7 +13,7 @@ However, just saying "my box panicked while...." is of limited use.  To find out
 
  * Did you read the [http://code.google.com/p/maczfs/wiki/USB document on USB] and on [http://code.google.com/p/maczfs/wiki/KnownIssues known issues]?
 
- * Did you try a scrub on another ZFS implementation?  You can boot an OpenIndiana or Illumos liveusb if they have enough drivers for your system, or you can boot Fedora liveusb and run 'yum install zfs-fuse', or you can get a FreeBSD system.  Run your scrub from there, run it again in MacZFS, and see if the errors disappear or change.
+ * Did you try a scrub on another ZFS implementation?  You can boot an OpenIndiana or Illumos liveusb if they have enough drivers for your system, or you can boot Fedora liveusb and run 'yum install zfs-fuse', or you can get a FreeBSD system.  Run your scrub from there, run it again in MacZFS just to be sure, and any of the rare cases of stubbornly recurring errors will probably disappear.
 
  * Are you using substandard equipment, such as lower quality firewire devices or [http://code.google.com/p/maczfs/wiki/USB almost any USB devices]?  You may have a hardware problem which HFS+ (and thus, your data) silently suffers through, but which ZFS refuses to tolerate.  Are you trying to hotplug it (plug or unplug such a device while the system is running, especially without exporting your zpools first)?
 
