@@ -39,7 +39,7 @@ However, just saying "my box panicked while...." is of limited use.  To find out
 
  * Especially if you have a performance problem, try this and paste it:
 {{{
-dd if=/dev/zero of=foo bs=1m
+dd if=/dev/zero of=foo bs=1m count=20000
 dd if=foo of=/dev/null bs=1m
 rm foo
 }}}
