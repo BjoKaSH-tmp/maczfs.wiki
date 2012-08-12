@@ -52,3 +52,4 @@ This document is a dumping ground for ideas, both big and small, both fantastica
  * Bug-filing and petition-signing campaign toward Apple (ADC accounts and public feature requests), to remove all needless prejudice toward HFS+, and to remove roadblocks against non-HFS+.
   * Support in the bootloader (contact Chameleon)
   * Case sensitivity in apps and data (FCP X app, Motion clip art)
+ * target iOS
