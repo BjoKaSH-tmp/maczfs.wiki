@@ -244,7 +244,7 @@ Instead of using bitwise flags (like `z_vfs->vfs_flag & VFS_RDONLY`) OSX uses fu
 ----
 A collection of references to MacOSX kernel/fs dev
 
-  * [http://www.puredarwin.org/developers/xnu "XNU, the kernel"] by PureDarwin
+  * [http://www.puredarwin.org/developers/xnu "XNU, the kernel"] by PureDarwin (kinda old)
 
   * [http://developer.apple.com/mac/library/DOCUMENTATION/Darwin/Conceptual/KEXTConcept/KEXTConceptDebugger/hello_debugger.html Kext debugging] from developer.apple.com
   * [http://developer.apple.com/mac/library/technotes/tn2002/tn2063.html TN2063] understanding kernel panic logs
