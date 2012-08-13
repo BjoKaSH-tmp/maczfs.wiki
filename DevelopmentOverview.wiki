@@ -31,10 +31,20 @@ Alex Blewitt:
 http://github.com/alblue/mac-zfs
 {{{
 git clone git://github.com/alblue/mac-zfs.git
+
+Current work (execute inside your clone):
+git checkout untested
 }}}
 
 Björn Kahl:
-Web View: https://github.com/BjoKaSH
+Activity Overview: https://github.com/BjoKaSH
+{{{
+git clone git://github.com/BjoKaSH/mac-zfs.git
+
+Current work (execute inside your clone):
+git checkout ashift12
+git checkout makefile-builds
+}}}
 
 Dustin Sallings (the original post-Apple source code):
 Web View: http://github.com/dustin/mac-zfs
