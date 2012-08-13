@@ -19,7 +19,7 @@ Please help to complete this file, by commenting below or on the email list.
 
  * [https://plus.google.com/105229686595945792364/posts Dustin Sallings]: community pioneer, software engineer
  * [https://twitter.com/jasonrm Jason R. McNeil]: community pioneer, software engineer
- * [http://www.inf.hochschule-bonn-rhein-sieg.de/Personen/Akademische+Mitarbeiterinnen+und+Mitarbeiter/Kahl.html Dr. Björn Kahl]: software engineer, documentation -- [https://github.com/BjoKaSH/ github]
+ * [http://www.inf.hochschule-bonn-rhein-sieg.de/Personen/Akademische+Mitarbeiterinnen+und+Mitarbeiter/Kahl.html Björn Kahl]: software engineer, documentation -- [https://github.com/BjoKaSH/ github]<br>Current work: [https://github.com/BjoKaSH/mac-zfs/tree/ashift12 zpool -o ashift=xxx patch],  [https://github.com/BjoKaSH/mac-zfs/tree/makefile-builds new build system]
  * Alex Blewitt: community pioneer, software engineer, release engineer, webmaster, documentation -- [https://github.com/alblue github]
  * Daniel Bethe -- webmaster, documentation, launchd scripts
  * Lucien Pullen -- documentation
