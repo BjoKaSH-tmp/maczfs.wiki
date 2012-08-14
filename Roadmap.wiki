@@ -79,7 +79,12 @@ Once libzpool is again working, FUSE might become an option again."
 
 == Developer Outreach ==
 ----
- * Contact the ZFSonLinux (contact was made on IRC, with favorable results) and OSXFUSE mailing list (posting was made) for advice.
+ * Contact the ZFSonLinux (contact was made on IRC, with favorable results) and OSXFUSE and fuse4x mailing lists (posting was made) for advice.
+ * List of underdog operating systems and OS infrastructure
+  * [http://osfree.org OS/2 clone]
+  * [http://aros.sourceforge.net/ AmigaOS reimplementation]
+  * WINE: [http://darwine.sourceforge.net/ Darwine], [http://codeweavers.com/ CodeWeavers]
+  * [http://www.ertos.nicta.com.au/software/darbat/ Darbat]: Darwin, partially ported to L4
 
 == Building and Packaging ==
 ----
