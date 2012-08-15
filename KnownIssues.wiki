@@ -48,3 +48,6 @@ This is an upstream ZFS bug which will disappear upon the eventual porting of ne
 [http://code.google.com/p/maczfs/issues/detail?id=5 Ticket #5]
 
 *Workaround:* Clone your snapshots, and view them all that way.
+
+ * Finder is slow
+  * Finder does a lot of lookups on the filesystem to get metadata like icons, size etc. There's a fast call 'searchfs' which Finder will normally use; however, this isn't implemented in MacZFS, so it falls back to acquiring the contents of each of the files to give the information (especially the preview icon). There may be some problems with it caching this data because the longer a system has been running, the longer Finder takes.
