@@ -31,6 +31,7 @@ Well guess what.  This is unresolved.
 /System//Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/shove
  * dumb installer apps
   * autodetect HFS+ volumes, exclude the rest
+  * break when following symlinks
   * break when the target is not the root volume; attempt to do a rename() and fail across filesystems
   * file bugs with Apple and with other vendors
 
