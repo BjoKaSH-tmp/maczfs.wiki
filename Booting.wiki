@@ -31,8 +31,8 @@ Well guess what.  This is unresolved.
  * ZFS itself does not support hosting swap until a later revision.  Can we host it on a DMG?  We can definitely host it on a separate HFS+ partition, by editing the path in /etc/rc.common.
  * case insensitivity
   * Does the OS itself require case insensitivity?  I don't think so.  I think it's just a problem with apps and app resources, which can be hosted on a DMG with HFS+.
-  * relocate things using 
-`/System//Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/shove`
+  * relocate things via symlink trees, using this:
+`/System/Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/shove`
  * dumb installer apps
   * autodetect HFS+ volumes, exclude the rest
   * break when following symlinks
