@@ -33,3 +33,6 @@ Well guess what.  This is unresolved.
   * autodetect HFS+ volumes, exclude the rest
   * break when the target is not the root volume; attempt to do a rename() and fail across filesystems
   * file bugs with Apple and with other vendors
+
+==Resources==
+ * [https://groups.google.com/d/topic/zfs-macos/wQLUQh2fZ5Y/discussion booting with minimal HFS+ and maximal ZFS (startup/shutdown scripts)]
