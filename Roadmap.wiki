@@ -85,6 +85,8 @@ Once libzpool is again working, FUSE might become an option again."
   * [http://aros.sourceforge.net/ AmigaOS reimplementation]
   * WINE: [http://darwine.sourceforge.net/ Darwine], [http://codeweavers.com/ CodeWeavers]
   * [http://www.ertos.nicta.com.au/software/darbat/ Darbat]: Darwin, partially ported to L4
+  * [http://www.reactos.org/ ReactOS]
+  * [http://tunes.org/ TUNES]
 
 == Building and Packaging ==
 ----
