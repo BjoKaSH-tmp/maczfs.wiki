@@ -39,3 +39,4 @@ Well guess what.  This is unresolved.
 
 ==Resources==
  * [https://groups.google.com/d/topic/zfs-macos/wQLUQh2fZ5Y/discussion booting with minimal HFS+ and maximal ZFS (startup/shutdown scripts)]
+ * [https://groups.google.com/d/topic/zfs-macos/x4ym1z3QbCI/discussion booting from ZFS]
