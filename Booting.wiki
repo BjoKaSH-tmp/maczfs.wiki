@@ -7,7 +7,7 @@ Well guess what.  This is unresolved.
 ==Strategy==
 
  * boot.efi
-  * This has the benefit of being noninvasive.  Does it require a Mac, or will it work on a clone?
+  * This has the benefit of being generally noninvasive.  Does it require a Mac, or will it work on a clone?
   * write/port a custom filesystem module for EFI, probably porting it from grub
   * interested parties: 'snare' in #mac-zfs, author of [http://ho.ax/posts/2012/07/black-hat-usa-2012/ the EFI rootkit presentation]
   * possibly employ some mac clone technologies like kext injection
@@ -15,6 +15,7 @@ Well guess what.  This is unresolved.
   * write/port a custom ZFS driver for Chameleon, probably porting it from grub
   * interested parties: 'meklort' in #puredarwin
  * grub
+  * This has the benefit of being generally noninvasive.
   * grub supports ZFS and it supports XNU.  Mixed like chocolate and peanut butter?  Please test.
   * install grub as an EFI target, and then boot ZFS from that
 
@@ -22,7 +23,7 @@ Well guess what.  This is unresolved.
 
  * Is there a problem with hosting swap?
  * case insensitivity
-  * Does the OS itself require case insensitivity?  I don't think so.  I think it's just apps, which can be hosted on a DMG with HFS+.
+  * Does the OS itself require case insensitivity?  I don't think so.  I think it's just a problem with apps and app resources, which can be hosted on a DMG with HFS+.
  * dumb installer apps
   * autodetect HFS+ volumes, exclude the rest
   * break when the target is not the root volume; attempt to do a rename() and fail across filesystems
