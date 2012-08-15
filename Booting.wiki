@@ -19,6 +19,8 @@ Well guess what.  This is unresolved.
   * This has the benefit of being generally noninvasive, on both Macs and clones.
   * grub supports ZFS and it supports XNU.  Mixed like chocolate and peanut butter?  Please test.
   * install grub as an EFI target, and then boot ZFS from that
+ * boot/root
+  * "You can boot into zfs using the same trick that raid (or universal restore) uses: create a hidden small partition to act as the boot volume with minimal kernel extensions (but enough to use zfs) then switch over the / to point to the main disk." -- alblue
  * launchd
   * if not booting from ZFS, then ensure that ZFS starts ASAP in the boot process.  See /System/Library/LaunchDaemons/com.apple.nfsd.plist for an example of the 'keepalive/pathstate' which checks to make sure that the /etc/exports directory is present before starting (And conversely, killing it will stop the service).
 
