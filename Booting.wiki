@@ -1,0 +1,25 @@
+#summary Feasibility study for booting from ZFS
+
+= Booting ZFS =
+
+Well guess what.  This is unresolved.
+
+==Strategy==
+
+ * boot.efi
+  * write/port a custom filesystem module for EFI, probably porting it from grub (interest from 'snare' on IRC, author of the EFI rootkit)
+ * Chameleon
+  * write/port a custom ZFS driver for Chameleon, probably porting it from grub
+ * grub
+  * grub supports ZFS and it supports XNU.  Mixed like chocolate and peanut butter?  Please test.
+  * install grub as an EFI target, and then boot ZFS from that
+
+==Roadblocks==
+
+ * case insensitivity
+  * Does the OS itself require case insensitivity?  I don't think so.  I think it's just apps, which can be hosted on a DMG with HFS+.
+ * 
+ * dumb installer apps
+  * autodetect HFS+ volumes, exclude the rest
+  * break when the target is not the root volume; attempt to do a rename() and fail across filesystems
+  * file bugs with Apple and with other vendors
