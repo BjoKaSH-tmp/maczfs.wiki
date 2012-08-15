@@ -84,6 +84,7 @@ Once libzpool is again working, FUSE might become an option again."
   * OSXFUSE and fuse4x mailing lists (posting was made)
   * [http://wiki.netbsd.org/users/haad/porting_zfs/ ZFS on NetBSD]
  * List of underdog operating systems and OS infrastructure
+  * [http://puredarwin.org/ PureDarwin]
   * [http://osfree.org OSFree], the OS/2 clone
   * [http://aros.sourceforge.net/ AmigaOS reimplementation]
   * WINE: [http://darwine.sourceforge.net/ Darwine], [http://codeweavers.com/ CodeWeavers]
