@@ -32,7 +32,7 @@ Well guess what.  This is unresolved.
  * case insensitivity
   * Does the OS itself require case insensitivity?  I don't think so.  I think it's just a problem with apps and app resources, which can be hosted on a DMG with HFS+.
   * relocate things using 
-/System//Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/shove
+`/System//Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/shove`
  * dumb installer apps
   * autodetect HFS+ volumes, exclude the rest
   * break when following symlinks
