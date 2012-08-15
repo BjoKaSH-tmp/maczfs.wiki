@@ -2,6 +2,7 @@
 
 = Roadmap =
 
+----
 == Table of Contents ==
 ----
 
@@ -13,6 +14,7 @@
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Building_and_Packaging Building and Packaging]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#References References]
 
+----
 == Introduction ==
 ----
 
@@ -36,6 +38,7 @@ Project management can be improved.  We need to identify existing issues, priori
 
 Once we achieve libzpool, zdb, and ztest, we will achieve a new level of efficacy and speed in porting.
 
+----
 == Present Assumptions ==
 ----
 
@@ -71,12 +74,14 @@ Once libzpool is again working, FUSE might become an option again."
 }}}
  -- Bjoern
 
+----
 == Questions ==
 ----
 
  * Are the XNU portability assumptions still completely valid?
  * Have the FreeBSD and ZFSonLinux porting procedures varied significantly since MacZFS maintainers last examined them?  Is there a new porting layer, or any other portability improvements in code or in technique which we can benefit from?
 
+----
 == Developer Outreach ==
 ----
  * ZFS groups
@@ -92,11 +97,13 @@ Once libzpool is again working, FUSE might become an option again."
   * [http://www.reactos.org/ ReactOS]
   * [http://tunes.org/ TUNES]
 
+----
 == Building and Packaging ==
 ----
  * The old build system is Xcode 3; the new build system is 'make'.
  * [https://developer.apple.com/library/mac/#documentation/DeveloperTools/Conceptual/PackageMakerUserGuide/Introduction/Introduction.html PackageMaker] on Mac OS 10.6
 
+----
 == References ==
 ----
  * [http://en.wikipedia.org/wiki/Magic_(programming) Magic in programming]
