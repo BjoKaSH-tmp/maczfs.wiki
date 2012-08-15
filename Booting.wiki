@@ -7,7 +7,8 @@ Well guess what.  This is unresolved.
 ==Strategy==
 
  * boot.efi
-  * write/port a custom filesystem module for EFI, probably porting it from grub (interest from 'snare' on IRC, author of the EFI rootkit)
+  * write/port a custom filesystem module for EFI, probably porting it from grub
+  * interested parties: 'snare' on IRC, author of [http://ho.ax/posts/2012/07/black-hat-usa-2012/ the EFI rootkit presentation]
  * Chameleon
   * write/port a custom ZFS driver for Chameleon, probably porting it from grub
  * grub
