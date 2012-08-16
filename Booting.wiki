@@ -24,7 +24,8 @@ Well guess what.  This is unresolved.
 
 ==Post-boot==
  * launchd
-  * if not booting from ZFS, then ensure that ZFS starts ASAP in the boot process.  See /System/Library/LaunchDaemons/com.apple.nfsd.plist for an example of the 'keepalive/pathstate' which checks to make sure that the /etc/exports directory is present before starting (And conversely, killing it will stop the service).
+  * If not booting from ZFS, then ensure that ZFS starts ASAP in the boot process.  We want to host home directories on ZFS, so it must simply start at some time prior to login, even if just by way of having no automatic login and having the user wait a little bit.  See /System/Library/LaunchDaemons/com.apple.nfsd.plist for an example of the 'keepalive/pathstate' which checks to make sure that the /etc/exports directory is present before starting (And conversely, killing it will stop the service).
+  * Can a directory services plugin force login to wait?
 
 ==Roadblocks==
 
