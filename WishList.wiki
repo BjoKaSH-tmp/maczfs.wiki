@@ -40,7 +40,7 @@ This document is a dumping ground for ideas, both big and small, both fantastica
  * Join ZFS working group
  * Make a new icon
  * Make a suggested usage profile.  Suggested filesystems to be created, with different compression or other attributes.  For example, one for the iTunes Library (heavy compression, infrequent snapshots), one for iPhoto/Aperture library, one for iPhone backups (more frequent snapshots), one for source code repositories (compression for faster build speed).
- * Scripts for automatic scrub, Time Machine, and [http://alblue.bandlem.com/2008/11/crontab-generated-zfs-snapshots.html rotating snapshots]
+ * Scripts for automatic scrub, Time Machine, and rotating snapshots: [http://alblue.bandlem.com/2008/11/crontab-generated-zfs-snapshots.html Alex's] and [https://github.com/graudeejs/zfSnap/wiki zfSnap].
  * Boot scripts
   * Auto-mount all ZFS-hosted DMGs; inside of each zfs, could be a /DMG directory and it could run `hdiutil attach $ZFS/DMG/*`.
   * Have an option to automatically run Time Machine upon each boot.
