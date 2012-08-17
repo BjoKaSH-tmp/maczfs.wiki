@@ -39,6 +39,7 @@ This document is a dumping ground for ideas, both big and small, both fantastica
   * Create a package to modify the Mac OS Installer to contain ZFS.  Have a menu item to be able to restore a sparsebundle Time Machine image from ZFS.  Menu item to convert the new installation to ZFS.  It can create a zpool or start a Terminal so that you can create your own, then copy everything except the minimal HFS+ boot stub.  See myHack as an example.
  * Join ZFS working group
  * Make a new icon
+ * scan Alex Blewitt's weblog for material to convert to the wiki
  * Make a suggested usage profile.  Suggested filesystems to be created, with different compression or other attributes.  For example, one for the iTunes Library (heavy compression, infrequent snapshots), one for iPhoto/Aperture library, one for iPhone backups (more frequent snapshots), one for source code repositories (compression for faster build speed).
  * Scripts for automatic scrub, Time Machine, and rotating snapshots: [http://alblue.bandlem.com/2008/11/crontab-generated-zfs-snapshots.html Alex's] and [https://github.com/graudeejs/zfSnap/wiki zfSnap].
  * Boot scripts
