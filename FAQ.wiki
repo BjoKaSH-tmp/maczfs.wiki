@@ -86,7 +86,7 @@ By the way, while you're at it, when (not if) you eventually find a corrupt bit,
 == _*What is the future of MacZFS?*_ ==
 See the [http://code.google.com/p/maczfs/wiki/Roadmap Roadmap].
 
-Development is moving along, although slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project for a niche community, and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being forced by pain and suffering to hack or fix it.
+Development is moving along, although it has been slow in the past.  At the risk of sounding self-aggrandizing, the primary reason for this pace is *the fact that it's so good and stable*.  Secondarily, it's a huge and complex project.  Developers are devoutly participating in the mailing list and making periodic commits, but nobody is being forced by pain and suffering to hack or fix it.
 
 Because as far as we know, it absolutely just works.
 
