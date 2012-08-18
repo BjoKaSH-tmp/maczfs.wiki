@@ -21,10 +21,11 @@ Well guess what.  This is unresolved.
   * install grub as an EFI target, and then boot ZFS from that
  * boot/root
   * "You can boot into zfs using the same trick that raid (or universal restore) uses: create a hidden small partition to act as the boot volume with minimal kernel extensions (but enough to use zfs) then switch over the / to point to the main disk." -- alblue
+  * Meklort says that we can't use the EFI partition as a springboard.  The helper partition is only there for the bootloader.  It doesn't do anything user mode related.  It essentially copies the kernel, extensions, and system boot plist to a boot loader readable partition.  If the only issue were reading the kernel + extensions, then yes, that'd be an option.  But the issues are that (1) ZFS doesn't auto probe (from what I can tell with my limited testing) and (2) zfs doesn't touch the ioregistry.  It needs to do both in order to support booting correctly.
 
 ==Root Filesystem Strategy==
 
-Discussion of the methods for XNU to load its root filesystem:
+Discussion of the current methods for XNU to load its root filesystem:
 
  * primary (preferred)
   * boot loader locates the root device
@@ -41,7 +42,7 @@ There are two common things, other than netbooting
  * there must be an entry in the device tree
  * a BSD disk device must exist
 
-Presently, MacZFS 74 does neither of those.  So either XNU must be modified to add another boot method, or some kext must be instructed to create a BSD device file.
+Presently, MacZFS 74 does neither of those.  So either XNU must be modified to add another boot method, or some kext must be instructed to create a BSD device file.  Then, zfs.kext must then probe any BSD devices and inform XNU which ones are ZFS volumes.
 
 ==Challenges==
 
