@@ -100,3 +100,4 @@ Notes:  Meklort would consider the unionfs option, kinda like Linux's pivot root
 ==Resources==
  * [https://groups.google.com/d/topic/zfs-macos/wQLUQh2fZ5Y/discussion booting with minimal HFS+ and maximal ZFS (startup/shutdown scripts)]
  * [https://groups.google.com/d/topic/zfs-macos/x4ym1z3QbCI/discussion booting from ZFS]
+ * [http://www.insanelymac.com/forum/index.php?showtopic=189079 GRUB2 as the only boot loader: it's possible!]
