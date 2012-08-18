@@ -1,11 +1,19 @@
 #summary Feasibility study for booting XNU from ZFS
 
+----
+----
 = Booting XNU from ZFS =
+----
+----
+==Situation report: "very doable".==
 
-Situation report: "very doable".
+This is the feasibility study for project Boot Campus, a consortium of bootable filesystems for a post-HFS+ world.  We'll document the strategies and challenges of booting without HFS+.  We can add ramdisk support for booting FUSE filesystems.  If it becomes bloated, we can call it Hippo Campus.
 
+----
+----
 ==Boot Loader Strategy==
-
+----
+----
  * *boot.efi*
   * This has the benefit of being generally noninvasive.  Does it require a Mac, or will it work on a clone?
   * write/port a custom filesystem module for EFI, probably porting it from grub
@@ -23,8 +31,11 @@ Situation report: "very doable".
   * "You can boot into zfs using the same trick that raid (or universal restore) uses: create a hidden small partition to act as the boot volume with minimal kernel extensions (but enough to use zfs) then switch over the / to point to the main disk." -- alblue.  "It'd help for boot loader issues, but not for XNU issues.  XNU still needs to know how to mount it." -- Meklort.
   * Meklort says that we can't use the EFI partition as a springboard.  The helper partition is only there for the bootloader.  It doesn't do anything user mode related.  It essentially copies the kernel, extensions, and system boot plist to a boot loader readable partition.  If the only issue were reading the kernel + extensions, then yes, that'd be an option.  But the issues are that (1) ZFS doesn't auto probe (from what I can tell with my limited testing) and (2) zfs doesn't touch the ioregistry.  It needs to do both in order to support booting correctly.  I believe the best option is for zfs.kext to add a IOMediaBSDClient entry into the ioregistry.
 
+----
+----
 ==Root Filesystem Strategy==
-
+----
+----
 Discussion of the current methods for XNU to load its root filesystem:
 
  * primary (preferred)
@@ -61,8 +72,11 @@ And the symbol `ffffff80008c8940 S _mountroot` still exists.  Thus, we'll do thi
 
 Notes:  Meklort would consider the unionfs option, kinda like Linux's pivot root.  Include a small /dev/md0 ramdisk, use that to mount and bypass the 60-second delay, then umount it, and remount root.  A really ugly hack.  IOFindBSDRoot doesn't actually mount root; it just finds it.  So if we can tell it to find one that exists, then switch it out later for ZFS, we're good.
 
+----
+----
 ==Challenges==
-
+----
+----
  * [https://blogs.oracle.com/jimlaurent/entry/faq_using_zfs_for_swap ZFS itself does not support hosting swap until a later revision of ZFS is achieved.]  The problem with swap on a Copy-on-Write filesystem is that actually writing to swap may require additional kernel memory to be allocated (since you can't just overwrite an existing sector); since memory pressure is the reason you're swapping in the first place, that can obviously be problematic.  We can definitely host it on a separate HFS+ partition, by editing the path in /etc/rc.common.  And we can just do without swap.
  * case insensitivity
   * Does the OS itself require case insensitivity?  I don't think so.  I think it's just a problem with apps and app resources, which can be hosted on a DMG with HFS+.
@@ -74,7 +88,11 @@ Notes:  Meklort would consider the unionfs option, kinda like Linux's pivot root
   * break when the target is not the root volume; attempt to do a rename() and fail across filesystems
   * file bugs with Apple and with other vendors
 
+----
+----
 ==Post-boot==
+----
+----
  * launchd
   * If not booting from ZFS, then ensure that ZFS starts ASAP in the boot process.  We want to host home directories on ZFS, so it must simply start at some time prior to login, even if just by way of having no automatic login and having the user wait a little bit.  See /System/Library/LaunchDaemons/com.apple.nfsd.plist for an example of the 'keepalive/pathstate' which checks to make sure that the /etc/exports directory is present before starting (And conversely, killing it will stop the service).
   * Can a directory services plugin force login to wait?
