@@ -22,7 +22,21 @@ Well guess what.  This is unresolved but in hot pursuit.
  * boot/root
   * "You can boot into zfs using the same trick that raid (or universal restore) uses: create a hidden small partition to act as the boot volume with minimal kernel extensions (but enough to use zfs) then switch over the / to point to the main disk." -- alblue.  "It'd help for boot loader issues, but not for XNU issues.  XNU still needs to know how to mount it." -- Meklort.
   * Meklort says that we can't use the EFI partition as a springboard.  The helper partition is only there for the bootloader.  It doesn't do anything user mode related.  It essentially copies the kernel, extensions, and system boot plist to a boot loader readable partition.  If the only issue were reading the kernel + extensions, then yes, that'd be an option.  But the issues are that (1) ZFS doesn't auto probe (from what I can tell with my limited testing) and (2) zfs doesn't touch the ioregistry.  It needs to do both in order to support booting correctly.  I believe the best option is for zfs.kext to add a IOMediaBSDClient entry into the ioregistry.
-  * Thus, we can 
+ * triple-kext system
+  * Write two new kexts, where one provides symbols and one provides code.  The two collaborate to discover the desired ZFS root device, and inform zfs.kext of this. 
+{{{
+It looks like if you inject a function into the mountroot hook, it'll work.
+	if (mountroot != NULL) {
+		/*
+		 * used for netboot which follows a different set of rules
+		 */
+ 		error = (*mountroot)();
+ 		return (error);
+	}
+}}}
+And the symbol `ffffff80008c8940 S _mountroot` still exists.  Thus, we'll do this:
+  * create a new kext which injects a function to replace mountroot
+  * add a new kernel command line argument for the root ZFS pool (or a device tree entry), read out that entry, and mount it.  If the bootloader told it to net boot (or if it can't find anything) then it'll use that hook (if it exists) and we can inject it.  
 
 ==Root Filesystem Strategy==
 
@@ -39,7 +53,7 @@ Discussion of the current methods for XNU to load its root filesystem:
     * if not, tries to find an IOMedia entry in the registry with a filesystem type of Apple_HFS to boot from
      * if not, prints "Still waiting for root device", and retries in a loop
 
-There are two common things, other than netbooting
+Other than netbooting, there are two common things between the primary and secondary methods:
  * there must be an entry in the device tree
  * a BSD disk device must exist
 
