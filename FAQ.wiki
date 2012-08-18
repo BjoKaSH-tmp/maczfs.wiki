@@ -84,13 +84,15 @@ So in other words, if you don't have ZFS, then you must do something like the fo
 By the way, while you're at it, when (not if) you eventually find a corrupt bit, you may as well be ready with a method to instantly fix it.
 
 == _*What is the future of MacZFS?*_ ==
+See the [http://code.google.com/p/maczfs/wiki/Roadmap Roadmap].
+
 Development is moving along, although slowly.  At the risk of sounding self-aggrandizing, the primary reason for this pace is that it's a huge project for a niche community, and the second reason is actually *the fact that it's so good and stable*.  Developers are devoutly participating in the mailing list and making periodic releases, but nobody in the world is being forced by pain and suffering to hack or fix it.
 
 Because as far as we know, it absolutely just works.
 
 However, we are *very* enthusiastically accepting any new developers or sponsors.  We will *joyfully* find any appropriate way to collaborate with [http://code.google.com/p/maczfs/wiki/TensComplement Ten's Complement] upon their imminent source code release.
 
-In any case, MacOS's architectural development path has been so stable that the old svn 119 ZFS still loads on MacOS 10.6, and MacZFS 74 loads on MacOS 10.7 beta.  So we expect it to continue to work.
+In any case, MacOS's architectural development path has been so stable that the old svn 119 ZFS still loads on MacOS 10.6, and MacZFS 74 runs on MacOS 10.8.  So we expect it to continue to work.
 
 == _*Does Apple support or interact with MacZFS?*_ ==
 No, we have had no contact from any current Apple employees.  But we would love to hear from past or present Apple employees, on any level!  Good job, guys.  We're kinda fans.
