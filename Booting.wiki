@@ -5,7 +5,7 @@
 = Booting XNU from ZFS =
 ----
 ----
-==Situation report: "very doable".==
+==Situation report: "very do-able".==
 
 This is the feasibility study for project Boot Campus, a consortium of bootable filesystems for a post-HFS+ world.  Featuring ZFS, we'll document the strategies and challenges of booting without HFS+.  We can add ramdisk support for booting FUSE filesystems.  If it becomes bloated, we can call it Hippo Campus.
 
