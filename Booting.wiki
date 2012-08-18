@@ -4,7 +4,7 @@
 
 Well guess what.  This is unresolved.
 
-==Strategy==
+==Boot Loader Strategy==
 
  * boot.efi
   * This has the benefit of being generally noninvasive.  Does it require a Mac, or will it work on a clone?
@@ -39,6 +39,27 @@ Well guess what.  This is unresolved.
   * break when following symlinks
   * break when the target is not the root volume; attempt to do a rename() and fail across filesystems
   * file bugs with Apple and with other vendors
+
+==Root Filesystem Strategy==
+
+Discussion of the methods for XNU to load its root filesystem:
+
+ * primary (preferred)
+  * boot loader locates the root device
+  * boot loader determines a UUID of the filesystem and sets the boot-uuid property in /choosen
+  * XNU reads this and then scans the ioregistry for such a device and mounts it as root
+ * secondary
+  * XNU looks in the device tree to see if a ramdisk was set, by the boot loader
+  * if so, it creates the /dev/md0 device to correspond to the ramdisk, and then acknowledges /dev/md0 as the root
+   * if not, attempt a netboot
+    * if not, tries to find an IOMedia entry in the registry with a filesystem type of Apple_HFS to boot from
+     * if not, prints "Still waiting for root device", and retries in a loop
+
+There are two common things, other than netbooting
+ * there must be an entry in the device tree
+ * a BSD disk device must exist
+
+Presently, MacZFS 74 does neither of those.  So either XNU must be modified to add another boot method, or some kext must be instructed to create a BSD device file.
 
 ==Resources==
  * [https://groups.google.com/d/topic/zfs-macos/wQLUQh2fZ5Y/discussion booting with minimal HFS+ and maximal ZFS (startup/shutdown scripts)]
