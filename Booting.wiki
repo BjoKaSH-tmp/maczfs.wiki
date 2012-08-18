@@ -1,6 +1,6 @@
-#summary Feasibility study for booting from ZFS
+#summary Feasibility study for booting XNU from ZFS
 
-= Booting ZFS =
+= Booting XNU from ZFS =
 
 Well guess what.  This is unresolved but in hot pursuit.
 
