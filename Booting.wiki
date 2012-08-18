@@ -7,7 +7,9 @@
 ----
 ==Situation report: "very do-able".==
 
-This is the feasibility study for project Boot Campus, a consortium of bootable filesystems for a post-HFS+ world.  Featuring ZFS, we'll document the strategies and challenges of booting without HFS+.  Someday, there might be ramdisk support for booting FUSE filesystems.  ut we are presently only targeting kernel space.  If it becomes bloated, we can call it Hippo Campus.
+This is the feasibility study for project Boot Campus, a consortium of bootable filesystems for a post-HFS+ world.  Featuring ZFS, we'll document the strategies and challenges of booting without HFS+.  Someday, there might be ramdisk support for booting FUSE filesystems, but we are presently only targeting kernel space.  If it becomes bloated, we can call it Hippo Campus.
+
+Please inform us of any other kext-based filesystem drivers for XNU.
 
 ----
 ----
