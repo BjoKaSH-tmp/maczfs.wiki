@@ -2,7 +2,7 @@
 
 = Booting ZFS =
 
-Well guess what.  This is unresolved.
+Well guess what.  This is unresolved but in hot pursuit.
 
 ==Boot Loader Strategy==
 
