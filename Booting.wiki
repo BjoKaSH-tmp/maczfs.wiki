@@ -22,11 +22,6 @@ Well guess what.  This is unresolved.
  * boot/root
   * "You can boot into zfs using the same trick that raid (or universal restore) uses: create a hidden small partition to act as the boot volume with minimal kernel extensions (but enough to use zfs) then switch over the / to point to the main disk." -- alblue
 
-==Post-boot==
- * launchd
-  * If not booting from ZFS, then ensure that ZFS starts ASAP in the boot process.  We want to host home directories on ZFS, so it must simply start at some time prior to login, even if just by way of having no automatic login and having the user wait a little bit.  See /System/Library/LaunchDaemons/com.apple.nfsd.plist for an example of the 'keepalive/pathstate' which checks to make sure that the /etc/exports directory is present before starting (And conversely, killing it will stop the service).
-  * Can a directory services plugin force login to wait?
-
 ==Root Filesystem Strategy==
 
 Discussion of the methods for XNU to load its root filesystem:
@@ -60,6 +55,11 @@ Presently, MacZFS 74 does neither of those.  So either XNU must be modified to a
   * break when following symlinks
   * break when the target is not the root volume; attempt to do a rename() and fail across filesystems
   * file bugs with Apple and with other vendors
+
+==Post-boot==
+ * launchd
+  * If not booting from ZFS, then ensure that ZFS starts ASAP in the boot process.  We want to host home directories on ZFS, so it must simply start at some time prior to login, even if just by way of having no automatic login and having the user wait a little bit.  See /System/Library/LaunchDaemons/com.apple.nfsd.plist for an example of the 'keepalive/pathstate' which checks to make sure that the /etc/exports directory is present before starting (And conversely, killing it will stop the service).
+  * Can a directory services plugin force login to wait?
 
 ==Resources==
  * [https://groups.google.com/d/topic/zfs-macos/wQLUQh2fZ5Y/discussion booting with minimal HFS+ and maximal ZFS (startup/shutdown scripts)]
