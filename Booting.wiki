@@ -2,7 +2,7 @@
 
 = Booting XNU from ZFS =
 
-Well guess what.  This is unresolved but in hot pursuit.
+Situation report: "very doable".
 
 ==Boot Loader Strategy==
 
