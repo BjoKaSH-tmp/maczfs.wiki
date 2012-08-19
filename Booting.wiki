@@ -42,7 +42,7 @@ Discussion of the current methods for XNU to load its root filesystem:
 
  * primary (preferred)
   * boot loader locates the root device
-  * boot loader determines a UUID of the filesystem and sets the boot-uuid property in /choosen
+  * boot loader determines a UUID of the filesystem and sets the boot-uuid property in /chosen
   * XNU reads this and then scans the ioregistry for such a device and mounts it as root
  * secondary
   * XNU looks in the device tree to see if a ramdisk was set, by the boot loader
