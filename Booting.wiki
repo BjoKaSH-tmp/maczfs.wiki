@@ -33,7 +33,7 @@ Please inform us of any other kext-based filesystem drivers for XNU.
   * "You can boot into zfs using the same trick that raid (or universal restore) uses: create a hidden small partition to act as the boot volume with minimal kernel extensions (but enough to use zfs) then switch over the / to point to the main disk." -- alblue.  "It'd help for boot loader issues, but not for XNU issues.  XNU still needs to know how to mount it." -- Meklort.
   * Write a new kext to discover and enumerate the root device, and inform zfs.kext, which is the chosen strategy as listed below.
   * unionfs
-   * Once we fix a kernel panic in unionfs, we'll be able to implement something not entirely unlike Linux's root pivot functionality.  Then, we can involve userspace, and thus boot from FUSE.
+   * Once we fix a kernel panic in the unionfs portion of XNU's VFS code, we'll be able to implement something not entirely unlike Linux's root pivot functionality.  Then, we can involve userspace, and thus boot from FUSE.  Because this is a bug in XNU's VFS, it can't be patched via a kext, and it must be patched via direct source code in XNU or via the realtime XNU patcher function of the Chameleon boot loader.  So it will only work on a stock Macintosh system once the boot loader is replaced, which is not terribly invasive.
 
 ----
 ----
