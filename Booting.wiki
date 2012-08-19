@@ -57,8 +57,8 @@ Other than netbooting, there are two common things between the primary and secon
 
 Presently, MacZFS 74 does neither of those.  So either XNU must be modified to add another boot method, or some kext must be instructed to create a BSD device file.  Then, zfs.kext must then probe any BSD devices and inform XNU which ones are ZFS volumes.  We'd prefer not to hack the kernel, so here is the latter option.
 
- * triple-kext system
-  * Write two new kexts, where one provides symbols and one provides code.  The two collaborate to discover the desired ZFS root device, and inform zfs.kext of this.  It looks like if you inject a function into the mountroot hook, it'll work.  zfsroot.kext hooks into mountroot, reads some kernel arguments, and tells zfs.kext to mount a volume to `/`.
+ * dual-kext system
+  * Write one new kext called ZFSRoot.cpp -- two at first, for testing purposes, where one provides symbols and one provides code -- and lightly modify the existing zfs.kext.  ZFSRoot.cpp serves to discover the desired ZFS root device, and to inform zfs.kext of this.  It looks like if you inject a function into the mountroot hook, it'll work.  zfsroot.kext hooks into mountroot, reads some kernel arguments, and tells zfs.kext to mount a volume to `/`.
 {{{
 	if (mountroot != NULL) {
 		/*
