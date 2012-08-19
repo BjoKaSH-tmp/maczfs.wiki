@@ -31,7 +31,9 @@ Please inform us of any other kext-based filesystem drivers for XNU.
   * install grub as an EFI target, and then boot ZFS from that
  * *boot/root*
   * "You can boot into zfs using the same trick that raid (or universal restore) uses: create a hidden small partition to act as the boot volume with minimal kernel extensions (but enough to use zfs) then switch over the / to point to the main disk." -- alblue.  "It'd help for boot loader issues, but not for XNU issues.  XNU still needs to know how to mount it." -- Meklort.
-  * Meklort says that we can't use the EFI partition as a springboard.  The helper partition is only there for the bootloader.  It doesn't do anything user mode related.  It essentially copies the kernel, extensions, and system boot plist to a boot loader readable partition.  If the only issue were reading the kernel + extensions, then yes, that'd be an option.  But the issues are that (1) ZFS doesn't auto probe (from what I can tell with my limited testing) and (2) zfs doesn't touch the ioregistry.  It needs to do both in order to support booting correctly.  I believe the best option is for zfs.kext to add a IOMediaBSDClient entry into the ioregistry.
+  * Write a new kext to discover and enumerate the root device, and inform zfs.kext, which is the chosen strategy as listed below.
+  * unionfs
+   * Once we fix a kernel panic in unionfs, we'll be able to implement root pivot functionality, akin to Linux's.
 
 ----
 ----
