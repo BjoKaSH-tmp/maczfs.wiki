@@ -85,7 +85,7 @@ Notes:  [http://netbook-installer.googlecode.com/svn-history/r111/trunk/Postboot
 ==Challenges==
 ----
 ----
- * [https://blogs.oracle.com/jimlaurent/entry/faq_using_zfs_for_swap ZFS itself does not support hosting swap until a later revision of ZFS is achieved.]  The problem with swap on a Copy-on-Write filesystem is that actually writing to swap may require additional kernel memory to be allocated (since you can't just overwrite an existing sector); since memory pressure is the reason you're swapping in the first place, that can obviously be problematic.  We can definitely host it on a separate HFS+ partition, by editing the path in /etc/rc.common.  And we can just do without swap.
+ * [https://blogs.oracle.com/jimlaurent/entry/faq_using_zfs_for_swap ZFS itself does not support hosting swap until a later revision of ZFS is achieved.]  The problem with swap on a Copy-on-Write filesystem is that actually writing to swap may require additional kernel memory to be allocated (since you can't just overwrite an existing sector); since memory pressure is the reason you're swapping in the first place, that can obviously be problematic.  We can definitely host it on a separate HFS+ partition, by editing the path in /etc/rc.netboot.  Or we can just do without swap.
  * case insensitivity
   * Does the OS itself require case insensitivity?  I don't think so.  I think it's just a problem with apps and app resources, which can be hosted on a DMG with HFS+.
   * relocate things via symlink trees, using this:
