@@ -72,7 +72,7 @@ And the symbol `ffffff80008c8940 S _mountroot` still exists.  Thus, we'll do thi
   * create a new kext which injects a function to replace mountroot
   * add a new kernel command line argument for the root ZFS pool (or a device tree entry), read out that entry, and mount it.  If the bootloader told it to net boot (or if it can't find anything) then it'll use that hook (if it exists) and we can inject it.
 
-Notes:  One of these kexts is already mostly complete, in the form of the [http://prasys.info/2010/10/nawcom-modcd-v0-3-is-out/ ModCD] by Nawcom and Meklort.  Meklort would consider the unionfs option, kinda like Linux's pivot root.  Include a small /dev/md0 ramdisk, use that to mount and bypass the 60-second delay, then umount it, and remount root.  A really ugly hack.  IOFindBSDRoot doesn't actually mount root; it just finds it.  So if we can tell it to find one that exists, then switch it out later for ZFS, we're good.
+Notes:  [http://netbook-installer.googlecode.com/svn-history/r111/trunk/PostbootMounter/ One of these kexts is already mostly complete], in the form of the [http://prasys.info/2010/10/nawcom-modcd-v0-3-is-out/ ModCD] by Nawcom and Meklort.  Meklort would consider the unionfs option, kinda like Linux's pivot root.  Include a small /dev/md0 ramdisk, use that to mount and bypass the 60-second delay, then umount it, and remount root.  A really ugly hack.  IOFindBSDRoot doesn't actually mount root; it just finds it.  So if we can tell it to find one that exists, then switch it out later for ZFS, we're good.
 
 ----
 ----
