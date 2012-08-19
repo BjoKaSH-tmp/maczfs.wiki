@@ -44,7 +44,7 @@ Please inform us of any other kext-based filesystem drivers for XNU.
 ----
 This segment was completed by Meklort on the first day, in part due to his previously work on the [http://prasys.info/2010/10/nawcom-modcd-v0-3-is-out/ ModCD] project.
 
-Discussion of the current methods for XNU to load its root filesystem:
+As a precursor, for the reader's information, here's a discussion of the current methods by which XNU actually loads its root filesystem.
 
  * primary (preferred)
   * boot loader locates the root device
