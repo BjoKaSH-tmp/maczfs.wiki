@@ -5,7 +5,7 @@
 = Booting XNU from ZFS =
 ----
 ----
-==Situation report: "very do-able".==
+==Situation report: "very do-able", and about half done.==
 
 [http://i.imgur.com/NhzTY.jpg Screenshot]
 
