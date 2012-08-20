@@ -18,7 +18,7 @@ This document is a dumping ground for ideas, both big and small, both fantastica
   * zpool_ashift binary.
   * Boot scripts.  Appropriately attributed/copywrited.
  * Create an automated method of hosting Time Machine backups on ZFS (non-HFS+)
- * Note how to enable Spotlight support of Netatalk volumes
+ * Note how to enable Spotlight and [http://netatalk.sourceforge.net/3.0/htmldocs/upgrade.html#id4282732 AppleDouble] support of Netatalk volumes
  * Utilize github as a search engine.  Create a stub project on github.org which redirects people to maczfs.org and Google Code.  Possibly update the github repository in tandem, but don't do direct work there.
  * Web site relaunch as maczfs.org
   * Create a more official and approachable face for new users, casual readers, and the press
