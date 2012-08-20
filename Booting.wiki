@@ -5,7 +5,9 @@
 = Booting XNU from ZFS =
 ----
 ----
-==Situation report: "very do-able", and about half done.==
+==Situation report: "very do-able", and mostly done.==
+
+[https://groups.google.com/d/msg/zfs-macos/r754hewYsPs/f7q8QkxkE14J Current executive summary]
 
 [http://i.imgur.com/NhzTY.jpg Screenshot]
 
