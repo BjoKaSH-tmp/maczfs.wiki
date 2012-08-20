@@ -1,11 +1,11 @@
-#summary Feasibility study for booting XNU from ZFS
+#summary Feasibility study for booting XNU from non-HFS
 
 ----
 ----
-= Booting XNU from ZFS =
+= Booting XNU from non-HFS =
 ----
 ----
-==Situation report: "very do-able", and mostly done.==
+==Situation report: "very do-able" -- non-HFS is virtually done -- ZFS is mostly done==
 
 [https://groups.google.com/d/msg/zfs-macos/r754hewYsPs/f7q8QkxkE14J Current executive summary]
 
