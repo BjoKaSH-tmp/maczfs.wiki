@@ -15,7 +15,7 @@ Please help to complete this file, by commenting below or on the email list.
  * [https://github.com/pinkvelociraptor/ Noël Dellofano], software engineer
  * who else?
 
-==Contributors to the public MacZFS project (or, "here's to the crazy ones")==
+==Contributors to the MacZFS community project (or, "here's to the crazy ones")==
 
  * [https://plus.google.com/105229686595945792364/posts Dustin Sallings]: community pioneer, software engineer
  * [https://twitter.com/jasonrm Jason R. McNeil]: community pioneer, software engineer
