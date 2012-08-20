@@ -106,4 +106,4 @@ Notes:  [http://netbook-installer.googlecode.com/svn-history/r111/trunk/Postboot
  * [https://groups.google.com/d/topic/zfs-macos/x4ym1z3QbCI/discussion booting from ZFS]
  * [http://www.insanelymac.com/forum/index.php?showtopic=189079 GRUB2 as the only boot loader: it's possible!]
  * [http://prasys.info/2010/10/nawcom-modcd-v0-3-is-out/ ModCD] by Nawcom and Meklort
- * [http://sourceforge.net/apps/mediawiki/tianocore/index.php?title=OVMF_FAQ]OVMF: Open Virtual Machine Firmware], a project to enable support for UEFI within Virtual Machines.
+ * [http://sourceforge.net/apps/mediawiki/tianocore/index.php?title=OVMF_FAQ OVMF: Open Virtual Machine Firmware], a project to enable support for UEFI within Virtual Machines.
