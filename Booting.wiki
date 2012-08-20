@@ -65,15 +65,7 @@ Presently, MacZFS 74 does neither of those.  So either XNU must be modified to a
 
  * dual-kext system
   * Write one new kext called ZFSRoot.cpp -- two at first, for testing purposes, where one provides symbols and one provides code -- and lightly modify the existing zfs.kext.  ZFSRoot.cpp serves to discover the desired ZFS root device, and to inform zfs.kext of this.  It looks like if you inject a function into the mountroot hook, it'll work.  zfsroot.kext hooks into mountroot, reads some kernel arguments, and tells zfs.kext to mount a volume to `/`.
-{{{
-	if (mountroot != NULL) {
-		/*
-		 * used for netboot which follows a different set of rules
-		 */
- 		error = (*mountroot)();
- 		return (error);
-	}
-}}}
+
 And the symbol `ffffff80008c8940 S _mountroot` still exists.  Thus, we'll do this:
   * create a new kext which injects a function to replace mountroot
   * add a new kernel command line argument for the root ZFS pool (or a device tree entry), read out that entry, and mount it.  If the bootloader told it to net boot (or if it can't find anything) then it'll use that hook (if it exists) and we can inject it.
