@@ -191,7 +191,7 @@ This also applies when comparing MacZFS to FreeBSD, ZFSonLinux, and probably ZFS
 
 Here's the list of [http://hub.opensolaris.org/bin/view/Community+Group+zfs/ all zpool versions on any platform].
 
-If you have to ask whether you need any of that, then the answer is probably *no*.  For the rest of you, you almost certainly don't absolutely require it, at least not on your Mac OS system.  You can still make a totally reliable and fast system with dozens of hard drives using the same strategies which most of the world's ZFS users still use anyway.  As with ZFS standard practice, you can scale by striping your raidz1/2 vdevs.  And you can make sparse bundles containing HFS+, for your case insensitivity.
+If you have to ask whether you need any of that, then the answer is probably *no*.  For the rest of you, you almost certainly don't absolutely require it, at least not on your Mac OS system.  You can still make a totally reliable and fast system with dozens of hard drives using the same strategies which most of the world's ZFS users still use anyway.  As with ZFS standard practice, you can scale by striping your raidz1/2 vdevs, or separating your ZIL device.  And you can make sparse bundles containing HFS+, for your case insensitivity.
 
 == _*How does MacZFS compare to Apple's 10a286 beta release?*_ ==
 Apple obviously had done some amazing work, and we thank them for the partial source code release (not all of which we have incorporated into MacZFS), but that release is not to be put into use.  Please take a look at [http://maczfs.googlecode.com/files/zfs-10a286-cddl.tar.bz2 the 10a286 source code] which Apple released.
