@@ -49,7 +49,7 @@ Supported systems include any combination of MacOS 10.5/10.6/10.7 or [http://pur
 Please install MacZFS on Mac OS 10.8 according to the [http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_install_MacZFS_manually? manual instructions], run the [http://code.google.com/p/maczfs/issues/detail?id=14&q=ztest burn-in software], and report your findings to the mailing list.  Thanks!
 
 == _*How do I install MacZFS manually?*_ ==
-This is how to manually install MacZFS, such as on a target which isn't known by the Installer package.  Get the latest stable .pkg file.  Assuming ~/tmp does not exist, do this:
+This is how to manually install MacZFS, such as on a target which isn't known by the Installer package.  Mainly, Mac OS 10.8 or PureDarwin.  Get the latest stable .pkg file.  Assuming ~/tmp does not exist, do this:
 
 {{{
 pkgutil --expand MacZFS-74.1.0.pkg ~/tmp
