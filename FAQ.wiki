@@ -338,7 +338,11 @@ Yes, although it's impossible to count the users of free software.  They range f
 We have lots of users, including primary MacZFS developers, who have a single-drive laptop partitioned as HFS+ for booting and ZFS for data.  No problem.  The total failure of an entire hard drive is not necessarily one's greatest concern.  Silent data corruption, also known as "bit rot", is everpresent.  ZFS protects against that whether you have a lot of files, or DMGs/sparsebundles/clones.  And ZFS can give you some single-drive redundancy anyway by [https://blogs.oracle.com/relling/entry/zfs_copies_and_data_protection making copies].
 
 == _*Does ZFS run on iOS?*_ ==
-Here is [http://www.macworld.com/article/156796/2011/01/2011_predictions.html an older article] with speculation and here's [http://www.imore.com/2012/02/03/zfs-references-latest-ios-51-beta/ a newer article] with an unsubstantiated claim that it has arrived in iOS 5.1 beta, although that may actually be an unreleased internal-only experimental build.  iOS is essentially an embedded MacOS, and it would take about the same effort to port.  iOS is based on case-sensitive HFS+.  As a side note, NEC has created an embedded ZFS for ARM, mentioned [http://mail.opensolaris.org/pipermail/osarm-dev/2009-June/000068.html here]
+Here is [http://www.macworld.com/article/156796/2011/01/2011_predictions.html an older article] with speculation and here's [http://www.imore.com/2012/02/03/zfs-references-latest-ios-51-beta/ a newer article] with an unsubstantiated claim that it has arrived in iOS 5.1 beta, although that may actually be an unreleased internal-only experimental build.  iOS is essentially an embedded MacOS, and we would hope that it would not take much more effort to port it.  However, Apple strips out all ARM code from their iOS source code releases, and the iOS kernel is non-modular.  So there is no support for loadable kexts.  It seems that the public is out of luck, unless we port iOS back to the iPhone.
+
+It is interesting trivia that iOS is based on case-sensitive HFS+.
+
+As a side note, NEC has created an embedded ZFS for ARM, mentioned [http://mail.opensolaris.org/pipermail/osarm-dev/2009-June/000068.html here]
 
 == _*How else can I monitor the health of my system?*_ ==
 Try these apps.  Note that some are even free software (GPL, etc)!  These are unrelated to MacZFS, and are not officially endorsed by this project.
