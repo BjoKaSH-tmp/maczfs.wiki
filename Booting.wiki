@@ -1,4 +1,4 @@
-#summary Feasibility study for booting XNU from non-HFS
+#summary Project Boot Campus: A feasibility study for booting XNU from non-HFS
 
 ----
 ----
