@@ -132,7 +132,7 @@ See [http://hub.opensolaris.org/bin/view/Community+Group+zfs/basics an old movie
 Please see our suggested [http://code.google.com/p/maczfs/issues/detail?id=14 quality assurance methods].
 
 == _*Is there a GUI with which to manage MacZFS?*_ ==
-Not officially, but we need someone to see if [http://zfsguru.com/download ZFSGuru's web-based GUI] works on MacOS!  Here is the [http://forums.freebsd.org/showthread.php?t=14904 feature list with screenshots].
+Not officially, but we need someone to see if [http://zfsguru.com/ ZFSGuru's web-based GUI] works on MacOS!  Here is [http://forums.freebsd.org/showthread.php?t=14904 one of their old announcements].
 
 == _*Can it fill and empty the Trash in the normal Mac way?*_ ==
 Yes!
