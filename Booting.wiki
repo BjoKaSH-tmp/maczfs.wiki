@@ -1,8 +1,8 @@
-#summary Project Boot Campus: A feasibility study for booting XNU from non-HFS
+#summary Project Root Camp: A feasibility study for booting XNU from non-HFS
 
 ----
 ----
-= Project Boot Campus =
+= Project Root Camp =
 ==Booting XNU from non-HFS==
 ----
 ----
@@ -14,9 +14,9 @@
 
 [https://github.com/meklort/xnu-fsroot Source code]
 
-This is the feasibility study for project Boot Campus, a consortium of bootable filesystems for a post-HFS+ world.  Featuring ZFS, we'll document the strategies and challenges of booting without HFS+.  Someday, there might be ramdisk support for booting FUSE filesystems, but we are presently only targeting kernel space.  If it becomes bloated, we can call it Hippo Campus.
+This is the feasibility study for project Root Camp, a consortium of bootable filesystems for a post-HFS+ world.  Featuring ZFS, we'll document the strategies and challenges of booting without HFS+.  Someday, there might be ramdisk support for booting FUSE filesystems, but we are presently only targeting kernel space.  If it becomes bloated, we can call it Hippo Campus.
 
-Boot Campus is almost functional, and doesn't yet have any candidates other than ZFS.  Please inform us of any other kext-based filesystem drivers for XNU, which have free source code.
+Root Camp is almost functional, and doesn't yet have any candidates other than ZFS.  Please inform us of any other kext-based filesystem drivers for XNU, which have free source code.
 
 ----
 ----
