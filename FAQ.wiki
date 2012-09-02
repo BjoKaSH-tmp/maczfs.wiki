@@ -40,7 +40,7 @@
  * [http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_move_data_from_one_zpool_to_another? How do I move data from one zpool to another?]
 
 == _*Where do I get MacZFS and how do I install it?*_ ==
-MacZFS 74.1 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to follow our [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide] to partition your drives, make a zpool, and use ZFS.
+MacZFS 74.2 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to follow our [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide] to partition your drives, make a zpool, and use ZFS.
 
 == _*On what systems does MacZFS run?*_ ==
 Supported systems include any combination of MacOS 10.5/10.6/10.7 or [http://puredarwin.org PureDarwin], PowerPC or Intel, 32-bit or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode, with 512 MB of RAM.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode and at least 1 or 2 GB of RAM are recommended on any ZFS platform.  MacZFS is [http://www.puredarwin.org/developers/macports/purity pure by PureDarwin's standards].
@@ -51,7 +51,7 @@ Please install MacZFS on Mac OS 10.8 according to the [http://code.google.com/p/
 This is how to manually install MacZFS, such as on a target which isn't known by the Installer package.  Mainly, Mac OS 10.8 or PureDarwin.  Get the latest stable .pkg file.  Assuming ~/tmp does not exist, do this:
 
 {{{
-pkgutil --expand MacZFS-74.1.0.pkg ~/tmp
+pkgutil --expand MacZFS-74.2.0.pkg ~/tmp
 cd /
 sudo tar zxvf ~/tmp/zfs106.pkg/Payload
 }}}
@@ -63,7 +63,7 @@ lsbom ~/tmp/zfs106.pkg/Bom
 }}}
 
 == _*How stable is MacZFS?  Can I totally trust it?*_ ==
-First and foremost, MacZFS is ZFS.  MacZFS 74.1 is a stable release based on Oracle's stable onnv_74.  It is from a timeframe where ZFS was already almost ten years mature, in massively widespread and large-scale enterprise usage, and was already several years beyond virtually any other storage platform in the world.  Its zpool version 8 is about a year or two behind the mainstream free release found in [http://openindiana.org/ OpenIndiana], but is nevertheless a highly venerable, stable, widely tested, and mature product.
+First and foremost, MacZFS is ZFS.  MacZFS 74.2 is a stable release based on Oracle's stable onnv_74.  It is from a timeframe where ZFS was already almost ten years mature, in massively widespread and large-scale enterprise usage, and was already several years beyond virtually any other storage platform in the world.  Its zpool version 8 is about a year or two behind the mainstream free release found in [http://openindiana.org/ OpenIndiana], but is nevertheless a highly venerable, stable, widely tested, and mature product.
 
 MacZFS is ZFS.  Kernel panics are truly rare, and are unheard of for most users.  If your system crashes, you can be sure that all of your data will still be there.  There have been no reported cases of data loss using any implementation of ZFS on MacOS in recent history.  That history spans years, if ever.
 
@@ -147,7 +147,7 @@ No!
 You should [http://code.google.com/p/maczfs/wiki/Uninstalling completely uninstall it], reboot, and then install the latest stable package.  If you had created a zpool with a zpool version higher than that which is supported by the stable release, then you must either destroy and recreate that zpool, or you must use the development MacZFS to create an additional and backward-compatible zpool on another partition using {{{zpool create -o version=8 penitentpool}}} and possibly {{{zfs create -o version=2 penitentpool/filesystem}}} and then copy your data.
 
 == _*What software versions and features does MacZFS support?*_ ==
-MacZFS 74.1 is the current stable release, based on Oracle's {{{onnv_74}}}, providing zpool version 8 and zfs version 2.  This supports hot spares, raidz2/mirror/stripe, gzip compression, block duplication, separate ZIL devices, and every bit of bit-for-bit data integrity guarantee that ZFS ever provided.  Zpool version 8 is a highly venerable and mature codebase which provides all functionality and integrity that are absolutely essential.
+MacZFS 74.2 is the current stable release, based on Oracle's {{{onnv_74}}}, providing zpool version 8 and zfs version 2.  This supports hot spares, raidz2/mirror/stripe, gzip compression, block duplication, separate ZIL devices, and every bit of bit-for-bit data integrity guarantee that ZFS ever provided.  Zpool version 8 is a highly venerable and mature codebase which provides all functionality and integrity that are absolutely essential.
 {{{
 $ zpool upgrade -v
 This system is currently running ZFS pool version 8.
