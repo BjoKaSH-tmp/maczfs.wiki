@@ -357,7 +357,8 @@ Try these apps.  Note that some are even free software (GPL, etc)!  These are un
  * [https://github.com/kasbert/OS-X-SAT-SMART-Driver/blob/master/SATSMARTDriver-0.5.dmg SATSMARTDriver] is a kext which may further enhance SMART reporting.
  * [http://www.ragingmenace.com/software/menumeters/ MenuMeters] is completely awesome, and completely free, for monitoring many aspects of your system's health and performance at a glance.
  * [http://www.bresink.com/osx/TemperatureMonitor.html TemperatureMonitor] is freeware for monitoring your system temperatures in your menu bar.
- * There are other proprietary data integrity tools which report SMART, and can test other aspects of your system.  They usually focus mostly on fixing HFS+'s problems.  This includes TechTool.  There's another on
+ * There are other proprietary data integrity tools which report SMART, and can test other aspects of your system.  They usually focus mostly on fixing HFS+'s problems.  This includes TechTool.
+ * [http://osxdaily.com/2011/04/22/monitor-mac-os-x-filesystem-usage-access-with-opensnoop/ Opensnoop] Monitors Mac OS X Filesystem Usage & Access 
 
 == _*How do I move data from one zpool to another?*_ ==
 MacZFS has some cosmetic limitations with `zfs send`, so please see [http://alblue.bandlem.com/2010/11/moving-data-from-one-zfs-pool-to.html this howto by MacZFS engineer, Alex Blewitt].
