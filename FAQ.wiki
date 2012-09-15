@@ -244,10 +244,11 @@ Here are tentative workarounds as [http://groups.google.com/group/zfs-macos/brow
 
 Here's a fairly comprehensive set of experimental scripts, to be unpacked as root in your root filesystem: 
 
+http://code.google.com/p/maczfs/downloads/list
+
 {{{
-wget http://smuckola.org/etc/maczfs_launchd_scripts.tar.bz2
 cd /
-sudo tar jxvf ~/maczfs_launchd_scripts.tar.bz2
+sudo tar jxvf ~/maczfs_launchd_scripts*.tar.bz2
 }}}
 
 They've been in longstanding use on a couple of systems, but please report your experience to the mailing list.  Here's a simpler set of scripts, if it helps anyone to understand things better.
