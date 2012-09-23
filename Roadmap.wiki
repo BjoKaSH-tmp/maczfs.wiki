@@ -24,11 +24,12 @@ Overall goals:
  * Recruit more developers.
  * Improve the Mac OS porting layer
  * Reexamine the upstream code for potentially improved portability, and reevaluate sourcing FreeBSD, ZFS-FUSE, and ZFSonLinux instead of just Solaris.
- * bugs are blocking onnv_77 (segfault at dataset mount time).  ETA of a few tens of person-hours.
+ * bugs are blocking onnv_77 (segfault at dataset mount time).
  * onnv_77 unblocks the port of libzpool
  * libzpool unblocks zdb and ztest
  * ...
  * PROGRESS!
+ * [https://github.com/zfsonlinux/zfs/issues/898#issuecomment-8175683 Merge platform-independent code into ZFSonLinux], starting with the build system
 
 We're starting with deciding how to define a roadmap.  The accepted course is to progressively synchronize upstream until MacZFS reaches the current upstream code, as opposed to starting over with the current upstream ZFS code, as is explained below.  The present stable release is based on onnv_74, and the next goal is onnv_77, and so on.  A wild guess would then be 94 or 96.
 
@@ -73,6 +74,8 @@ right.
 Once libzpool is again working, FUSE might become an option again."
 }}}
  -- Bjoern
+
+Meklort has begun the process of learning how to port FreeBSD's ZFS to Mac OS.
 
 ----
 == Questions ==
