@@ -3,6 +3,7 @@
 
 ==Prerequisites==
 
+Decide your storage strategy.  Decide whether you need to back up your data, because this entire procedure is inherently destructive.  ZFS is not HFS+, and HFS+ cannot be converted into ZFS.  HFS+ can be destroyed, and ZFS can be created in its place.  Or a blank drive or partition can have ZFS added to it.  Or an existing drive's HFS+ can be nondestructively shrunk, in order to create a new blank partition suitable for ZFS.
 [http://code.google.com/p/maczfs/downloads/list Acquire the latest stable copy of MacZFS] and Mac OS 10.5 or higher.  That's all you need in order to start, and you can uninstall MacZFS without a trace at any time.  [http://code.google.com/p/maczfs/wiki/FAQ#What_should_I_do_with_4k_(Advanced_Format)_hard_drives? Read this about 4k drives.]  Developers may go on to the [http://code.google.com/p/maczfs/wiki/DevelopmentOverview Development Overview].
 
 [http://code.google.com/p/maczfs/wiki/USB Be aware of issues inherent in USB] and avoid it wherever possible, or be careful.
