@@ -9,6 +9,7 @@
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Introduction Introduction]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Present_Assumptions Present Assumptions]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Questions Questions]
+ * [http://code.google.com/p/maczfs/w/edit.do#Booting_ZFS Booting ZFS]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Porting_to_FUSE Porting to FUSE]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Developer_Outreach Developer Outreach]
  * [http://code.google.com/p/maczfs/wiki/Roadmap#Building_and_Packaging Building and Packaging]
@@ -85,6 +86,11 @@ Meklort has begun the process of learning how to port FreeBSD's ZFS to Mac OS, a
  * Are the XNU portability assumptions still completely valid?
  * Have the FreeBSD and ZFSonLinux porting procedures varied significantly since MacZFS maintainers last examined them?  Is there a new porting layer, or any other portability improvements in code or in technique which we can benefit from?
  * Were there major changes in OpenSolaris in the time since onnv_74, which would mean that we'd hit major roadblocks if we continue the iterative approach instead of starting over with FreeBSD?  Pavel, the main guy who ported ZFS to FreeBSD, thinks so.
+
+----
+== Booting ZFS ==
+----
+ * See [http://code.google.com/p/maczfs/wiki/Booting Project Root Camp]
 
 ----
 == Developer Outreach ==
