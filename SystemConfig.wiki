@@ -30,4 +30,6 @@ Yeah, ShadowX (from IRC) was intrepid enough to try to salvage a first generatio
 
 Note that many enclosures which end up bad, may be bad due only to the power supply.
 
+3TB USB drives can be completely nonfunctional in ZFS, even if they work with HFS+.
+
 Also, [USB USB]!
