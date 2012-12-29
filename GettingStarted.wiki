@@ -4,6 +4,7 @@
 ==For Developers==
 
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview Developer Overview]
+ * Developers and serious users should see the [http://code.google.com/p/maczfs/w/list rest of the wiki].
 
 ==Prerequisites==
 
