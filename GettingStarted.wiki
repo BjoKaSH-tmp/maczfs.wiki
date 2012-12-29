@@ -1,6 +1,10 @@
 #labels Featured
 = Getting Started =
 
+==For Developers==
+
+ * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview Developer Overview]
+
 ==Prerequisites==
 
  * Decide your storage strategy.  Decide whether you need to back up your data, because this entire procedure is inherently destructive.  ZFS is not HFS+; and, HFS+ cannot be literally, directly converted into ZFS.  However, HFS+ can be destroyed or shrunk, and ZFS can be created in its place.  An existing drive's HFS+ can be nondestructively shrunk, in order to create a new blank partition suitable for ZFS.  Or a blank drive or partition can have ZFS added to it.
