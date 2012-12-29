@@ -1,4 +1,4 @@
-#summary MacZFS Development Overview
+#summary MacZFS Developer Overview
 
 ----
 ----
