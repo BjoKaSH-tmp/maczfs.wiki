@@ -1,16 +1,18 @@
 #summary Ten's Complement, GreenBytes, and MacZFS
 #labels Featured
 
-= The other ZFS on OSX =
+= The Other ZFS on OSX =
 
 Don Brady, formerly of a twenty year tenure of software engineering at Apple, started [http://tenscomplement.com/ a company] to provide Z410, a commercially supported version of ZFS technology for Mac OS.
 
 Don's prior work at Apple had repeatedly redefined Apple's storage strategy.  He was on the original HFS+ team in the 1990s, and later was one of two intrepid and visionary originators of the skunkworks port of ZFS to Mac OS.  His work at Apple was the spiritual progenitor of the MacZFS project, which may not otherwise have exist as we know it for quite some time.
 
-Ten's Complement originally described itself as "an open source company", promising many times in public (Twitter, etc) to publish all of the source code of the product.  He claimed to have been working closely with the Illumos community, while he decided how to handle the specific licensing terms of their impending code release.  As the very existence of all competing efforts would naturally be inherently called into severe question, the optimism behind this corporate free software champion was enough to stop the already-slow development of MacZFS.
+Ten's Complement originally described itself as "an open source company", promising many times in public (Twitter, etc) to publish all of the source code of the product.  He claimed to have been working closely with the Illumos community, while he decided how to handle the specific licensing terms of their impending code release.  [http://arstechnica.com/apple/news/2011/03/how-zfs-is-slowly-making-its-way-to-mac-os-x.ars Here is a detailed Ars Technica article] about the company, interviewing Don, and mentioning MacZFS at the end.
 
-The company made its first external release in March, 2011, as a limited public beta.  Then, they were purchased by GreenBytes.  The concept of an open source culture vanished with their inexplicably unceremonious source code dump on a forum, in response to one (of many) user's requests.
+As the very existence of all competing efforts would naturally be inherently called into severe question, the optimism behind this corporate free software champion was enough to stop the already-slow development of MacZFS.
 
-[https://groups.google.com/d/msg/zfs-macos/WJ3JFIIchfQ/X4VNXdZWTw4J Read here] the MacZFS team's analysis of GreenBytes's source code dump, which follows the letter but defies the spirit of free software.  If this situation was ever to change, of course the MacZFS community would gladly take up collaborative efforts.  In the meantime, we have resumed development with new ambitions.
+The company made its first external release in March, 2011, as a limited public beta.
 
-[http://arstechnica.com/apple/news/2011/03/how-zfs-is-slowly-making-its-way-to-mac-os-x.ars Here is a detailed Ars Technica article] about the company, interviewing Don, and mentioning MacZFS at the end.
+Then, they were purchased by GreenBytes.  The concept of an open source culture vanished with their inexplicably unceremonious source code dump on a forum, in response to one (of many) user's requests.  [https://groups.google.com/d/msg/zfs-macos/WJ3JFIIchfQ/X4VNXdZWTw4J Read here] the MacZFS team's analysis of GreenBytes's source code dump, which follows the letter but defies the spirit of free software.  Their released product has taken the free ZFS and made it decidedly non-free, and has deliberately disabled its functionality according to their idea (explicitly stated on their web site) of how users should behave and how free software should be productized, commercially tiered, and monetized.
+
+If the source code situation was ever to change, of course the MacZFS community would gladly take up collaborative efforts.  In the meantime, the MacZFS team has made new recruits and has resumed development with new ambitions.
