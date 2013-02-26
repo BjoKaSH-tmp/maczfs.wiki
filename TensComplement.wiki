@@ -11,7 +11,7 @@ Ten's Complement originally described itself as "an open source company", promis
 
 As the very existence of any competing effort would naturally be called into severe question, the optimism behind this corporate free software champion was enough to stop the already-slow development of MacZFS.
 
-The company made its first external release in March, 2011, as a limited public beta.  The source code to these betas was offered by its documentation, requested by recipients, and was apparently never issued to anyone.  Those requests are still outstanding today.
+The company made its first external release in March, 2011, as a limited public beta.  The source code to these betas was offered by its documentation as per the requirements of the CDDL, requested by recipients, but was apparently never issued to anyone.  Those requests are still outstanding today.
 
 Then, they were purchased by GreenBytes, and the Z410 product was renamed to ZEVO.  The concept of an open source culture vanished with their inexplicably unceremonious source code dump on a forum, in response to one (of many) user's requests.  [https://groups.google.com/d/msg/zfs-macos/WJ3JFIIchfQ/X4VNXdZWTw4J Read here] the MacZFS team's analysis of GreenBytes's source code dump, which follows the letter but defies the spirit of free software.  Their released product has taken the free ZFS and made it decidedly non-free, and has deliberately disabled its functionality according to their idea (explicitly stated on their web site) of how users and their systems should behave and how free software should be productized, commercially tiered, and monetized.
 
