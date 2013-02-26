@@ -1,11 +1,11 @@
-#summary Ten's Complement and MacZFS
+#summary Ten's Complement, GreenBytes, and MacZFS
 #labels Featured
 
 = The other ZFS on OSX =
 
-Don Brady, formerly of a twenty year tenure of software engineering at Apple, started [http://tenscomplement.com/ a company] to provide a commercially supported version of the latest free ZFS for Mac OS.
+Don Brady, formerly of a twenty year tenure of software engineering at Apple, started [http://tenscomplement.com/ a company] to provide Z410, a commercially supported version of ZFS technology for Mac OS.
 
-Don's work at Apple had repeatedly redefined Apple's storage strategy.  He was on the original HFS+ team in the 1990s, and later was one of two intrepid and visionary originators of the skunkworks port of ZFS to Mac OS.  His work at Apple was the spiritual progenitor of the MacZFS project, which may not otherwise exist as we know it.
+Don's prior work at Apple had repeatedly redefined Apple's storage strategy.  He was on the original HFS+ team in the 1990s, and later was one of two intrepid and visionary originators of the skunkworks port of ZFS to Mac OS.  His work at Apple was the spiritual progenitor of the MacZFS project, which may not otherwise have exist as we know it for quite some time.
 
 Ten's Complement originally described itself as "an open source company", promising many times in public (Twitter, etc) to publish all of the source code of the product.  He claimed to have been working closely with the Illumos community, while he decided how to handle the specific licensing terms of their impending code release.  As the very existence of all competing efforts would naturally be inherently called into severe question, the optimism behind this corporate free software champion was enough to stop the already-slow development of MacZFS.
 
