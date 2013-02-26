@@ -31,11 +31,11 @@ Overall goals:
  * libzpool unblocks zdb and ztest
  * ...
  * PROGRESS!
- * [https://github.com/zfsonlinux/zfs/issues/898#issuecomment-8175683 Merge platform-independent code into ZFSonLinux], starting with the build system
+ * [https://github.com/zfsonlinux/zfs/issues/898#issuecomment-8175683 Merge platform-independent code into ZFSonLinux], starting with the SPL and then the build system
 
-We're starting with deciding how to define a roadmap.  The accepted course is to progressively synchronize upstream until MacZFS reaches the current upstream code, as opposed to starting over with the current upstream ZFS code, as is explained below.  The present stable release is based on onnv_74, and the next goal is onnv_77, and so on.  A wild guess would then be 94 or 96.
+We're starting with deciding how to define a roadmap.  The accepted course has been to progressively synchronize upstream until MacZFS reaches the current upstream code, as opposed to starting over with the current upstream ZFS code, as is explained below.  The present stable release is based on onnv_74, and the next goal is onnv_77, and so on.  A wild guess would then be 94 or 96.
 
-Concurrently, we need to improve the Mac OS porting layer, which exists substantially in zfs_context.h.  It was heavily intermingled, by Apple, with the upstream ZFS code, increasing the present difficulty.  The difficulty is further increased due to the way XNU works.  And, concurrently, we can focus on [http://code.google.com/p/maczfs/wiki/Booting booting XNU from ZFS].
+Concurrently, we need to improve the Mac OS porting layer, which exists substantially in zfs_context.h.  It was heavily intermingled, by Apple, with the upstream ZFS code, increasing the present difficulty.  The difficulty is further increased due to the way XNU works.  And, concurrently, we can focus on [Booting booting XNU from ZFS].
 
 Project management can be improved.  We need to identify existing issues, prioritize them by priority (order in time) and severity (complexity or requisite skill level), and clean up the issue tracker.  We need to build virtual machine images of PureDarwin, and instructions to do likewise with Mac OS, as a development platform for kernel debugging and for outside help from gracious non-Mac OS users.  A wide variety of skill levels are appropriate to these various tasks.
 
@@ -77,7 +77,7 @@ Once libzpool is again working, FUSE might become an option again."
 }}}
  -- Bjoern
 
-Meklort has begun the process of learning how to port FreeBSD's ZFS to Mac OS, and some people would believe that this is far more feasible and worthwhile than iterating from the past.
+Ryao and Lundman have begun the process of learning how to port ZFSonLinux's ZFS to Mac OS, and some people would believe that this is far more feasible and worthwhile than iterating from the past.
 
 ----
 == Questions ==
@@ -112,7 +112,7 @@ Meklort has begun the process of learning how to port FreeBSD's ZFS to Mac OS, a
 ----
 == Building and Packaging ==
 ----
- * The old build system is Xcode 3; the new build system is 'make'.
+ * The old build system is Xcode 3; the new build system is 'make'; we will move to ZFSonLinux's 'autoconf'.
  * [https://developer.apple.com/library/mac/#documentation/DeveloperTools/Conceptual/PackageMakerUserGuide/Introduction/Introduction.html PackageMaker] on Mac OS 10.6
 
 ----
