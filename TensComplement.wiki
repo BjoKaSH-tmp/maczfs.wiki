@@ -1,7 +1,7 @@
 #summary Ten's Complement, GreenBytes, and MacZFS
 #labels Featured
 
-= The Other ZFS on OSX =
+= ZEVO: The Other ZFS on OSX =
 
 Don Brady, formerly of a twenty year tenure of software engineering at Apple, started [http://tenscomplement.com/ a company] to provide Z410, a commercially supported version of ZFS technology for Mac OS.
 
