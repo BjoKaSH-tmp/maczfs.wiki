@@ -21,12 +21,13 @@ Please help to complete this file, by commenting below or on the email list.
  * [https://twitter.com/jasonrm Jason R. McNeil]: community pioneer, software engineer
  * [http://www.inf.hochschule-bonn-rhein-sieg.de/Personen/Akademische+Mitarbeiterinnen+und+Mitarbeiter/Kahl.html Björn Kahl]: software engineer, documentation -- [https://github.com/BjoKaSH/ github]<br>Current work: [https://github.com/BjoKaSH/mac-zfs/tree/ashift12 zpool -o ashift=xxx patch],  [https://github.com/BjoKaSH/mac-zfs/tree/makefile-builds new build system], porting zdb and ztest to MacZFS 74, proceeding with MacZFS 77.
  * Alex Blewitt: community pioneer, software engineer, release engineer, webmaster, documentation -- [https://github.com/alblue github]
- * Daniel Bethe -- webmaster, documentation, launchd scripts, [http://code.google.com/p/maczfs/wiki/Booting Project Boot Campus]
+ * Daniel Bethe -- webmaster, documentation, launchd scripts, [http://code.google.com/p/maczfs/wiki/Booting Project Root Camp]
  * Lucien Pullen -- documentation
  * Matthew Earlywine -- launchd scripts
  * KonaB1end -- launchd scripts and hard core hacking
- * Meklort -- software engineer, initial software engineer of [http://code.google.com/p/maczfs/wiki/Booting Project Boot Campus], contributor to the Chameleon boot loader
- * ryao -- software engineering consultant on [http://code.google.com/p/maczfs/wiki/Booting Project Boot Campus]
+ * Meklort -- software engineer, initial software engineer of [http://code.google.com/p/maczfs/wiki/Booting Project Root Camp], contributor to the Chameleon boot loader
+ * ryao -- software engineering consultant on [http://code.google.com/p/maczfs/wiki/Booting Project Root Camp]; software engineering and strategy on the next generation of MacZFS
+ * lundman -- software engineering and strategy on the next generation of MacZFS
  * many others; please comment below
 
 The following names were harvested from the git repository, dating back to the original ZFS code.  They are presented in no significant order.  Please find out what YOU can do to get on this list.  When it comes to a volunteer project, remember this above all...
