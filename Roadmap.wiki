@@ -25,13 +25,22 @@ Overall goals:
  * Recruit more developers.
  * Improve the Mac OS porting layer
  * Reexamine the upstream code for potentially improved portability, and reevaluate sourcing FreeBSD, ZFS-FUSE, and ZFSonLinux instead of just Solaris.
- * Complete [http://code.google.com/p/maczfs/wiki/Booting Project Root Camp], for booting ZFS
- * bugs are blocking onnv_77 (segfault at dataset mount time).
- * onnv_77 unblocks the port of libzpool
- * libzpool unblocks zdb and ztest
+ * Original path, based on the old OpenSolaris
+  * bugs are blocking onnv_77 (segfault at dataset mount time).
+  * onnv_77 unblocks the port of libzpool
+  * libzpool unblocks zdb and ztest
+ * New path, based on the current ZFSonLinux
+  * Make it link
+  * Fix warnings
+  * Go through all fixme, and inspect.
+  * Go through all API changes and attempt to guess right way (like dmu_read args went from 5 to 8)
+  * Compile userland
+  * Issue first ioctl to zfs.kext (zpool status) and see what goes 'boom'
+  * Further steps depend upon the size of the 'boom'
  * ...
  * PROGRESS!
  * [https://github.com/zfsonlinux/zfs/issues/898#issuecomment-8175683 Merge platform-independent code into ZFSonLinux], starting with the SPL and then the build system
+ * Complete [Booting Project Root Camp], for booting ZFS
 
 We're starting with deciding how to define a roadmap.  The accepted course has been to progressively synchronize upstream until MacZFS reaches the current upstream code, as opposed to starting over with the current upstream ZFS code, as is explained below.  The present stable release is based on onnv_74, and the next goal is onnv_77, and so on.  A wild guess would then be 94 or 96.
 
