@@ -9,7 +9,7 @@ Don's prior work at Apple had repeatedly redefined Apple's storage strategy.  He
 
 Ten's Complement originally described itself as "an open source company", promising many times in public (Twitter, etc) to publish all of the source code of the product.  He claimed to have been working closely with the Illumos community, while he decided how to handle the specific licensing terms of their impending code release.  [http://arstechnica.com/apple/news/2011/03/how-zfs-is-slowly-making-its-way-to-mac-os-x.ars Here is a detailed Ars Technica article] about the company, interviewing Don, and mentioning MacZFS at the end.
 
-As the very existence of all competing efforts would naturally be inherently called into severe question, the optimism behind this corporate free software champion was enough to stop the already-slow development of MacZFS.
+As the very existence of any competing effort would naturally be called into severe question, the optimism behind this corporate free software champion was enough to stop the already-slow development of MacZFS.
 
 The company made its first external release in March, 2011, as a limited public beta.
 
