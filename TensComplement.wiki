@@ -1,4 +1,4 @@
-#summary Ten's Complement, GreenBytes, and MacZFS
+#summary ZEVO: The Other ZFS on OSX
 #labels Featured
 
 = ZEVO: The Other ZFS on OSX =
