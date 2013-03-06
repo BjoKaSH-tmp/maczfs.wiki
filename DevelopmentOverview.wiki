@@ -277,6 +277,7 @@ A collection of references to MacOSX kernel/fs dev
 
 Kernel
  * http://developer.apple.com/mac/library/documentation/Darwin/Conceptual/NKEConceptual/intro/intro.html
+ * [http://www.insanelymac.com/forum/topic/99891-osx-flags-list-for-darwin-bootloader-kernel-level/ list of Darwin bootloader flags]
 
 IO Kit
  * http://developer.apple.com/mac/library/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/Introduction/Intro.html
