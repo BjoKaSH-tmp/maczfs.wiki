@@ -273,6 +273,7 @@ A collection of references to MacOSX kernel/fs dev
   * [https://developer.apple.com/downloads/index.action Search the Mac Dev downloads] for "kernel debug kit"
   * [http://blob.inf.ed.ac.uk/sxw/2010/01/17/debugging-a-mac-os-x-kernel-panic/ Debugging a kernel panic] by Simon, which suggests that a EDX containing 0x0 is symptomatic of a null dereference.
   * [http://events.ccc.de/congress/2007/Fahrplan/attachments/986_inside_the_mac_osx_kernel.pdf Inside the Mac OS X Kernel]
+  * [http://www.club.cc.cmu.edu/~mdille3/doc/mac_osx_serial_console.html enable serial console on Mac OS]
 
 Kernel
  * http://developer.apple.com/mac/library/documentation/Darwin/Conceptual/NKEConceptual/intro/intro.html
