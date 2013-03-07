@@ -327,7 +327,7 @@ touch .com.apple.timemachine.supported
 }}}
 Alternatively, if your ZFS is hosted on a platform other than MacOS, you can either use netatalk or you can export a zvol as an iSCSI device, to a Mac OS iSCSI connector, and format that as HFS+.
 
-See [https://github.com/jollyjinx/ZFS-TimeMachine this utility] and post your findings.  For recovering Time Machine without Mac OS or Darwin, [https://github.com/abique/tmfs try this].  For recovering sparsebundles, [https://github.com/torarnv/sparsebundlefs try this].
+As a more ZFS-native replacement for Time Machine, see [https://github.com/jollyjinx/ZFS-TimeMachine this utility] and post your findings.  For recovering Time Machine without Mac OS or Darwin, [https://github.com/abique/tmfs try this].  For recovering sparsebundles, [https://github.com/torarnv/sparsebundlefs try this].  For automated snapshots, try [http://alblue.bandlem.com/2008/11/crontab-generated-zfs-snapshots.html Alex's system] and [https://github.com/graudeejs/zfSnap/wiki zfSnap].
 
 See [http://web.archive.org/web/20090223193539/http://blogs.sun.com/constantin/entry/zfs_and_mac_os_x how to set up an iSCSI target hosted on Solaris for Time Machine] (not possible on MacZFS 74) or [http://www.kamiogi.net/Kamiogi/Frame_Dragging/Entries/2009/5/25_OpenSolaris_ZFS_iSCSI_Time_Machine_in_20_Minutes_or_Less.html this].
 
