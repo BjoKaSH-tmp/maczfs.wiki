@@ -1,4 +1,4 @@
-#summary How to uninstall ZFS
+#summary How to uninstall MacZFS
 #labels HowTo
 
 = Get rid of any pools/data =
