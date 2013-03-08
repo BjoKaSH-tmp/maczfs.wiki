@@ -1,4 +1,4 @@
-#summary ZFS is the next-generation file system for next-generation operation systems.
+#summary ZFS is the next-generation file system for next-generation operating systems.
 
 =What is ZFS?=
 
