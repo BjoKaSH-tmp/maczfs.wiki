@@ -367,3 +367,13 @@ Try these apps.  Note that some are even free software (GPL, etc)!  These are un
 
 == _*How do I move data from one zpool to another?*_ ==
 MacZFS has some cosmetic limitations with `zfs send`, so please see [http://alblue.bandlem.com/2010/11/moving-data-from-one-zfs-pool-to.html this howto by MacZFS engineer, Alex Blewitt].
+
+== _*Miscellaneous utilities and information*_ ==
+
+[https://groups.google.com/d/msg/zfs-macos/5XuHDfkn4Vg/8_MkyUHsXskJ MacZFS and Backblaze]
+
+http://brkirch.wordpress.com/switchdisksizebase/
+
+HFS+ transparent compression:
+https://github.com/diimdeep/afsctool
+http://hints.macworld.com/article.php?story=20090902223042255 
