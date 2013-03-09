@@ -54,6 +54,8 @@ Once we achieve libzpool, zdb, and ztest, we will achieve a new level of efficac
 == Present Assumptions ==
 ----
 
+Ryao and Lundman have begun the process of learning how to port ZFSonLinux's ZFS to Mac OS, starting the ZFS componentry from scratch, and reusing as much of MacZFS's Mac OS layer as possible.  With the infusion of additional developers, that this is becoming more feasible and worthwhile than iterating from the past.  Additionally Pavel (the person who ported ZFS to FreeBSD) said that OpenSolaris eventually yielded difficulties later in its history beyond where MacZFS 74 currently is, so an iterative approach has yet unseen trials.
+
 {{{
 "'Just starting again' sounds plausible until you realise what that means in practice. There's a lot of hard coded references to the way osx handles the vfs layer, and the fact that the zfs_context file is a huge blob of carefully crufted macros (including the remapping of the kernel memory alloc function) combined with the vfs functions having structs instead of argument lists, and it's an insane amount of work. 
 
@@ -85,8 +87,6 @@ right.
 Once libzpool is again working, FUSE might become an option again."
 }}}
  -- Bjoern
-
-Ryao and Lundman have begun the process of learning how to port ZFSonLinux's ZFS to Mac OS, and some people would believe that this is far more feasible and worthwhile than iterating from the past.
 
 ----
 == Questions ==
