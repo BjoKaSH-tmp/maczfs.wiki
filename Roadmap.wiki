@@ -106,7 +106,7 @@ Ryao and Lundman have begun the process of learning how to port ZFSonLinux's ZFS
 ----
  * ZFS groups
   * ZFSonLinux (contact was made on IRC, with favorable results)
-  * OSXFUSE and fuse4x mailing lists (posting was made)
+  * OSXFUSE mailing list (posting was made, no response)
   * [http://wiki.netbsd.org/users/haad/porting_zfs/ ZFS on NetBSD]
  * List of underdog operating systems and OS infrastructure
   * [http://puredarwin.org/ PureDarwin]
