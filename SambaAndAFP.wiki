@@ -1,3 +1,3 @@
 #summary Sharing over Samba or AFP
 
-This document has been absorbed into the [[FAQ]].
+This document has been absorbed into the [FAQ].
