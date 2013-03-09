@@ -19,7 +19,10 @@
 ----
 ----
 
-If you are working on development, please publish your work and cc the mailing list as much as possible.  Do your diligence to get your work tested and merged with the official repository on Google Code.  If you're interested in the status of development, subscribe to the mailing list and to these repositories.
+If you are working on development, please publish your work and cc the [http://groups.google.com/group/maczfs-devel maczfs-devel] mailing list as much as possible.  Do your diligence to get your work tested and merged with the official repository on Google Code.  If you're interested in the status of development, subscribe to the mailing list and to these repositories.
+
+==Experimental Generation==
+ * https://github.com/zfs-osx Currently underway with rapid results.
 
 ==Stable Generation==
 
@@ -53,9 +56,6 @@ Web View: http://github.com/dustin/mac-zfs
 {{{
 git clone git://github.com/dustin/mac-zfs.git
 }}}
-
-==Experimental Generation==
- * https://github.com/zfs-osx Currently underway with rapid results.
 
 ----
 ----
