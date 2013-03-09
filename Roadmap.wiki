@@ -29,7 +29,7 @@ Overall goals:
   * bugs are blocking onnv_77 (segfault at dataset mount time).
   * onnv_77 unblocks the port of libzpool
   * libzpool unblocks zdb and ztest
- * New path, based on the current ZFSonLinux
+ * [https://github.com/zfs-osx New path, based on the current ZFSonLinux], currently underway with rapid results
   * Make it link
   * Fix warnings
   * Go through all fixme, and inspect.
