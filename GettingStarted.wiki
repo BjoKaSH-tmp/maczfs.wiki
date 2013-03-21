@@ -246,4 +246,4 @@ Unless you know exactly what you're doing, you should permanently disable Spotli
 
 ==Problems==
 
-If you have any other problems, be sure that you used a partition like `/dev/disk0s2` and not the whole drive like `/dev/disk0`.  Always `zfs umount` and `zpool export` a volume before attempting to unplug it, and never hotswap with [USB] anyway lest you risk a kernel panic.  And [FAQ read the FAQ]!
+If you have any other problems, be sure that you used a partition like `/dev/disk0s2` and not the whole drive like `/dev/disk0`.  Always `zfs umount` and `zpool export` a volume before attempting to unplug it, and never hotswap with [USB] anyway lest you risk a kernel panic.  If you can't freely access your files, ensure that you own them with `chown` and `chmod` or with `Get Info` in Finder, because by default, ZFS's files are owned by the user who ran the ZFS setup commands.  And [FAQ read the FAQ]!
