@@ -7,7 +7,6 @@
 This document is a dumping ground for ideas, both big and small, both fantastical and easy.  Please convert them into issue tickets or chapters in a wiki document, where appropriate.
 
  * Create a project engineering roadmap and project plan, enumerating the known and unknown issues, challenges, and dilemmas.
- * Get reinstated on macosforge.org (they only host Apple-maintained projects)
  * Are the kernel performance parameters optimally tuned for most usage cases?  Since we can't currently tune those at runtime, maybe we can provide alternative binaries for desktops or for servers.  Modify the Installer script to allow checkboxes for desktop, server, low RAM, big RAM, etc.
  * Add '-o ashift=12' to the 'zpool' binary.  JasonRM published a hack patch, and ZFSonLinux has a tentative patch.
  * New release
