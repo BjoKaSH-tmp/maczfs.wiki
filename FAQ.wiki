@@ -232,7 +232,7 @@ No, you can't boot from ZFS on MacOS.  MacOS can currently only boot from HFS+ v
 
 You can carefully move a lot of things to ZFS.  It was said years ago, that some people migrated almost everything to ZFS except for /System and /Library and a few other ancillary and boot-related directories.  The other issue is [http://groups.google.com/group/zfs-macos/browse_thread/thread/00651a71ebc64448 a lack of case insensitivity in MacZFS].
 
-Some apps, such as Adobe Creative Suite, and some of the art from Final Cut Studio, are case-insensitive.  And MacZFS doesn't support case insensitivity, requiring you to install them to HFS+-formatted DMGs using symlinks or something like that with a tool like 'shove'.
+Some apps, such as Adobe Creative Suite, Steam, and some of the art from Final Cut Studio, are case-insensitive.  And MacZFS 74 doesn't support case insensitivity, requiring you to install them to HFS+-formatted DMGs using symlinks or something like that with a tool like 'shove'.
 
 ``/System//Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/shove``
 
