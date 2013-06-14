@@ -236,7 +236,9 @@ Some apps, such as Adobe Creative Suite, and some of the art from Final Cut Stud
 
 ``/System//Library/PrivateFrameworks/PackageKit.framework/Versions/A/Resources/shove``
 
-Furthermore, if you have auto-login enabled for your user's desktop, it is recommended that you keep your ~/Library on HFS+ just in case ZFS hasn't mounted by the time your user has logged in.
+If you have auto-login enabled for your user's desktop, it is recommended that you keep your ~/Library on HFS+ just in case ZFS hasn't mounted by the time your user has logged in.
+
+However, it's best to create a delay so that your ZFS has time to acclimate.  You can disable autologin, which presents a password prompt upon boot.  You can put the file representing your user's avatar, on your ZFS location; then, when your ZFS is initialized, the avatar will appear.  Or, just wait a little bit.
 
 == _*Will my ZFS volumes automatically appear upon boot and then properly shut down?*_ ==
 Yes, if you followed the instructions in the [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started guide] upon the initial creation of your zpools.  All it requires is a valid hard drive partition type on a GPT volume.  If not, such as with zpools you moved from another system or zpools you created inside of a loopback file, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.  See the bottom of the [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started guide] for more information.
