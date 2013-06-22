@@ -6,9 +6,9 @@ Please help to complete this file, by commenting below or on the email list.
 ==The inventors and principal engineers of ZFS, formerly of the mighty Sun Microsystems==
  * Jeff Bonwick and Matthew Ahrens, and their team (possibly listed below; clarification is needed)
 
-==Co-founders of the port of ZFS to Mac OS, formerly of Apple, Inc:==
+==Co-founders of the original port of ZFS to Mac OS, then at Apple, Inc.:==
  * [http://www.linkedin.com/in/emura Chris Emura], the Filesystem Development Manager within Apple's CoreOS organization
- * [http://tenscomplement.com/press-center Don Brady], principal software engineer
+ * [http://tenscomplement.com/press-center Don Brady], principal software engineer, then at Apple
 
 ==Other original contributors at Apple, Inc:==
 
