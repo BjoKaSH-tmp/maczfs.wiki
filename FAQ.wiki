@@ -200,9 +200,16 @@ The following is partially an opinion piece, and I invite correction and clarity
 
 If you create your partitions on Mac OS, using Disk Utility (such as via the [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide]), then the system automatically aligns everything to 4k blocks.  Then, you create your zpool.
 
-You must create your zpool with 4k alignment from the beginning; you can't change it later.  You'd have to destroy and recreate it.  Until the code bounty for a real syntax is completed, you can create a 4k zpool on Mac OS using [http://code.google.com/p/maczfs/downloads/list the modified binary], wherein you select an ashift value of 12.  The relevant [http://smuckola.org/etc/ashift.patch source code is here].  Or you can create it on another operating system, if you follow [http://code.google.com/p/maczfs/wiki/FAQ#Can_I_share_zpools_between_other_operating_systems_such_as_Linux this guide].
+You must create your zpool with 4k alignment from the beginning; you can't change it later.  You'd have to destroy and recreate it.  You create a pool with 4k alignment by adding the `-o ashift=12` property option to the `zpool create` command line.  See the zpool man page and `zpool --help` output for details.  Note that specifying the `-o ashift=12` really only sets the pool's default.  You can still override it for any individual vdev (physical harddisk, mirror of disks or raidz group) you later add using `zpool add` by specifying a different ashift value as in `zpool add -o ashift=9` if you want to add an old disk with 512 byte sectors.  Of course you can also format an old 512 bytes disk with ashift=12 as 4k, which might even perform better than using the physical 512 bytes block size.
+
+=== _What if I have an old pool with old 512 byte disks, but need to add a 4k drive?_ ===
+No problem.  Starting with MacZFS_74.3 you can specify different ashift values for individual top-level vdevs (physical harddisk, mirror of disks or raidz group) as discussed above.  Simple use `zpool add -o ashift=12 _your_pool_name_  _you_new_vdev_spec_`.
 
 At least one person has reported using FreeBSD's 'gnop' feature and 'zpool create', to create a 4k-aligned zpool, which they relocated over to MacZFS.  They report that it's a lot faster with MacZFS and ashift=12, than it was with FreeBSD and ashift=9.
+
+=== _Some historical background on the whole problem_ ===
+
+_The procedure here after is no longer needed!_
 
 For a long time, the upstream ZFS community wasn't exactly sure how to handle the 4k debacle, so they also relied on hacking a separate Solaris executable.  So if you wanted to activate 4k support, then you booted Solaris to create your zpool with that particular version of the 'zpool' executable.  FreeBSD sets it with the 'gnop' layer, which allows its ZFS layer to autodetect the desired setting.  ZFSonLinux sets it with their own syntax of 'zpool create -o ashift=12'.
 
