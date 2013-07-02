@@ -346,7 +346,7 @@ See [http://web.archive.org/web/20090223193539/http://blogs.sun.com/constantin/e
 [http://groups.google.com/group/zfs-macos/msg/e331eae204b183ba? Here] is an introduction to the reason why Time Machine is hardcoded to HFS+.
 
 == _*Will Time Machine back up from a ZFS source?*_==
-No.  Time Machine is another one of Mac OS's features which is predominantly based on HFS+.  Please feel free to post to the MacZFS mailing list to contribute background information to explain this issue.
+Not directly.  Time Machine is another one of Mac OS's features which is predominantly based on HFS+.  It may be possible to work around this using netatalk, and by enable nonstandard filesystem sources.  Please feel free to post to the MacZFS mailing list to contribute background information to explain this issue.
 
 == _*Does anyone have MacZFS in commercial production, with their reputations staked on it?*_ ==
 Yes, although it's impossible to count the users of free software.  They range from personal installations, to consultants, to several unattended Mac Mini server deployments in dental offices.  All ZFS users tend to have some *serious* hardware and livelihoods devoted to it.  If they have critical problems, it's safe to bet that we hear about them.  Check the mailing list archives and IRC channel for stories!
