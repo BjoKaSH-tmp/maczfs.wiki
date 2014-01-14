@@ -47,8 +47,9 @@ Activity Overview: https://github.com/BjoKaSH
 git clone git://github.com/BjoKaSH/mac-zfs.git
 
 Current work (execute inside your clone):
-git checkout ashift12
-git checkout makefile-builds
+git checkout maczfs_74-3-release
+git checkout maczfs_74-3-Mavericks-Tests
+git checkout linear_78b
 }}}
 
 Dustin Sallings (the original post-Apple source code, deprecated pending his return):
