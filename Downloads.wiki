@@ -1,0 +1,21 @@
+#labels Featured
+#MacZFS Download overview
+
+= We have moved! =
+
+MacZFS Downloads have been moved from away from Google Code and can now be found at http://downloads.maczfs.org.
+
+The move was necessary, because Google discontinued the binary download services for all Google code hosted project on Jan 15, 2014.  While old files remain accessible, it is no longer possible to create new downloads.  So we moved.
+
+
+== Details ==
+
+See http://downloads.maczfs.org/list.php for a complete list of current downloads.
+(An alternate name is http://maczfs.bjokaservers.de/list.php.)
+
+The current featured downloads are:
+ * [http://downloads.maczfs.org/list.php?detail=22 MacZFS-74.3.3.pkg] : Latests stable release for Leopard to Mavericks
+ * [http://downloads.maczfs.org/list.php?detail=21 collect-maczfs-state.sh] : Script to collect system and MacZFS state (panic log, version info etc.)
+
+Note:
+The http://downloads.maczfs.org is under construction.  You may get redirected to our temporary storage at http://maczfs.bjokaservers.de operated by project member BjoKaSH.
