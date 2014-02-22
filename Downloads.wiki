@@ -11,7 +11,6 @@ The move was necessary, because Google discontinued the binary download services
 == Details ==
 
 See http://downloads.maczfs.org/list.php for a complete list of current downloads.
-(An alternate name is http://maczfs.bjokaservers.de/list.php.)
 
 The current featured downloads are:
  * [http://downloads.maczfs.org/list.php?detail=22 MacZFS-74.3.3.pkg] : Latests stable release for Leopard to Mavericks
