@@ -7,6 +7,11 @@
 ----
 ----
 = Table of Contents =
+
+----
+*Note:* Development of MacZFS ceased in mid 2013. Please switch to [https://openzfsonosx.org/ O3X] 
+----
+
  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Where_do_I_get_MacZFS_and_how_do_I_install_it? Where do I get MacZFS and how do I install it?]
  * [http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#On_what_systems_does_MacZFS_run? On what systems does MacZFS run?]
  * [http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_install_MacZFS_manually? How do I install MacZFS manually?]
@@ -42,6 +47,10 @@
 
 == _*Where do I get MacZFS and how do I install it?*_ ==
 MacZFS 74 is the current stable release.  [http://code.google.com/p/maczfs/downloads/list Click here] to download it.  Just download on a supported system and double click that file.  There is a [http://www.puredarwin.org/downloads/xmas release of PureDarwin] which includes an older ZFS, and [http://www.puredarwin.org/curious/zfs other info about it].  Then you're ready to follow our [http://code.google.com/p/maczfs/wiki/GettingStarted Getting Started Guide] to partition your drives, make a zpool, and use ZFS.
+
+----
+*Note:* Development of MacZFS ceased in mid 2013. Please switch to [https://openzfsonosx.org/ O3X] 
+----
 
 == _*On what systems does MacZFS run?*_ ==
 Supported systems include any combination of MacOS 10.5/10.6/10.7 or [http://puredarwin.org PureDarwin], PowerPC or Intel, 32-bit or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode, with 512 MB of RAM.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode and at least 1 or 2 GB of RAM are recommended on any ZFS platform.  MacZFS is [http://www.puredarwin.org/developers/macports/purity pure by PureDarwin's standards].
