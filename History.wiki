@@ -2,6 +2,10 @@
 
 = Project History =
 
+----
+*Note:* Development of MacZFS ceased in mid 2013. Please switch to [https://openzfsonosx.org/ O3X] 
+----
+
 Years ago, Apple began the visionary and ambitious undertaking of porting ZFS to Mac OS.  The company distributed ZFS as a read-only kernel extension in Mac OS 10.5 and later as a fully functional suite in the developer beta builds of Mac OS 10.6.  Apple hosted the project at the now defunct _http://zfs.macosforge.org/_; the now defunct original mailing list [http://mac-os-x-zfs-discuss.19757.n3.nabble.com/ is now mirrored at Nabble].  After a lengthy hiatus from the public eye prior to the final release of Mac OS 10.6, the company unceremoniously withdrew their involvement from the ZFS community both internally and publicly, by suddenly deleting all traces of ZFS from their web sites and almost all traces of ZFS from Mac OS.
 
 Possible explanations for this action involve a failure to achieve a private licensing agreement between Apple and Sun over the ZFS source code.  This was severely exacerbated by overarching legal aggression from Net App toward Sun, and hence potentially toward Sun's customers such as Apple.
