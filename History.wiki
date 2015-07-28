@@ -17,3 +17,13 @@ The summary result of all of these efforts made by Sun, Apple, and the MacZFS co
 Also see our [Credits] page for more information about individual contributors.
 
 Aside from MacZFS, there is another port of ZFS to Mac OS which was done by [TensComplement Ten's Complement] and [http://www.getgreenbytes.com/blog/bid/80758/GreenBytes-Welcomes-ZEVO-and-Don-Brady GreenBytes], who has altered their original commitment to free software and now instead offers to customers, a proprietary subset of ZFS functionality.
+
+==The slow stop of MacZFS in 2013==
+
+MacZFS was under active development until mid of 2013, when it became clear that its development model of incrementally patching up the source to newer build will potentially never catchup with the constantly evolving ZFS on other platforms.  Limited time resources of both core developers put additional doubts on a sustainable development process for MacZFS.  As a consequence, the project reached out to other ZFS communities and developer to both strengthen its team and revise its development model.  New team members brought in fresh ideas and a much more agile development style, resulting in a new experimental MacZFS-ng, abandoning almost all of the old core ZFS code base and keeping only the Solaris porting layer.
+
+==The new Future of ZFS on OS X==
+
+Throughout 2013 MacZFS-ng matured and eventually became its own, independent project _OpenZFS on OS X_ or [https://openzfsonosx.org/ O3X].  O3X is part of the larger cross-platform [http://open-zfs.org/wiki/Main_Page OpenZFS] initiative (a community of open source projects and companies active in ZFS development and applications) aiming at increased cross-platform compatibility, code sharing and development coordination between all stake holders.
+
+The current development takes place in the _OpenZFS on OS X_ (_O3X_) project at https://openzfsonosx.org/.  Everyone formerly using MacZFS is encouraged to move over to O3X and migrate to the latest stable version of [https://openzfsonosx.org/wiki/Downloads O3X].
