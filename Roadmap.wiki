@@ -55,6 +55,9 @@ Project management can be improved.  We need to identify existing issues, priori
 
 Once we achieve libzpool, zdb, and ztest, we will achieve a new level of efficacy and speed in porting.
 
+*Update:* MacZFS has reached a fully working state including libzpool, zdb, and ztest with its final release MacZFS-74.
+
+
 ----
 == Present Assumptions ==
 ----
@@ -123,11 +126,16 @@ Once libzpool is again working, FUSE might become an option again."
   * [http://tunes.org/ TUNES]
   * [http://www.gnu.org/software/hurd/hurd.html The Hurd]
 
+*Update:* Throughout 2013 MacZFS attracted additional developers and created a new successor project _[https://openzfsonosx.org/ OpenZFS on OS X]_ (_O3X_).  Current development takes place in the O3X project.
+
 ----
 == Building and Packaging ==
 ----
  * The old build system is Xcode 3; the new build system is 'make'; we will move to ZFSonLinux's 'autoconf'.
  * [https://developer.apple.com/library/mac/#documentation/DeveloperTools/Conceptual/PackageMakerUserGuide/Introduction/Introduction.html PackageMaker] on Mac OS 10.6
+
+*Update:*  Since early 2014 installer packages of O3X, MacZFS' successor project, are available at [https://openzfsonosx.org/wiki/Downloads O3X downloads].
+
 
 ----
 == References ==
