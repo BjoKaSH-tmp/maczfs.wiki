@@ -1,6 +1,10 @@
 #labels Featured
 = Getting Started =
 
+----
+*Note:* Development of MacZFS ceased in mid 2013. Please switch to [https://openzfsonosx.org/ O3X] 
+----
+
 ==For Developers==
 
  * [http://code.google.com/p/maczfs/wiki/DevelopmentOverview Developer Overview]
