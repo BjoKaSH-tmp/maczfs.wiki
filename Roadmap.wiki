@@ -3,6 +3,11 @@
 = Roadmap =
 
 ----
+*Note:* Development of MacZFS ceased in mid 2013. Please switch to [https://openzfsonosx.org/ O3X] 
+----
+
+
+----
 == Table of Contents ==
 ----
 
