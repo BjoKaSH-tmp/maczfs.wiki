@@ -14,7 +14,7 @@ Of final note is the fact that ZFS, and ZFS users, tend to find problems more ag
 
 # Existing Configurations
 
-See our [other page](UserProfiles.md) for a list of actual Mac OS based ZFS systems run by actual users.
+See our [other page](UserProfiles) for a list of actual Mac OS based ZFS systems run by actual users.
 
 # Known Good Hardware
 
@@ -38,4 +38,4 @@ Note that many enclosures which end up bad, may be bad due only to the power sup
 
 3TB USB drives can be completely nonfunctional in ZFS, even if they work with HFS+.
 
-Also, [USB](USB.md)!
+Also, [USB](USB)!

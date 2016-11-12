@@ -49,4 +49,4 @@ That will give you a clue as to where the problem is.
 
 # Reporting
 
-[Here's how](ProblemReports.md) to generally report problems to the mailing list.
+[Here's how](ProblemReports) to generally report problems to the mailing list.

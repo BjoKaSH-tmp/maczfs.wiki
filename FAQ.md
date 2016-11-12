@@ -56,7 +56,7 @@
   * [Miscellaneous utilities and information](FAQ#miscellaneous-utilities-and-information)
 
 ## _**Where do I get MacZFS and how do I install it?**_
-MacZFS 74 is the current stable release.  [Click here](http://code.google.com/p/maczfs/downloads/list) to download it.  Just download on a supported system and double click that file.  There is a [release of PureDarwin](http://www.puredarwin.org/downloads/xmas) which includes an older ZFS, and [other info about it](http://www.puredarwin.org/curious/zfs).  Then you're ready to follow our [Getting Started Guide](GettingStarted.md) to partition your drives, make a zpool, and use ZFS.
+MacZFS 74 is the current stable release.  [Click here](http://code.google.com/p/maczfs/downloads/list) to download it.  Just download on a supported system and double click that file.  There is a [release of PureDarwin](http://www.puredarwin.org/downloads/xmas) which includes an older ZFS, and [other info about it](http://www.puredarwin.org/curious/zfs).  Then you're ready to follow our [Getting Started Guide](GettingStarted) to partition your drives, make a zpool, and use ZFS.
 
 
 ---
@@ -107,7 +107,7 @@ So in other words, if you don't have ZFS, then you must do something like the fo
 By the way, while you're at it, when (not if) you eventually find a corrupt bit, you may as well be ready with a method to instantly fix it.
 
 ## _**What is the future of MacZFS?**_
-See the [Roadmap](Roadmap.md) for the latest developments, based on porting the latest ZFS code from ZFSonLinux, which is developing rapidly.  As for the stable MacZFS 74 version...
+See the [Roadmap](Roadmap) for the latest developments, based on porting the latest ZFS code from ZFSonLinux, which is developing rapidly.  As for the stable MacZFS 74 version...
 
 At the risk of sounding self-aggrandizing, the primary reason for the slow pace in the past is **the fact that it's so good and stable**.  Secondarily, it's a huge and complex project.  Developers are devoutly participating in the mailing list and making periodic commits, but nobody had been forced by pain and suffering to hack or fix it.
 
@@ -160,13 +160,13 @@ Not officially, but we need someone to see if [ZFSGuru's web-based GUI](http://z
 Yes!
 
 ## _**Does it work ok with USB and other external drives?**_
-[Be aware of issues inherent in USB](USB.md) and avoid it wherever possible, or be careful.  eSATA is just the same as SATA, but removable, and most or all versions of Mac OS don't support hot plugging eSATA anyway.  Information about hot swapping non-USB drives is unknown to the FAQ author at this time.  Please report to the list.
+[Be aware of issues inherent in USB](USB) and avoid it wherever possible, or be careful.  eSATA is just the same as SATA, but removable, and most or all versions of Mac OS don't support hot plugging eSATA anyway.  Information about hot swapping non-USB drives is unknown to the FAQ author at this time.  Please report to the list.
 
 ## _**Should I install one of the development versions, one that's not the stable version?  The number is higher!**_
 No!
 
 ## _**Well, I did.  And I learned my lesson.  How do I go back?**_
-You should [completely uninstall it](Uninstalling.md), reboot, and then install the latest stable package.  If you had created a zpool with a zpool version higher than that which is supported by the stable release, then you must either destroy and recreate that zpool, or you must use the development MacZFS to create an additional and backward-compatible zpool on another partition using `zpool create -o version=8 penitentpool` and possibly `zfs create -o version=2 penitentpool/filesystem` and then copy your data.
+You should [completely uninstall it](Uninstalling), reboot, and then install the latest stable package.  If you had created a zpool with a zpool version higher than that which is supported by the stable release, then you must either destroy and recreate that zpool, or you must use the development MacZFS to create an additional and backward-compatible zpool on another partition using `zpool create -o version=8 penitentpool` and possibly `zfs create -o version=2 penitentpool/filesystem` and then copy your data.
 
 ## _**What software versions and features does MacZFS support?**_
 MacZFS 74 is the current stable release, based on Oracle's `onnv_74`, providing zpool version 8 and zfs version 2.  This supports hot spares, raidz2/mirror/stripe, gzip compression, block duplication, separate ZIL devices, 4k drives (even mixed with 512 bytes drives), and every bit of bit-for-bit data integrity guarantee that ZFS ever provided.  Zpool version 8 is a highly venerable and mature codebase which provides all functionality and integrity that are absolutely essential.
@@ -221,7 +221,7 @@ Apple obviously had done some amazing work, and we thank them for the partial so
 ## _**What should I do with 4k (Advanced Format) hard drives?**_
 The following is partially an opinion piece, and I invite correction and clarity.
 
-If you create your partitions on Mac OS, using Disk Utility (such as via the [Getting Started Guide](GettingStarted.md)), then the system automatically aligns everything to 4k blocks.  Then, you create your zpool.
+If you create your partitions on Mac OS, using Disk Utility (such as via the [Getting Started Guide](GettingStarted)), then the system automatically aligns everything to 4k blocks.  Then, you create your zpool.
 
 You must create your zpool with 4k alignment from the beginning; you can't change it later.  You'd have to destroy and recreate it.  You create a pool with 4k alignment by adding the `-o ashift=12` property option to the `zpool create` command line.  See the zpool man page and `zpool --help` output for details.  Note that specifying the `-o ashift=12` really only sets the pool's default.  You can still override it for any individual vdev (physical harddisk, mirror of disks or raidz group) you later add using `zpool add` by specifying a different ashift value as in `zpool add -o ashift=9` if you want to add an old disk with 512 byte sectors.  Of course you can also format an old 512 bytes disk with ashift=12 as 4k, which might even perform better than using the physical 512 bytes block size.
 
@@ -273,7 +273,7 @@ If you have auto-login enabled for your user's desktop, it is recommended that y
 However, it's best to create a delay so that your ZFS has time to acclimate.  You can disable autologin, which presents a password prompt upon boot.  You can put the file representing your user's avatar, on your ZFS location; then, when your ZFS is initialized, the avatar will appear.  Or, just wait a little bit.
 
 ## _**Will my ZFS volumes automatically appear upon boot and then properly shut down?**_
-Yes, if you followed the instructions in the [Getting Started guide](GettingStarted.md) upon the initial creation of your zpools.  All it requires is a valid hard drive partition type on a GPT volume.  If not, such as with zpools you moved from another system or zpools you created inside of a loopback file, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.  See the bottom of the [Getting Started guide](GettingStarted.md) for more information.
+Yes, if you followed the instructions in the [Getting Started guide](GettingStarted) upon the initial creation of your zpools.  All it requires is a valid hard drive partition type on a GPT volume.  If not, such as with zpools you moved from another system or zpools you created inside of a loopback file, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.  See the bottom of the [Getting Started guide](GettingStarted.md) for more information.
 
 Here are tentative workarounds as [discussed here](http://groups.google.com/group/zfs-macos/browse_thread/thread/c102d4421d9f6796).  Don't forget how paranoid launchd is, and do this: `sudo chown 0:0 /etc/rc.shutdown.local ; sudo chmod u+x /etc/rc.shutdown.local`  Please read about `launchd` and submit something better!  See [Apple's launchd documentation](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man5/launchd.plist.5.html) and [this discussion](http://lists.apple.com/archives/macos-x-server/2007/Oct/msg00016.html).
 

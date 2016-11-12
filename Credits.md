@@ -29,12 +29,12 @@ Please help to complete this file, by commenting below or on the email list.
   * [Björn Kahl](http://www.bjoern-kahl.de): software engineer, documentation -- [github](https://github.com/BjoKaSH/)  
     Current work: <a href='https://github.com/BjoKaSH/mac-zfs/tree/ashift12'>zpool -o ashift=xxx patch</a>,  <a href='https://github.com/BjoKaSH/mac-zfs/tree/makefile-builds'>new build system</a>, porting zdb and ztest to MacZFS 74, proceeding with MacZFS 77.
   * Alex Blewitt: community pioneer, software engineer, release engineer, webmaster, documentation -- [github](https://github.com/alblue)
-  * Daniel Bethe: webmaster, documentation, launchd scripts, [Project Root Camp](Booting.md)
+  * Daniel Bethe: webmaster, documentation, launchd scripts, [Project Root Camp](Booting)
   * Lucien Pullen -- documentation
   * Matthew Earlywine -- launchd scripts
   * KonaB1end -- launchd scripts and hard core hacking
-  * Meklort -- software engineer, initial software engineer of [Project Root Camp](Booting.md), contributor to the Chameleon boot loader
-  * ryao -- software engineering consultant on [Project Root Camp](Booting.md); software engineering and strategy on the next generation of MacZFS
+  * Meklort -- software engineer, initial software engineer of [Project Root Camp](Booting), contributor to the Chameleon boot loader
+  * ryao -- software engineering consultant on [Project Root Camp](Booting); software engineering and strategy on the next generation of MacZFS
   * lundman -- software engineering and strategy on the [next generation of MacZFS](https://openzfsonosx.org)
   * many others; please comment below
 

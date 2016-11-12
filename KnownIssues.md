@@ -9,7 +9,7 @@
 Known issues and workarounds
 
   * **USB**
-    * [USB](USB.md)
+    * [USB](USB)
   * **Mac OS 10.8**
     * Reports are still inconclusive!  You must [install it manually.](FAQ#how-do-i-install-maczfs-manually)
   * **Mac OS 10.7**

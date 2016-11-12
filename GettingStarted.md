@@ -16,22 +16,22 @@
 
 ## For Developers
 
-  * [Developer Overview](DevelopmentOverview.md)
-  * Developers and serious users should see the [rest of the wiki](Home.md).
+  * [Developer Overview](DevelopmentOverview)
+  * Developers and serious users should see the [rest of the wiki](Home).
 
 ## Prerequisites
 
   * Decide your storage strategy.  Decide whether you need to back up your data, because this entire procedure is inherently destructive.  ZFS is not HFS+; and, HFS+ cannot be literally, directly converted into ZFS.  However, HFS+ can be destroyed or shrunk, and ZFS can be created in its place.  An existing drive's HFS+ can be nondestructively shrunk, in order to create a new blank partition suitable for ZFS.  Or a blank drive or partition can have ZFS added to it.
   * [Acquire the latest stable copy of MacZFS](http://code.google.com/p/maczfs/downloads/list) and Mac OS 10.5 or higher.  That's all you need in order to start, and you can uninstall MacZFS without a trace at any time.
-  * [Read this about 4k drives.](FAQ#what-should-i-do-with-4k-advanced-format-hard-drives)  Developers may go on to the [Development Overview](DevelopmentOverview.md).
-  * [Be aware of issues inherent in USB](USB.md) and avoid it wherever possible, or be careful.
+  * [Read this about 4k drives.](FAQ#what-should-i-do-with-4k-advanced-format-hard-drives)  Developers may go on to the [Development Overview](DevelopmentOverview).
+  * [Be aware of issues inherent in USB](USB) and avoid it wherever possible, or be careful.
 
 ## ZFS Orientation
 
 If you want to know what you're doing, and develop a storage strategy before starting, here are the best starting points.  Please feel free to dive in anyway, and you can always just experiment with creating zpools on sparse files created with 'mkfile -n' instead of with whole hard drives.  Try to read some of these pages before involving support channels.
 
-  * [MacZFS Frequently Asked Questions file](FAQ.md), which includes what MacZFS can and can't do.
-  * [Known issues](KnownIssues.md) with MacZFS.
+  * [MacZFS Frequently Asked Questions file](FAQ), which includes what MacZFS can and can't do.
+  * [Known issues](KnownIssues) with MacZFS.
   * [Explanation of ZFS's RAID levels](http://www.zfsbuild.com/2010/05/26/zfs-raid-levels/).  The only difference is that MacZFS doesn't have RAIDZ3 yet.
   * [ZFS Basic Administration Guide](http://unixfoo.blogspot.com/2009/02/zfs-basic-administration-guide.html) with a video of a Sun engineer trying to physically destroy ZFS with a sledgehammer.
   * [ZFS Solaris Administration Guide](http://docs.huihoo.com/opensolaris/solaris-zfs-administration-guide/html/index.html), where most things apply to MacZFS.
@@ -259,4 +259,4 @@ Unless you know exactly what you're doing, you should permanently disable Spotli
 
 ## Problems
 
-If you have any other problems, be sure that you used a partition like `/dev/disk0s2` and not the whole drive like `/dev/disk0`, or else you'd need to install the manual startup scripts.  Always `zfs umount` and `zpool export` a volume before attempting to unplug it, and never hotswap with [USB](USB.md) anyway lest you risk a kernel panic.  If you can't freely access your files, ensure that you own them with `chown` and `chmod` or with `Get Info` in Finder, because by default, ZFS's files are owned by the user who ran the ZFS setup commands.  And [read the FAQ](FAQ.md)!
+If you have any other problems, be sure that you used a partition like `/dev/disk0s2` and not the whole drive like `/dev/disk0`, or else you'd need to install the manual startup scripts.  Always `zfs umount` and `zpool export` a volume before attempting to unplug it, and never hotswap with [USB](USB) anyway lest you risk a kernel panic.  If you can't freely access your files, ensure that you own them with `chown` and `chmod` or with `Get Info` in Finder, because by default, ZFS's files are owned by the user who ran the ZFS setup commands.  And [read the FAQ](FAQ.md)!

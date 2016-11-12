@@ -23,9 +23,9 @@ Forever grateful to Sun, to Apple, and to all of their brilliantly visionary eng
 
 The summary result of all of these efforts made by Sun, Apple, and the MacZFS community is the drastic advancement of the state of the art of storage technology on Mac OS.
 
-Also see our [Credits](Credits.md) page for more information about individual contributors.
+Also see our [Credits](Credits) page for more information about individual contributors.
 
-Aside from MacZFS, there is another port of ZFS to Mac OS which was done by [Ten's Complement](TensComplement.md) and [GreenBytes](http://www.getgreenbytes.com/blog/bid/80758/GreenBytes-Welcomes-ZEVO-and-Don-Brady), who has altered their original commitment to free software and now instead offers to customers, a proprietary subset of ZFS functionality.
+Aside from MacZFS, there is another port of ZFS to Mac OS which was done by [Ten's Complement](TensComplement) and [GreenBytes](http://www.getgreenbytes.com/blog/bid/80758/GreenBytes-Welcomes-ZEVO-and-Don-Brady), who has altered their original commitment to free software and now instead offers to customers, a proprietary subset of ZFS functionality.
 
 ## The slow stop of MacZFS in 2013
 

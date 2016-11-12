@@ -90,9 +90,9 @@ git clone git://github.com/dustin/mac-zfs.git
 
 
   * [Issue Tracker](http://code.google.com/p/maczfs/issues/list)
-  * [Porting Notes](PortingNotes.md)
-  * [Roadmap](Roadmap.md)
-  * [Wishlist](WishList.md)
+  * [Porting Notes](PortingNotes)
+  * [Roadmap](Roadmap)
+  * [Wishlist](WishList)
 
 
 ---
@@ -328,10 +328,10 @@ Instead of using bitwise flags (like `z_vfs->vfs_flag & VFS_RDONLY`) OSX uses fu
 
 A collection of references to MacOSX kernel/fs dev
 
-  * [KernelDebugging](KernelDebugging.md), our own wiki
-  * [KernelPanic](KernelPanic.md), our own wiki
-  * [Troubleshooting MacZFS](Troubleshooting.md), our own wiki
-  * [PortingNotes for MacZFS](PortingNotes.md), our own wiki
+  * [KernelDebugging](KernelDebugging), our own wiki
+  * [KernelPanic](KernelPanic), our own wiki
+  * [Troubleshooting MacZFS](Troubleshooting), our own wiki
+  * [PortingNotes for MacZFS](PortingNotes), our own wiki
   * ["XNU, the kernel"](http://www.puredarwin.org/developers/xnu) by PureDarwin (kinda old)
 
   * [Kext debugging](http://developer.apple.com/mac/library/DOCUMENTATION/Darwin/Conceptual/KEXTConcept/KEXTConceptDebugger/hello_debugger.html) from developer.apple.com
