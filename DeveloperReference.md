@@ -1,3 +1,8 @@
-This document has been moved.
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
 
-http://code.google.com/p/maczfs/wiki/DevelopmentOverview
+---
+
+---
+
+Document moved to [DevelopmentOverview]
+

@@ -1,4 +1,12 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
 # Introduction
+
+Use the source, luke
 
 ZFS is developed as part of OpenSolaris, so rather than being a separate downloadable project, it's mixed in with the combination of the OpenSolaris codebase.
 

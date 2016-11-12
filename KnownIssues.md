@@ -1,10 +1,17 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
 # Known Issues
 
+Known issues and workarounds
 
   * **USB**
-    * http://code.google.com/p/maczfs/wiki/USB
+    * [USB](USB.md)
   * **Mac OS 10.8**
-    * Reports are still inconclusive!  You must [install it manually.](http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_install_MacZFS_manually?)
+    * Reports are still inconclusive!  You must [install it manually.](FAQ#How_do_I_install_MacZFS_manually?.md)
   * **Mac OS 10.7**
     * The mailing list has heard of no reports of data loss of course, but there have been various cosmetic anomalies with MacZFS on Mac OS 10.7.  We know there are lots of deployments.  Please contribute!
     * Any new filesystems that you create, in addition to every zpool's default root filesystem, will still show up in Finder as being additional instances of the zpool's own name.  This is a purely cosmetic bug and can be ignored.  You can create as many ZFSes as you want on each zpool, and name them whatever you want, and use them however you want.  They'll just appear as a bunch of redundantly-named icons on the Finder sidebar.

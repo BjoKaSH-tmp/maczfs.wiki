@@ -1,3 +1,9 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
 # MacZFS IRC Channel
 
 You can get X-Chat Aqua at http://sourceforge.net/projects/xchataqua/ or for instant browser-based chat, go to http://webchat.freenode.net/ and enter your desired nickname and the channel "#mac-zfs".  Put us in your client's auto-connect list.

@@ -1,3 +1,4 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
 
 ---
 
@@ -5,6 +6,8 @@
 ---
 
 # Kernel Debugging
+
+How to debug your kernel and MacZFS
 
 ---
 
@@ -87,4 +90,4 @@ If you want to cycle through running test cases, you'll need to add `/target` to
 
 # References
 
-  * [Developer References](http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Developer_References)
+  * [Developer References](DevelopmentOverview#Developer_References.md)

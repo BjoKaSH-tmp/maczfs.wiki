@@ -1,4 +1,12 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
 # What is ZFS?
+
+ZFS is the next-generation file system for next-generation operating systems.
 
 _Note the below description is taken directly from the ZFS Open Solaris site  What is ZFS page_
 

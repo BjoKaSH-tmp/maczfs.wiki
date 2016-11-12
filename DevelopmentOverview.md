@@ -1,3 +1,4 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
 
 ---
 
@@ -6,18 +7,20 @@
 
 # Table of Contents
 
+MacZFS Developer Overview
+
 ---
 
 
 ---
 
 
-  * [Repositories](http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Repositories)
-  * [Development Tasks](http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Development_Tasks)
-  * [Building](http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Building)
-  * [Manual Installation](http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Manual_Installation)
-  * [Release Guidelines](http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Release_Guidelines)
-  * [Developer References](http://code.google.com/p/maczfs/wiki/DevelopmentOverview#Developer_References)
+  * [Repositories](DevelopmentOverview#Repositories.md)
+  * [Development Tasks](DevelopmentOverview#Development_Tasks.md)
+  * [Building](DevelopmentOverview#Building.md)
+  * [Manual Installation](DevelopmentOverview#Manual_Installation.md)
+  * [Release Guidelines](DevelopmentOverview#Release_Guidelines.md)
+  * [Developer References](DevelopmentOverview#Developer_References.md)
 
 
 ---
@@ -87,9 +90,9 @@ git clone git://github.com/dustin/mac-zfs.git
 
 
   * [Issue Tracker](http://code.google.com/p/maczfs/issues/list)
-  * [Porting Notes](http://code.google.com/p/maczfs/wiki/PortingNotes)
-  * [Roadmap](http://code.google.com/p/maczfs/wiki/Roadmap)
-  * [Wishlist](http://code.google.com/p/maczfs/wiki/WishList)
+  * [Porting Notes](PortingNotes.md)
+  * [Roadmap](Roadmap.md)
+  * [Wishlist](WishList.md)
 
 
 ---
@@ -325,10 +328,10 @@ Instead of using bitwise flags (like `z_vfs->vfs_flag & VFS_RDONLY`) OSX uses fu
 
 A collection of references to MacOSX kernel/fs dev
 
-  * [KernelDebugging](http://code.google.com/p/maczfs/wiki/KernelDebugging), our own wiki
-  * [KernelPanic](http://code.google.com/p/maczfs/wiki/KernelPanic), our own wiki
-  * [Troubleshooting MacZFS](http://code.google.com/p/maczfs/wiki/Troubleshooting), our own wiki
-  * [PortingNotes for MacZFS](http://code.google.com/p/maczfs/wiki/PortingNotes), our own wiki
+  * [KernelDebugging](KernelDebugging.md), our own wiki
+  * [KernelPanic](KernelPanic.md), our own wiki
+  * [Troubleshooting MacZFS](Troubleshooting.md), our own wiki
+  * [PortingNotes for MacZFS](PortingNotes.md), our own wiki
   * ["XNU, the kernel"](http://www.puredarwin.org/developers/xnu) by PureDarwin (kinda old)
 
   * [Kext debugging](http://developer.apple.com/mac/library/DOCUMENTATION/Darwin/Conceptual/KEXTConcept/KEXTConceptDebugger/hello_debugger.html) from developer.apple.com

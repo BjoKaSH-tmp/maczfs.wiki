@@ -1,3 +1,4 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
 
 ---
 
@@ -6,6 +7,8 @@
 
 # Table of Contents
 
+Information about how to port new changes
+
 ---
 
 
@@ -13,15 +16,15 @@
 
 
 
-  * [Introduction](http://code.google.com/p/maczfs/wiki/PortingNotes#Introduction)
-  * [vnode\_t](http://code.google.com/p/maczfs/wiki/PortingNotes#vnode_t)
-  * [ZFS\_IOC\_ not defined](http://code.google.com/p/maczfs/wiki/PortingNotes#ZFS_IOC__not_defined)
-  * [IO\_APPEND vs FAPPEND](http://code.google.com/p/maczfs/wiki/PortingNotes#IO_APPEND_vs_FAPPEND)
-  * [VFS Flags](http://code.google.com/p/maczfs/wiki/PortingNotes#VFS_Flags)
-  * [IOCTL Introduction](http://code.google.com/p/maczfs/wiki/PortingNotes#IOCTL_Introduction)
-  * [IOCTL Kernelspace](http://code.google.com/p/maczfs/wiki/PortingNotes#IOCTL_Kernelspace)
-  * [IOCTL Summary](http://code.google.com/p/maczfs/wiki/PortingNotes#IOCTL_Summary)
-  * [Porting to FUSE](http://code.google.com/p/maczfs/wiki/PortingNotes#Porting_to_FUSE)
+  * [Introduction](PortingNotes#Introduction.md)
+  * [vnode\_t](PortingNotes#vnode_t.md)
+  * [ZFS\_IOC\_ not defined](PortingNotes#ZFS_IOC__not_defined.md)
+  * [IO\_APPEND vs FAPPEND](PortingNotes#IO_APPEND_vs_FAPPEND.md)
+  * [VFS Flags](PortingNotes#VFS_Flags.md)
+  * [IOCTL Introduction](PortingNotes#IOCTL_Introduction.md)
+  * [IOCTL Kernelspace](PortingNotes#IOCTL_Kernelspace.md)
+  * [IOCTL Summary](PortingNotes#IOCTL_Summary.md)
+  * [Porting to FUSE](PortingNotes#Porting_to_FUSE.md)
 
 
 ---

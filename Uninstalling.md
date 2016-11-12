@@ -1,3 +1,11 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
+How to uninstall MacZFS
+
 # Get rid of any pools/data
 
 You'll obviously need to move your data to a different file system. That is left as an exercise for the reader.

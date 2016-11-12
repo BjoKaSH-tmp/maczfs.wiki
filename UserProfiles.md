@@ -1,4 +1,12 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
 # MacZFS User & System Profiles
+
+Profiles of individual MacZFS systems and their users
 
 This is a collection of profiles of individual MacZFS users, and their systems.  This will increasingly include Z-410 users, as all users of ZFS on Mac OS are relevant and welcome!
 

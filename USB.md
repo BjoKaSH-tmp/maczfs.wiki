@@ -1,4 +1,12 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
 # Issues with USB Drives
+
+Notes on using USB drives with MacZFS
 
 Before using USB drives with ZFS, please note the following potential issues:
 

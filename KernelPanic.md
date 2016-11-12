@@ -1,4 +1,12 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
 # Panic decoding
+
+Understanding what they are
 
 To support easy debugging of panics (on Intel systems, currently) there is a tool in `support/decode-panic` which can generate a list of files, based on the below.
 
@@ -41,4 +49,4 @@ That will give you a clue as to where the problem is.
 
 # Reporting
 
-[Here's how](http://code.google.com/p/maczfs/wiki/ProblemReports) to generally report problems to the mailing list.
+[Here's how](ProblemReports.md) to generally report problems to the mailing list.

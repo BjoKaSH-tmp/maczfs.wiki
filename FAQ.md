@@ -1,3 +1,4 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
 
 ---
 
@@ -21,41 +22,41 @@
 ---
 
 
-  * [Where do I get MacZFS and how do I install it?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Where_do_I_get_MacZFS_and_how_do_I_install_it?)
-  * [On what systems does MacZFS run?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#On_what_systems_does_MacZFS_run?)
-  * [How do I install MacZFS manually?](http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_install_MacZFS_manually?)
-  * [How stable is MacZFS?  Can I totally trust it?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#How_stable_is_MacZFS?__Can_I_totally_trust_it?)
-  * [I've never had any corruption, so is ZFS really necessary?](http://code.google.com/p/maczfs/wiki/FAQ#I've_never_had_any_corruption,_so_is_ZFS_really_necessary?)
-  * [What is the future of MacZFS?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_is_the_future_of_MacZFS?)
-  * [Does Apple support or interact with MacZFS?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Does_Apple_support_or_interact_with_MacZFS?)
-  * [Is there any negative ramification from the fact that Apple doesn't support ZFS?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Is_there_any_negative_ramification_from_the_fact_that_Apple_does)
-  * [Who is MacZFS intended for? Is it easy to set up? Is it Mac-like?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Who_is_MacZFS_intended_for?__Is_it_easy_to_set_up?__Is_it_Mac-li)
-  * [What quality assurance methods can I use to ensure MacZFS's stability for my needs?](http://code.google.com/p/maczfs/wiki/FAQ#What_quality_assurance_methods_can_I_use_to_ensure_MacZFS's)
-  * [Is there a GUI with which to manage MacZFS?](http://code.google.com/p/maczfs/wiki/FAQ#Is_there_a_GUI_with_which_to_manage_MacZFS?)
-  * [Can it fill and empty the Trash in the normal Mac way?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Can_it_fill_and_empty_the_Trash_in_the_normal_Mac_way?)
-  * [Does it work ok with USB and other external drives?](http://code.google.com/p/maczfs/wiki/FAQ#Does_it_work_ok_with_USB_and_other_external_drives?)
-  * [Should I install one of the development versions, one that's not the stable version? The number is higher!](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Should_I_install_one_of_the_development_versions,_one_that')
-  * [Well, I did. And I learned my lesson. How do I go back?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#Well,_I_did.__And_I_learned_my_lesson.__How_do_I_go_back?)
-  * [What software versions and features does MacZFS support?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_software_versions_and_features_does_MacZFS_support?)
-  * [How does it compare to the current, free Illumos-based release?](http://code.google.com/p/maczfs/wiki/FAQ#How_does_it_compare_to_the_current,_free_Illumos-based_release?)
-  * [How does MacZFS compare to Apple's 10a286 beta release?](http://code.google.com/p/maczfs/wiki/FAQ#How_does_MacZFS_compare_to_Apple's_10a286_beta_release?)
-  * [What should I do with 4k (Advanced Format) hard drives?](http://code.google.com/p/maczfs/wiki/FAQ#What_should_I_do_with_4k_(Advanced_Format)_hard_drives?)
-  * [What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?](http://code.google.com/p/maczfs/wiki/FAQ?ts=1300860697&updated=FAQ#What_do_I_do_if_I_absolutely_need_ZFS_features_which_are_more_ad)
-  * [Can I boot from ZFS? Can I convert totally from HFS+ to ZFS?](http://code.google.com/p/maczfs/wiki/FAQ#Can_I_boot_from_ZFS?__Can_I_convert_totally_from_HFS+_to_ZFS?)
-  * [Will my ZFS volumes automatically appear upon boot and then properly shut down?](http://code.google.com/p/maczfs/wiki/FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot_and_then_prop)
-  * [Does MacZFS work with Spotlight?](http://code.google.com/p/maczfs/wiki/FAQ#Does_MacZFS_work_with_Spotlight?)
-  * [Can I share zpools between other operating systems such as Linux, FreeBSD, or Solaris?](http://code.google.com/p/maczfs/wiki/FAQ#Can_I_share_zpools_between_other_operating_systems_such_as_Linux)
-  * [Can I host my Time Machine archives on a ZFS target?](http://code.google.com/p/maczfs/wiki/FAQ#Can_I_host_my_Time_Machine_archives_on_a_ZFS_target?)
-  * [Will Time Machine back up from a ZFS source?](http://code.google.com/p/maczfs/wiki/FAQ#Will_Time_Machine_back_up_from_a_ZFS_source?)
-  * [Does anyone have MacZFS in commercial production, with their reputations staked on it?](http://code.google.com/p/maczfs/wiki/FAQ#Does_anyone_have_MacZFS_in_commercial_production,_with_their_rep)
-  * [Is there any point of using it on a laptop or a system with only one hard drive?](http://code.google.com/p/maczfs/wiki/FAQ#Is_there_any_point_of_using_it_on_a_laptop_or_a_system_with_only)
-  * [Does ZFS run on iOS?](http://code.google.com/p/maczfs/wiki/FAQ#Does_ZFS_run_on_iOS?)
-  * [How else can I monitor the health of my system?](http://code.google.com/p/maczfs/wiki/FAQ#How_else_can_I_monitor_the_health_of_my_system?)
-  * [How do I move data from one zpool to another?](http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_move_data_from_one_zpool_to_another?)
-  * [Miscellaneous utilities and information](https://code.google.com/p/maczfs/wiki/FAQ#Miscellaneous_utilities_and_information)
+  * [Where do I get MacZFS and how do I install it?](FAQ#Where_do_I_get_MacZFS_and_how_do_I_install_it?.md)
+  * [On what systems does MacZFS run?](FAQ#On_what_systems_does_MacZFS_run?.md)
+  * [How do I install MacZFS manually?](FAQ#How_do_I_install_MacZFS_manually?.md)
+  * [How stable is MacZFS?  Can I totally trust it?](FAQ#How_stable_is_MacZFS?__Can_I_totally_trust_it?.md)
+  * [I've never had any corruption, so is ZFS really necessary?](FAQ#I've_never_had_any_corruption,_so_is_ZFS_really_necessary?.md)
+  * [What is the future of MacZFS?](FAQ#What_is_the_future_of_MacZFS?.md)
+  * [Does Apple support or interact with MacZFS?](FAQ#Does_Apple_support_or_interact_with_MacZFS?.md)
+  * [Is there any negative ramification from the fact that Apple doesn't support ZFS?](FAQ#Is_there_any_negative_ramification_from_the_fact_that_Apple_does.md)
+  * [Who is MacZFS intended for? Is it easy to set up? Is it Mac-like?](FAQ#Who_is_MacZFS_intended_for?__Is_it_easy_to_set_up?__Is_it_Mac-li.md)
+  * [What quality assurance methods can I use to ensure MacZFS's stability for my needs?](FAQ#What_quality_assurance_methods_can_I_use_to_ensure_MacZFS's.md)
+  * [Is there a GUI with which to manage MacZFS?](FAQ#Is_there_a_GUI_with_which_to_manage_MacZFS?.md)
+  * [Can it fill and empty the Trash in the normal Mac way?](FAQ#Can_it_fill_and_empty_the_Trash_in_the_normal_Mac_way?.md)
+  * [Does it work ok with USB and other external drives?](FAQ#Does_it_work_ok_with_USB_and_other_external_drives?.md)
+  * [Should I install one of the development versions, one that's not the stable version? The number is higher!](FAQ#Should_I_install_one_of_the_development_versions,_one_that'.md)
+  * [Well, I did. And I learned my lesson. How do I go back?](FAQ#Well,_I_did.__And_I_learned_my_lesson.__How_do_I_go_back?.md)
+  * [What software versions and features does MacZFS support?](FAQ#What_software_versions_and_features_does_MacZFS_support?.md)
+  * [How does it compare to the current, free Illumos-based release?](FAQ#How_does_it_compare_to_the_current,_free_Illumos-based_release?.md)
+  * [How does MacZFS compare to Apple's 10a286 beta release?](FAQ#How_does_MacZFS_compare_to_Apple's_10a286_beta_release?.md)
+  * [What should I do with 4k (Advanced Format) hard drives?](FAQ#What_should_I_do_with_4k_(Advanced_Format)_hard_drives?.md)
+  * [What do I do if I absolutely need ZFS features which are more advanced than MacZFS's current implementation, or which are found only on another OS?](FAQ#What_do_I_do_if_I_absolutely_need_ZFS_features_which_are_more_ad.md)
+  * [Can I boot from ZFS? Can I convert totally from HFS+ to ZFS?](FAQ#Can_I_boot_from_ZFS?__Can_I_convert_totally_from_HFS+_to_ZFS?.md)
+  * [Will my ZFS volumes automatically appear upon boot and then properly shut down?](FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot_and_then_prop.md)
+  * [Does MacZFS work with Spotlight?](FAQ#Does_MacZFS_work_with_Spotlight?.md)
+  * [Can I share zpools between other operating systems such as Linux, FreeBSD, or Solaris?](FAQ#Can_I_share_zpools_between_other_operating_systems_such_as_Linux.md)
+  * [Can I host my Time Machine archives on a ZFS target?](FAQ#Can_I_host_my_Time_Machine_archives_on_a_ZFS_target?.md)
+  * [Will Time Machine back up from a ZFS source?](FAQ#Will_Time_Machine_back_up_from_a_ZFS_source?.md)
+  * [Does anyone have MacZFS in commercial production, with their reputations staked on it?](FAQ#Does_anyone_have_MacZFS_in_commercial_production,_with_their_rep.md)
+  * [Is there any point of using it on a laptop or a system with only one hard drive?](FAQ#Is_there_any_point_of_using_it_on_a_laptop_or_a_system_with_only.md)
+  * [Does ZFS run on iOS?](FAQ#Does_ZFS_run_on_iOS?.md)
+  * [How else can I monitor the health of my system?](FAQ#How_else_can_I_monitor_the_health_of_my_system?.md)
+  * [How do I move data from one zpool to another?](FAQ#How_do_I_move_data_from_one_zpool_to_another?.md)
+  * [Miscellaneous utilities and information](FAQ#Miscellaneous_utilities_and_information.md)
 
 ## _**Where do I get MacZFS and how do I install it?**_
-MacZFS 74 is the current stable release.  [Click here](http://code.google.com/p/maczfs/downloads/list) to download it.  Just download on a supported system and double click that file.  There is a [release of PureDarwin](http://www.puredarwin.org/downloads/xmas) which includes an older ZFS, and [other info about it](http://www.puredarwin.org/curious/zfs).  Then you're ready to follow our [Getting Started Guide](http://code.google.com/p/maczfs/wiki/GettingStarted) to partition your drives, make a zpool, and use ZFS.
+MacZFS 74 is the current stable release.  [Click here](http://code.google.com/p/maczfs/downloads/list) to download it.  Just download on a supported system and double click that file.  There is a [release of PureDarwin](http://www.puredarwin.org/downloads/xmas) which includes an older ZFS, and [other info about it](http://www.puredarwin.org/curious/zfs).  Then you're ready to follow our [Getting Started Guide](GettingStarted.md) to partition your drives, make a zpool, and use ZFS.
 
 
 ---
@@ -68,7 +69,7 @@ MacZFS 74 is the current stable release.  [Click here](http://code.google.com/p/
 ## _**On what systems does MacZFS run?**_
 Supported systems include any combination of MacOS 10.5/10.6/10.7 or [PureDarwin](http://puredarwin.org), PowerPC or Intel, 32-bit or 64-bit.  Many people have run it for years on 32-bit CPUs, or on 64-bit CPUs in 32-bit kernel mode, with 512 MB of RAM.  But ZFS has always been fundamentally performance-optimized for 64-bit operation.  64-bit mode and at least 1 or 2 GB of RAM are recommended on any ZFS platform.  MacZFS is [pure by PureDarwin's standards](http://www.puredarwin.org/developers/macports/purity).
 
-Please install MacZFS on Mac OS 10.8 according to the [manual instructions](http://code.google.com/p/maczfs/wiki/FAQ#How_do_I_install_MacZFS_manually?), run the [burn-in software](http://code.google.com/p/maczfs/issues/detail?id=14&q=ztest), and report your findings to the mailing list.  Thanks!
+Please install MacZFS on Mac OS 10.8 according to the [manual instructions](FAQ#How_do_I_install_MacZFS_manually?.md), run the [burn-in software](http://code.google.com/p/maczfs/issues/detail?id=14&q=ztest), and report your findings to the mailing list.  Thanks!
 
 ## _**How do I install MacZFS manually?**_
 This is how to manually install MacZFS, such as on a target which isn't known by the [Installer package](http://code.google.com/p/maczfs/downloads/list).  This is mainly intended for PureDarwin.  Get the latest stable .pkg file.  The following works for unpacking the embedded gzip+cpio archive on Mac OS 10.8.0.  Assuming. ~/tmp does not exist, do this:
@@ -106,7 +107,7 @@ So in other words, if you don't have ZFS, then you must do something like the fo
 By the way, while you're at it, when (not if) you eventually find a corrupt bit, you may as well be ready with a method to instantly fix it.
 
 ## _**What is the future of MacZFS?**_
-See the [Roadmap](http://code.google.com/p/maczfs/wiki/Roadmap) for the latest developments, based on porting the latest ZFS code from ZFSonLinux, which is developing rapidly.  As for the stable MacZFS 74 version...
+See the [Roadmap](Roadmap.md) for the latest developments, based on porting the latest ZFS code from ZFSonLinux, which is developing rapidly.  As for the stable MacZFS 74 version...
 
 At the risk of sounding self-aggrandizing, the primary reason for the slow pace in the past is **the fact that it's so good and stable**.  Secondarily, it's a huge and complex project.  Developers are devoutly participating in the mailing list and making periodic commits, but nobody had been forced by pain and suffering to hack or fix it.
 
@@ -159,13 +160,13 @@ Not officially, but we need someone to see if [ZFSGuru's web-based GUI](http://z
 Yes!
 
 ## _**Does it work ok with USB and other external drives?**_
-[Be aware of issues inherent in USB](http://code.google.com/p/maczfs/wiki/USB) and avoid it wherever possible, or be careful.  eSATA is just the same as SATA, but removable, and most or all versions of Mac OS don't support hot plugging eSATA anyway.  Information about hot swapping non-USB drives is unknown to the FAQ author at this time.  Please report to the list.
+[Be aware of issues inherent in USB](USB.md) and avoid it wherever possible, or be careful.  eSATA is just the same as SATA, but removable, and most or all versions of Mac OS don't support hot plugging eSATA anyway.  Information about hot swapping non-USB drives is unknown to the FAQ author at this time.  Please report to the list.
 
 ## _**Should I install one of the development versions, one that's not the stable version?  The number is higher!**_
 No!
 
 ## _**Well, I did.  And I learned my lesson.  How do I go back?**_
-You should [completely uninstall it](http://code.google.com/p/maczfs/wiki/Uninstalling), reboot, and then install the latest stable package.  If you had created a zpool with a zpool version higher than that which is supported by the stable release, then you must either destroy and recreate that zpool, or you must use the development MacZFS to create an additional and backward-compatible zpool on another partition using `zpool create -o version=8 penitentpool` and possibly `zfs create -o version=2 penitentpool/filesystem` and then copy your data.
+You should [completely uninstall it](Uninstalling.md), reboot, and then install the latest stable package.  If you had created a zpool with a zpool version higher than that which is supported by the stable release, then you must either destroy and recreate that zpool, or you must use the development MacZFS to create an additional and backward-compatible zpool on another partition using `zpool create -o version=8 penitentpool` and possibly `zfs create -o version=2 penitentpool/filesystem` and then copy your data.
 
 ## _**What software versions and features does MacZFS support?**_
 MacZFS 74 is the current stable release, based on Oracle's `onnv_74`, providing zpool version 8 and zfs version 2.  This supports hot spares, raidz2/mirror/stripe, gzip compression, block duplication, separate ZIL devices, 4k drives (even mixed with 512 bytes drives), and every bit of bit-for-bit data integrity guarantee that ZFS ever provided.  Zpool version 8 is a highly venerable and mature codebase which provides all functionality and integrity that are absolutely essential.
@@ -220,7 +221,7 @@ Apple obviously had done some amazing work, and we thank them for the partial so
 ## _**What should I do with 4k (Advanced Format) hard drives?**_
 The following is partially an opinion piece, and I invite correction and clarity.
 
-If you create your partitions on Mac OS, using Disk Utility (such as via the [Getting Started Guide](http://code.google.com/p/maczfs/wiki/GettingStarted)), then the system automatically aligns everything to 4k blocks.  Then, you create your zpool.
+If you create your partitions on Mac OS, using Disk Utility (such as via the [Getting Started Guide](GettingStarted.md)), then the system automatically aligns everything to 4k blocks.  Then, you create your zpool.
 
 You must create your zpool with 4k alignment from the beginning; you can't change it later.  You'd have to destroy and recreate it.  You create a pool with 4k alignment by adding the `-o ashift=12` property option to the `zpool create` command line.  See the zpool man page and `zpool --help` output for details.  Note that specifying the `-o ashift=12` really only sets the pool's default.  You can still override it for any individual vdev (physical harddisk, mirror of disks or raidz group) you later add using `zpool add` by specifying a different ashift value as in `zpool add -o ashift=9` if you want to add an old disk with 512 byte sectors.  Of course you can also format an old 512 bytes disk with ashift=12 as 4k, which might even perform better than using the physical 512 bytes block size.
 
@@ -272,7 +273,7 @@ If you have auto-login enabled for your user's desktop, it is recommended that y
 However, it's best to create a delay so that your ZFS has time to acclimate.  You can disable autologin, which presents a password prompt upon boot.  You can put the file representing your user's avatar, on your ZFS location; then, when your ZFS is initialized, the avatar will appear.  Or, just wait a little bit.
 
 ## _**Will my ZFS volumes automatically appear upon boot and then properly shut down?**_
-Yes, if you followed the instructions in the [Getting Started guide](http://code.google.com/p/maczfs/wiki/GettingStarted) upon the initial creation of your zpools.  All it requires is a valid hard drive partition type on a GPT volume.  If not, such as with zpools you moved from another system or zpools you created inside of a loopback file, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.  See the bottom of the [Getting Started guide](http://code.google.com/p/maczfs/wiki/GettingStarted) for more information.
+Yes, if you followed the instructions in the [Getting Started guide](GettingStarted.md) upon the initial creation of your zpools.  All it requires is a valid hard drive partition type on a GPT volume.  If not, such as with zpools you moved from another system or zpools you created inside of a loopback file, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.  See the bottom of the [Getting Started guide](GettingStarted.md) for more information.
 
 Here are tentative workarounds as [discussed here](http://groups.google.com/group/zfs-macos/browse_thread/thread/c102d4421d9f6796).  Don't forget how paranoid launchd is, and do this: `sudo chown 0:0 /etc/rc.shutdown.local ; sudo chmod u+x /etc/rc.shutdown.local`  Please read about `launchd` and submit something better!  See [Apple's launchd documentation](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man5/launchd.plist.5.html) and [this discussion](http://lists.apple.com/archives/macos-x-server/2007/Oct/msg00016.html).
 
@@ -374,7 +375,7 @@ iOS is essentially an embedded MacOS, and we would hope that it would not take m
 
 There are naysayers who claim that ZFS is functionally irrelevant, or is too heavy, for a phone or other embedded systems.  Those claims are about as valid as any open-ended naysaying about what is or is not possible in this world.  An iPhone 4 has the equivalent processing power and capacity of the minimum requirements for the current ZFS, and about that of a heavy workstation or a serious server, back when ZFS's development began.  There is no sense whatsoever in attempting to dictate what free software can or cannot be used for, or in effectively denying the existence of Moore's law, or in denying the ingenuity of Apple's embedded engineering, or that ZFS's performance variables cannot be configured.
 
-Even if flash storage doesn't hit the same critical mass which hard drives have hit, where it's so cheap and so big that redundancy is a necessity, embedded ZFS is still awesome.  [See our FAQ entry about single-device systems](http://code.google.com/p/maczfs/wiki/FAQ#Is_there_any_point_of_using_it_on_a_laptop_or_a_system_with_only) such as laptops.  As with the promises of ZFS on the desktop, ZFS provides a faster bootup by eliminating the 'fsck' process; and, its snapshotting could provide live, realtime, over-the-air, failsafe operating system updates.
+Even if flash storage doesn't hit the same critical mass which hard drives have hit, where it's so cheap and so big that redundancy is a necessity, embedded ZFS is still awesome.  [See our FAQ entry about single-device systems](FAQ#Is_there_any_point_of_using_it_on_a_laptop_or_a_system_with_only.md) such as laptops.  As with the promises of ZFS on the desktop, ZFS provides a faster bootup by eliminating the 'fsck' process; and, its snapshotting could provide live, realtime, over-the-air, failsafe operating system updates.
 
 It is interesting trivia that iOS is based on case-sensitive HFS+.
 

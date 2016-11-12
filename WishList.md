@@ -1,5 +1,10 @@
-# Wish List for MacZFS
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
 
+---
+
+---
+
+# Wish List for MacZFS
 
 
 This document is a dumping ground for ideas, both big and small, both fantastical and easy.  Please convert them into issue tickets or chapters in a wiki document, where appropriate.

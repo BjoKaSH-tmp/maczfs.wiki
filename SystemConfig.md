@@ -1,4 +1,12 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
 # Introduction
+
+Known and/or Recommended Hardware and Software Configurations for MacZFS
 
 Since ZFS is a software-only solution, you have the freedom to use it with any hardware that your operating system supports.  But not all hardware is created equally, in quality and in features.  The primary focus is on controllers which present individual drives, which is a mode commonly called JBOD (just a bunch of drives).  This contrasts with hardware RAID mode; you might find a great controller at a great price but which only presents an abstracted RAID to the operating system.  JBOD is especially challenging to find with low-end external drive enclosures, because they're targeting users who want cheap, dumb simplicity with the magical idea of per-drive data redundancy.
 

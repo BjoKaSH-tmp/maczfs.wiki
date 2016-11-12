@@ -1,5 +1,12 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
+
+---
+
+---
+
 # Roadmap
 
+Roadmap for development of MacZFS
 
 ---
 
@@ -17,14 +24,14 @@
 ---
 
 
-  * [Introduction](http://code.google.com/p/maczfs/wiki/Roadmap#Introduction)
-  * [Present Assumptions](http://code.google.com/p/maczfs/wiki/Roadmap#Present_Assumptions)
-  * [Questions](http://code.google.com/p/maczfs/wiki/Roadmap#Questions)
-  * [Booting ZFS](http://code.google.com/p/maczfs/wiki/Roadmap#Booting_ZFS)
-  * [Porting to FUSE](http://code.google.com/p/maczfs/wiki/Roadmap#Porting_to_FUSE)
-  * [Developer Outreach](http://code.google.com/p/maczfs/wiki/Roadmap#Developer_Outreach)
-  * [Building and Packaging](http://code.google.com/p/maczfs/wiki/Roadmap#Building_and_Packaging)
-  * [References](http://code.google.com/p/maczfs/wiki/Roadmap#References)
+  * [Introduction](Roadmap#Introduction.md)
+  * [Present Assumptions](Roadmap#Present_Assumptions.md)
+  * [Questions](Roadmap#Questions.md)
+  * [Booting ZFS](Roadmap#Booting_ZFS.md)
+  * [Porting to FUSE](Roadmap#Porting_to_FUSE.md)
+  * [Developer Outreach](Roadmap#Developer_Outreach.md)
+  * [Building and Packaging](Roadmap#Building_and_Packaging.md)
+  * [References](Roadmap#References.md)
 
 
 ---
@@ -129,7 +136,7 @@ Once libzpool is again working, FUSE might become an option again."
 
 ---
 
-  * See [Project Root Camp](http://code.google.com/p/maczfs/wiki/Booting)
+  * See [Project Root Camp](Booting.md)
 
 
 ---

@@ -1,3 +1,4 @@
+#  Archive of MacZFS Wiki from http://code.google.com/p/maczfs/
 
 ---
 
@@ -5,6 +6,8 @@
 ---
 
 ## Troubleshooting
+
+General Troubleshooting and Problem Reporting of MacZFS
 
 ---
 
@@ -18,11 +21,11 @@ Every problem report can help to improve MacZFS, and we welcome general talk.  I
 
 However, just saying "my box panicked while...." is of limited use.  To find out what went wrong, we need more information.  A report of a Kernel Panic or other unresolved error should contain at least:
 
-  * Did you read the [document on USB](http://code.google.com/p/maczfs/wiki/USB) and on [known issues](http://code.google.com/p/maczfs/wiki/KnownIssues)?
+  * Did you read the [document on USB](USB.md) and on [known issues](KnownIssues.md)?
 
   * Did you try a scrub on another ZFS implementation?  You can boot an OpenIndiana or Illumos liveusb if they have enough drivers for your system, or you can boot Fedora liveusb and run 'yum install zfs-fuse', or you can get a FreeBSD system.  Run your scrub from there, run it again in MacZFS just to be sure, and any of the rare cases of stubbornly recurring errors will probably disappear.
 
-  * Are you using substandard equipment, such as lower quality firewire devices or [almost any USB devices](http://code.google.com/p/maczfs/wiki/USB)?  You may have a hardware problem which HFS+ (and thus, your data) silently suffers through, but which ZFS refuses to tolerate.  Are you trying to hotplug it (plug or unplug such a device while the system is running, especially without exporting your zpools first)?
+  * Are you using substandard equipment, such as lower quality firewire devices or [almost any USB devices](USB.md)?  You may have a hardware problem which HFS+ (and thus, your data) silently suffers through, but which ZFS refuses to tolerate.  Are you trying to hotplug it (plug or unplug such a device while the system is running, especially without exporting your zpools first)?
 
   * The type of hardware (Macintosh model, homebuilt motherboard, drive enclosures and controller chipset, etc) you are using
 
@@ -96,7 +99,7 @@ Kernel panics which are produced by MacZFS are really no different from kernel p
 
 Although ZFS will keep the zpool itself in a consistent state in the case of a panic, there is still some potential for data loss (e.g. any dirty pages in memory will simply be discarded).  Thus, there is a risk that the contents of individual files, which were in the process of updates at the time of the panic, could be left in a partially updated state.  Other blocks and files are almost certainly fine.
 
-In summary, kernel panics related to MacZFS are rare, and most users have probably never seen one unless they're [hotplugging their USB devices](http://code.google.com/p/maczfs/wiki/USB).  Do be aware of the special needs of your HFS+ volumes though, as they endure the crash.  Don't consider panics to be normal.
+In summary, kernel panics related to MacZFS are rare, and most users have probably never seen one unless they're [hotplugging their USB devices](USB.md).  Do be aware of the special needs of your HFS+ volumes though, as they endure the crash.  Don't consider panics to be normal.
 
   * You need to download a [Kernel Debug Kit](http://developer.apple.com/hardwaredrivers/download/kerneldebugkits.html) which corresponds to your kernel (need to have a valid ADC account). It will be called something like `kernel_debug_kit_10.6.5_10h574.dmg`
   * Mount it with `hdiutil attach kernel_debug_kit_10.6.5_10h574.dmg` or by double-clicking on the image
