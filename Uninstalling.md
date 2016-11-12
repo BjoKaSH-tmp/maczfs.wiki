@@ -1,25 +1,22 @@
-#summary How to uninstall MacZFS
-#labels HowTo
-
-= Get rid of any pools/data =
+# Get rid of any pools/data
 
 You'll obviously need to move your data to a different file system. That is left as an exercise for the reader.
 
 Once you've not got any more data left on your file system, then you'll need to do:
 
-{{{
+```
 zpool list
 # for each pool
 zpool export -f pool
-}}}
+```
 
 Once you have done this, a zpool list should show no more pools. You should then remove the partitions/disks using Disk Utility to ensure that there's no partition with a ZFS label.
 
-= Reboot and remove =
+# Reboot and remove
 
 At this point, rebooting might be a good idea. If you have no ZFS pools upon reboot then the extensions shouldn't be loaded. It might not be necessary to do this at this point, but it might not hurt.
 
-== Removing files ==
+## Removing files
 
 ZFS is installed in the following files/locations:
 
