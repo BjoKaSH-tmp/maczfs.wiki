@@ -23,7 +23,7 @@
 
   * Decide your storage strategy.  Decide whether you need to back up your data, because this entire procedure is inherently destructive.  ZFS is not HFS+; and, HFS+ cannot be literally, directly converted into ZFS.  However, HFS+ can be destroyed or shrunk, and ZFS can be created in its place.  An existing drive's HFS+ can be nondestructively shrunk, in order to create a new blank partition suitable for ZFS.  Or a blank drive or partition can have ZFS added to it.
   * [Acquire the latest stable copy of MacZFS](http://code.google.com/p/maczfs/downloads/list) and Mac OS 10.5 or higher.  That's all you need in order to start, and you can uninstall MacZFS without a trace at any time.
-  * [Read this about 4k drives.](FAQ#What_should_I_do_with_4k_(Advanced_Format)_hard_drives?.md)  Developers may go on to the [Development Overview](DevelopmentOverview.md).
+  * [Read this about 4k drives.](FAQ#what-should-i-do-with-4k-advanced-format-hard-drives)  Developers may go on to the [Development Overview](DevelopmentOverview.md).
   * [Be aware of issues inherent in USB](USB.md) and avoid it wherever possible, or be careful.
 
 ## ZFS Orientation
@@ -249,11 +249,11 @@ If you created a zpool using any method not explicitly listed above, such as ...
   * loopback files, as with `mkfile 1g file0 ; zpool create filepool /Users/user/file0`
   * an MBR or APM or any other partition type
   * not using Mac OS's ZFS partition type
-... then this is not a supported configuration, although it **should** work.  You are encouraged to report your findings to the mailing list.  Furthermore, you'll probably want to automate your startup and shutdown procedure as much as possible, as [described here](FAQ#Will_my_ZFS_volumes_automatically_appear_upon_boot_and_then_prop.md).
+... then this is not a supported configuration, although it **should** work.  You are encouraged to report your findings to the mailing list.  Furthermore, you'll probably want to automate your startup and shutdown procedure as much as possible, as [described here](FAQ#will-my-zfs-volumes-automatically-appear-upon-boot-and-then-prop).
 
 ## Spotlight
 
-See the FAQ: [Does MacZFS work with Spotlight?](FAQ#Does_MacZFS_work_with_Spotlight?.md)
+See the FAQ: [Does MacZFS work with Spotlight?](FAQ#does-maczfs-work-with-spotlight)
 
 Unless you know exactly what you're doing, you should permanently disable Spotlight on all ZFS filesystems which are listed with `mdutil -vas`.  For example: `mdutil -i off /Volumes/mypool`.
 

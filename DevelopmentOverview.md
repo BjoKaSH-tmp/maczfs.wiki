@@ -15,12 +15,12 @@ MacZFS Developer Overview
 ---
 
 
-  * [Repositories](DevelopmentOverview#Repositories.md)
-  * [Development Tasks](DevelopmentOverview#Development_Tasks.md)
-  * [Building](DevelopmentOverview#Building.md)
-  * [Manual Installation](DevelopmentOverview#Manual_Installation.md)
-  * [Release Guidelines](DevelopmentOverview#Release_Guidelines.md)
-  * [Developer References](DevelopmentOverview#Developer_References.md)
+  * [Repositories](DevelopmentOverview#repositories)
+  * [Development Tasks](DevelopmentOverview#development-tasks)
+  * [Building](DevelopmentOverview#building)
+  * [Manual Installation](DevelopmentOverview#manual-installation)
+  * [Release Guidelines](DevelopmentOverview#release-guidelines)
+  * [Developer References](DevelopmentOverview#developer-references)
 
 
 ---

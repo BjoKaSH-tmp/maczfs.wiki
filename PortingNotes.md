@@ -16,15 +16,15 @@ Information about how to port new changes
 
 
 
-  * [Introduction](PortingNotes#Introduction.md)
-  * [vnode\_t](PortingNotes#vnode_t.md)
-  * [ZFS\_IOC\_ not defined](PortingNotes#ZFS_IOC__not_defined.md)
-  * [IO\_APPEND vs FAPPEND](PortingNotes#IO_APPEND_vs_FAPPEND.md)
-  * [VFS Flags](PortingNotes#VFS_Flags.md)
-  * [IOCTL Introduction](PortingNotes#IOCTL_Introduction.md)
-  * [IOCTL Kernelspace](PortingNotes#IOCTL_Kernelspace.md)
-  * [IOCTL Summary](PortingNotes#IOCTL_Summary.md)
-  * [Porting to FUSE](PortingNotes#Porting_to_FUSE.md)
+  * [Introduction](PortingNotes#introduction)
+  * [vnode\_t](PortingNotes#vnode-t)
+  * [ZFS\_IOC\_ not defined](PortingNotes#zfs-ioc--not-defined)
+  * [IO\_APPEND vs FAPPEND](PortingNotes#io-append-vs-fappend)
+  * [VFS Flags](PortingNotes#vfs-flags)
+  * [IOCTL Introduction](PortingNotes#ioctl-introduction)
+  * [IOCTL Kernelspace](PortingNotes#ioctl-kernelspace)
+  * [IOCTL Summary](PortingNotes#ioctl-summary)
+  * [Porting to FUSE](PortingNotes#porting-to-fuse)
 
 
 ---

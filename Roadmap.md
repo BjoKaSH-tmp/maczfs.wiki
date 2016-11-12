@@ -24,14 +24,14 @@ Roadmap for development of MacZFS
 ---
 
 
-  * [Introduction](Roadmap#Introduction.md)
-  * [Present Assumptions](Roadmap#Present_Assumptions.md)
-  * [Questions](Roadmap#Questions.md)
-  * [Booting ZFS](Roadmap#Booting_ZFS.md)
-  * [Porting to FUSE](Roadmap#Porting_to_FUSE.md)
-  * [Developer Outreach](Roadmap#Developer_Outreach.md)
-  * [Building and Packaging](Roadmap#Building_and_Packaging.md)
-  * [References](Roadmap#References.md)
+  * [Introduction](Roadmap#introduction)
+  * [Present Assumptions](Roadmap#present-assumptions)
+  * [Questions](Roadmap#questions)
+  * [Booting ZFS](Roadmap#booting-zfs)
+  * [Porting to FUSE](Roadmap#porting-to-fuse)
+  * [Developer Outreach](Roadmap#developer-outreach)
+  * [Building and Packaging](Roadmap#building-and-packaging)
+  * [References](Roadmap#references)
 
 
 ---
