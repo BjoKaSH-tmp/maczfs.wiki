@@ -1,5 +1,0 @@
-#summary Document moved to DevelopmentOverview
-
-This document has been moved.
-
-[DevelopmentOverview#Repositories Development Overview / Repositories]
