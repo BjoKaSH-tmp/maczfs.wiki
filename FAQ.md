@@ -36,7 +36,7 @@
   * [Can it fill and empty the Trash in the normal Mac way?](FAQ#can-it-fill-and-empty-the-trash-in-the-normal-mac-way)
   * [Does it work ok with USB and other external drives?](FAQ#does-it-work-ok-with-usb-and-other-external-drives)
   * [Should I install one of the development versions, one that's not the stable version? The number is higher!](FAQ#should-i-install-one-of-the-development-versions-one-that)
-  * [Well, I did. And I learned my lesson. How do I go back?](FAQ#Well,_I_did.__And_I_learned_my_lesson.__How_do_I_go_back?.md)
+  * [Well, I did. And I learned my lesson. How do I go back?](FAQ#Well-I-did--And-I-learned-my-lesson--How-do-I-go-back)
   * [What software versions and features does MacZFS support?](FAQ#what-software-versions-and-features-does-maczfs-support)
   * [How does it compare to the current, free Illumos-based release?](FAQ#how-does-it-compare-to-the-current-free-illumos-based-release)
   * [How does MacZFS compare to Apple's 10a286 beta release?](FAQ#how-does-maczfs-compare-to-apples-10a286-beta-release)
@@ -273,7 +273,7 @@ If you have auto-login enabled for your user's desktop, it is recommended that y
 However, it's best to create a delay so that your ZFS has time to acclimate.  You can disable autologin, which presents a password prompt upon boot.  You can put the file representing your user's avatar, on your ZFS location; then, when your ZFS is initialized, the avatar will appear.  Or, just wait a little bit.
 
 ## _**Will my ZFS volumes automatically appear upon boot and then properly shut down?**_
-Yes, if you followed the instructions in the [Getting Started guide](GettingStarted) upon the initial creation of your zpools.  All it requires is a valid hard drive partition type on a GPT volume.  If not, such as with zpools you moved from another system or zpools you created inside of a loopback file, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.  See the bottom of the [Getting Started guide](GettingStarted.md) for more information.
+Yes, if you followed the instructions in the [Getting Started guide](GettingStarted) upon the initial creation of your zpools.  All it requires is a valid hard drive partition type on a GPT volume.  If not, such as with zpools you moved from another system or zpools you created inside of a loopback file, you can instruct MacOS to manually execute an import/export command upon startup and shutdown.  See the bottom of the [Getting Started guide](GettingStarted) for more information.
 
 Here are tentative workarounds as [discussed here](http://groups.google.com/group/zfs-macos/browse_thread/thread/c102d4421d9f6796).  Don't forget how paranoid launchd is, and do this: `sudo chown 0:0 /etc/rc.shutdown.local ; sudo chmod u+x /etc/rc.shutdown.local`  Please read about `launchd` and submit something better!  See [Apple's launchd documentation](http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man5/launchd.plist.5.html) and [this discussion](http://lists.apple.com/archives/macos-x-server/2007/Oct/msg00016.html).
 

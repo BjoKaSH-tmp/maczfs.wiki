@@ -21,7 +21,7 @@ Every problem report can help to improve MacZFS, and we welcome general talk.  I
 
 However, just saying "my box panicked while...." is of limited use.  To find out what went wrong, we need more information.  A report of a Kernel Panic or other unresolved error should contain at least:
 
-  * Did you read the [document on USB](USB) and on [known issues](KnownIssues.md)?
+  * Did you read the [document on USB](USB) and on [known issues](KnownIssues)?
 
   * Did you try a scrub on another ZFS implementation?  You can boot an OpenIndiana or Illumos liveusb if they have enough drivers for your system, or you can boot Fedora liveusb and run 'yum install zfs-fuse', or you can get a FreeBSD system.  Run your scrub from there, run it again in MacZFS just to be sure, and any of the rare cases of stubbornly recurring errors will probably disappear.
 
